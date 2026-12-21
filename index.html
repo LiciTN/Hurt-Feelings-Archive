@@ -47,12 +47,19 @@
   h1{font-family:var(--hand);font-size:clamp(38px,6.6vw,72px);line-height:1.1;margin:0;font-weight:400;color:var(--ink);letter-spacing:.01em}
   .squiggle{display:block;width:min(320px,70%);height:18px;margin:4px 0 14px}
   .sub{color:var(--muted);margin:0;max-width:40em;font-size:16px}
-  .intro{margin:24px 0 0;max-width:46em;border:2px solid var(--ink);border-radius:var(--wob-b);padding:12px 22px 14px;background:#fff;transform:rotate(-.3deg);font-size:15.5px;line-height:1.65}
-  .intro h2{font-family:var(--hand);font-weight:400;font-size:23px;margin:0 0 4px;color:var(--ink)}
+  .intro{margin:24px 0 0;max-width:46em;border:2px solid var(--ink);border-radius:var(--wob-b);padding:12px 22px 14px;background:#fff;transform:rotate(-.3deg);font-family:var(--hand);font-size:19px;line-height:1.6;color:var(--ink)}
+  .intro h2{font-family:var(--hand);font-weight:400;font-size:25px;margin:0 0 4px;color:var(--ink)}
   .intro ul{margin:0;padding-left:1.25em}
-  .intro li{margin:4px 0}
+  .intro li{margin:5px 0}
   .intro li::marker{color:var(--red)}
-  .intro a{color:var(--ink);text-underline-offset:3px}
+  .intro a{color:var(--red);text-decoration:underline wavy;text-underline-offset:5px;white-space:nowrap}
+  .intro a:hover{background:var(--yellow)}
+  .intro b{font-weight:400}
+  .intro .hl{background:linear-gradient(transparent 55%,var(--yellow) 55%,var(--yellow) 92%,transparent 92%);padding:0 2px}
+  .intro .r{color:var(--red)}
+  .intro .wv{text-decoration:underline wavy var(--red);text-decoration-thickness:1.5px;text-underline-offset:5px}
+  .intro .c-official{color:var(--official)} .intro .c-state_media{color:var(--state_media)} .intro .c-online{color:var(--online)}
+  .intro .c-official,.intro .c-state_media,.intro .c-online{display:inline-block;padding:0 6px;border:2px solid currentColor;border-radius:var(--wob-s);line-height:1.3;transform:rotate(-3deg);margin:0 2px}
   .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
   .stat{border:2px solid var(--ink);padding:6px 18px 8px;min-width:92px;background:#fff}
   .stat:nth-child(3n+1){border-radius:var(--wob-a);transform:rotate(-1deg)}
@@ -273,10 +280,10 @@ const I18N = {
     sep: "；", colon: "：",
     intro: `<h2>这是什么？</h2>
 <ul>
-<li>中国人民的感情十分珍贵，也十分脆弱：一张地图、一句采访、一集动画片，都可能让它碎一地。</li>
-<li>本站专门替它记账：谁伤的、怎么伤的、谁出来喊疼、原话怎么说，事后有没有人赔礼道歉。</li>
-<li>心碎分三级：外交部亲自出面的<b>官方</b>，党媒代为发声的<b>官媒</b>，网友自发心碎的<b>网民</b>。</li>
-<li>每一笔都附原始出处，有据可查。至于到底伤没伤着，本站不予置评。<a href="#aboutBox" id="aboutLink">收录标准与方法 ↓</a></li>
+<li>中国人民的感情<span class="hl">十分珍贵，也十分脆弱</span>：一张地图、一句采访、一集动画片，都可能让它<span class="r">碎一地</span>。</li>
+<li>本站专门替它<span class="hl">记账</span>：谁伤的、怎么伤的、谁出来<span class="r">喊疼</span>、原话怎么说，事后有没有人<span class="wv">赔礼道歉</span>。</li>
+<li>心碎分三级：外交部亲自出面的<b class="c-official">官方</b>，党媒代为发声的<b class="c-state_media">官媒</b>，网友自发心碎的<b class="c-online">网民</b>。</li>
+<li>每一笔都附原始出处，<span class="hl">有据可查</span>。至于到底伤没伤着，本站<span class="r">不予置评</span>。<a href="#aboutBox" id="aboutLink">收录标准与方法 ↓</a></li>
 </ul>`,
     about_h: "关于本站与收录标准",
     about: `<p>本站记录境外公众人物（含政界人物）与文艺作品（电影、剧集、音乐、游戏、书籍、广告等）被指称“辱华”或“伤害中国人民感情”的事件，只记录指称本身，不评判被指称一方是否确有冒犯，也不代表任何立场。</p>
@@ -319,10 +326,10 @@ const I18N = {
     sep: "; ", colon: ": ",
     intro: `<h2>What is this?</h2>
 <ul>
-<li>The feelings of the Chinese people are precious, and remarkably fragile: a map, an interview or a single cartoon episode can leave them in pieces.</li>
-<li>This site keeps the ledger: who did the hurting, how, who cried out, in what words, and whether anyone said sorry afterward.</li>
-<li>Heartbreak comes in three grades: <b>Official</b>, when the Foreign Ministry steps in personally; <b>State media</b>, when Party papers grieve on its behalf; and <b>Online</b>, when netizens are heartbroken on their own initiative.</li>
-<li>Every entry comes with its original sources. Whether anyone was actually hurt, we leave to you. <a href="#aboutBox" id="aboutLink">Criteria and method ↓</a></li>
+<li>The feelings of the Chinese people are <span class="hl">precious, and remarkably fragile</span>: a map, an interview or a single cartoon episode can leave them <span class="r">in pieces</span>.</li>
+<li>This site <span class="hl">keeps the ledger</span>: who did the hurting, how, who <span class="r">cried out</span>, in what words, and whether anyone <span class="wv">said sorry</span> afterward.</li>
+<li>Heartbreak comes in three grades: <b class="c-official">Official</b>, when the Foreign Ministry steps in personally; <b class="c-state_media">State media</b>, when Party papers grieve on its behalf; and <b class="c-online">Online</b>, when netizens are heartbroken on their own initiative.</li>
+<li>Every entry comes with its <span class="hl">original sources</span>. Whether anyone was actually hurt, <span class="r">we leave to you</span>. <a href="#aboutBox" id="aboutLink">Criteria and method ↓</a></li>
 </ul>`,
     about_h: "About this site and inclusion criteria",
     about: `<p>This site records incidents in which foreign public figures (politicians included) and cultural works (films, TV, music, games, books, advertising, etc.) were accused of “insulting China” or “hurting the feelings of the Chinese people.” It records the accusation itself and takes no position on whether the accused party in fact gave offense.</p>
