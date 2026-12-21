@@ -102,6 +102,23 @@
           "format": "article"
         },
         {
+          "publisher": "The National",
+          "title": "Dune: Part Three China premiere cancelled over Dalai Lama comments",
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/20/dune-part-three-china-premiere-cancelled-over-dalai-lama-comments/",
+          "date": "2026-12-20",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2026年12月21日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202612/t20261221_12083587.shtml",
+          "date": "2026-12-21",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
           "publisher": "The Hollywood Reporter",
           "title": "China Cancels 'Dune: Part Three' Screenings After Costume Designer Cites Dalai Lama as Inspiration (Exclusive)",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/china-cancels-dune-part-three-screenings-1236780077/",
@@ -138,6 +155,22 @@
           "title": "電影「沙丘3」觸中共政治紅線首映取消 陸發行商致歉",
           "url": "https://udn.com/news/story/7332/9951207",
           "date": "2026-12-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Euronews",
+          "title": "Chinese premiere of 'Dune: Part Three' cancelled after costume designer credits Dalai Lama",
+          "url": "https://www.euronews.com/2026/12/21/chinese-premiere-of-dune-part-three-cancelled-after-costume-designer-credits-dalai-lama",
+          "date": "2026-12-21",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Reuters（Yahoo News 转载）",
+          "title": "Factbox-Foreign films blocked or censored in China",
+          "url": "https://www.yahoo.com/news/world/articles/factbox-foreign-films-blocked-censored-073631362.html",
+          "date": "2026-12-21",
           "role": "report",
           "format": "article"
         }
@@ -1295,6 +1328,83 @@
       "review_note": "历史回填。按调整后的收录标准收录：未找到官方或官媒用「辱华」「伤害中国人民感情」指称塞纳，但网民成规模施压、本人被迫道歉的事实清楚。accuser_tier 定为 online：环球网 5 月 25 日报道只说其言论「在微博上引发争议」，并转引网民评论，未以自身口吻批评；外交部 5 月 26 日赵立坚只回应了美国参议员科顿对道歉的批评，没有指称塞纳，列入后续。wording 出自环球网转引的网民评论「请你用中文说‘台湾是中国的一部分’否则我们不接受」，原句超 15 字，截取其中引语；路透、NBC 也报道了同一条高赞评论。date 取道歉与环球网报道之日 5 月 25 日；网民最初发难的具体日期未找到。缺口：塞纳微博道歉视频原帖（weibo.com/3477696732/Kh0DJbh7C，见 NBC 报道内嵌）需登录，无法打开核实，未列入出处，道歉内容据环球网、HKFP、路透转述；环球网原页未找到，用凤凰网转载页；未找到可信媒体报道里网民原帖的数量或规模数据。"
     },
     {
+      "id": "2021-03-chloe-zhao-nomadland",
+      "date": "2021-03",
+      "target": {
+        "zh": "赵婷（导演）及其电影《无依之地》",
+        "en": "Chloé Zhao (director) and her film Nomadland"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "赵婷 2013 年接受《Filmmaker》杂志采访时称青少年时期的中国是「到处都是谎言的地方」；该言论在她 2021 年获金球奖最佳导演后在中国社交媒体被翻出。",
+        "en": "In a 2013 Filmmaker Magazine interview, Zhao described China during her teenage years as 'a place where there are lies everywhere'; the remark resurfaced on Chinese social media after her 2021 Golden Globe best-director win."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国网民（微博、豆瓣）",
+            "en": "Chinese internet users (Weibo, Douban)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "Zhao wants to butter Western audiences up by smearing China",
+      "consequences": {
+        "zh": "2021 年 3 月初，《无依之地》海报与话题标签从豆瓣、微博消失，原定 4 月 23 日的内地上映日期从购票平台和豆瓣撤下，影片届时未上映且无官方说明；豆瓣有网民呼吁抵制。4 月 26 日赵婷获奥斯卡最佳导演后，相关微博帖子被删、话题显示「根据相关法律法规和政策，页面未找到」，央视和新华社未报道。",
+        "en": "In early March 2021, Nomadland's posters and hashtags vanished from Douban and Weibo, and its scheduled 23 April mainland release date was removed from ticketing platforms and Douban; the film did not open then and there was no official explanation. Douban users called for a boycott. After Zhao won the best-director Oscar on 26 April, related Weibo posts were deleted, a hashtag returned 'according to relevant laws and regulations and policies, the page is not found', and CCTV and Xinhua did not report the win."
+      },
+      "topic_tags": [
+        "regime"
+      ],
+      "outcome_tags": [
+        "removed",
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "Global Times",
+          "title": "Hashtag, poster of Nomadland removed from Chinese social media due to controversial comments of the director",
+          "url": "https://www.globaltimes.cn/page/202103/1217498.shtml",
+          "date": "2021-03-06",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Associated Press (via WJLA)",
+          "title": "Chinese director of 'Nomadland' Chloe Zhao faces controversy at home",
+          "url": "https://wjla.com/news/entertainment/chinese-director-of-nomadland-faces-controversy-at-home",
+          "date": "2021-03-08",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Nomadland director controversy shows clash of opinions among Chinese",
+          "url": "https://www.globaltimes.cn/page/202103/1217927.shtml",
+          "date": "2021-03-10",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "PBS NewsHour (Associated Press)",
+          "title": "China mutes reaction to Chloé Zhao's Oscars as South Korea lauds Youn Yuh-jung",
+          "url": "https://www.pbs.org/newshour/arts/china-mutes-reaction-to-chloe-zhaos-oscars-as-south-korea-lauds-youn-yuh-jung",
+          "date": "2021-04-26",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。指称来自微博、豆瓣网民（环球时报与美联社均有报道），网民批评集中在 2021 年 3 月初，具体首日无法确定，date 写到月 2021-03。wording 照录环球时报 2021-03-06 报道引述的微博网民原话（另有网民称其「double-faced」，美联社报道称民族主义评论者称其「two-faced」）。环球时报两篇本身未作「辱华」定性，3-10 评论称「not an issue about censorship」，故 accuser_tier 计 online；海报、话题删除与上映搁置未见任何官方说明（美联社称中国电影局未回应），属静默审查，按可信媒体报道计入后果，未打 ban/cancelled 标签，请复核是否加。region 按其长居美国、影片为美国出品填美国，国籍问题出处未明。另据美联社，其 2020 年 news.com.au 采访被误引为「the U.S. is now my country」也被网民传播。缺：2013 年《Filmmaker》原采访（该句已被删除，filmmakermagazine.com 返回 403，未能打开存档），trigger 无原始出处，言论原文以环球时报与美联社转引为准；赵婷本人无回应。"
+    },
+    {
       "id": "2021-02-bbc-world-news-xinjiang",
       "date": "2021-02-11",
       "target": {
@@ -1468,6 +1578,287 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。收录依据：广电总局以「损害中国国家利益，破坏中国民族团结」为由禁止 BBC 世界新闻台在华落地（禁播），外交部、驻英使馆、人民日报同期把 BBC 涉疆等报道定性为「世纪谎言」「假新闻」、称其「引起中国人民的极大愤慨」。需要用户留意的背景：此举紧随英国 Ofcom 吊销 CGTN 执照，外交部华春莹 2 月 18 日也把它放在 CGTN 事件框架下讲（「中方做出正当合理反应」），带有对等报复性质；但广电总局通报本身给出的理由是报道内容，按第二节触发要件 2 收录。date 取广电总局通报日：新华社、中国日报、央视网均称「11日通报」，广电总局官网页面路径为 2021/2/12、环球网称 12 日零时发布（即北京时间 11 日深夜至 12 日零时），英文媒体写作 2 月 11 日；外交部最早表态为 2 月 3 日汪文斌答问。wording「破坏中国民族团结」出自广电总局通报原文（官网简讯）。topic_tags：xinjiang 为主；华春莹 2 月 18 日答问明确点出 BBC 在「涉港、涉疆、涉新冠肺炎疫情」问题上散布虚假信息，故加 hong_kong、covid。target_type 取 tv（电视频道及其新闻报道）。凤凰网所载人民日报 2 月 19 日钟声评论为转载，未找到人民网原页面，故未标 tier。未找到外交部记者会视频。"
+    },
+    {
+      "id": "2020-10-bts-van-fleet-award",
+      "date": "2020-10-11",
+      "target": {
+        "zh": "防弹少年团（BTS，韩国男子组合）",
+        "en": "BTS (South Korean boy band)"
+      },
+      "target_type": "music",
+      "region": {
+        "zh": "韩国",
+        "en": "South Korea"
+      },
+      "trigger": {
+        "zh": "2020 年 10 月 7 日在韩国协会线上颁奖礼领取范弗里特奖时，队长 RM 在录制的获奖感言中提到朝鲜战争 70 周年，称将永远铭记韩美两国共同经历的苦难历史和无数人的牺牲。",
+        "en": "Accepting the Korea Society's James A. Van Fleet Award at an online ceremony on 7 October 2020, leader RM said in a recorded speech, marking the Korean War's 70th anniversary, that the band would always remember the history of pain the US and Korea shared and the sacrifices of countless men and women."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "环球时报",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国网民（微博等）",
+            "en": "Chinese internet users (Weibo, etc.)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "BTS hurts feelings of Chinese netizens and fans",
+      "consequences": {
+        "zh": "环球时报称其言论「一边倒」、激怒中国网民，部分中国粉丝退出粉丝团、粉丝群呼吁抵制专辑与宣传活动；三星在京东、天猫官方店下架 BTS 版手机和耳机（店员称「缺货」），FILA 删除微博上的 BTS 推广帖。外交部发言人赵立坚就此回应称「以史为鉴、面向未来，珍爱和平、促进友好」。",
+        "en": "Global Times said the speech reflected a 'one-sided attitude' that enraged Chinese netizens; some Chinese fans quit the fan club and fan groups called for boycotts of an upcoming album and promotions. Samsung's official JD.com and Tmall stores dropped BTS-edition phones and earbuds (staff said they were out of stock), and FILA deleted a BTS promotional post on Weibo. Asked about it, Foreign Ministry spokesman Zhao Lijian said both sides should 'take history as a mirror, face the future, cherish peace and promote friendship'."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "removed",
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "Soompi",
+          "title": "BTS Receives James A. Van Fleet Award And Delivers Speech",
+          "url": "https://www.soompi.com/article/1430311wpp/bts-receives-james-a-van-fleet-award-and-delivers-speech",
+          "date": "2020-10-08",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "BTS hurts feelings of Chinese netizens and fans during speech on the Korean War",
+          "url": "https://www.globaltimes.cn/content/1203151.shtml",
+          "date": "2020-10-11",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Samsung removes BTS-related products from China's e-commerce stores after the band angered netizens",
+          "url": "https://www.globaltimes.cn/content/1203171.shtml",
+          "date": "2020-10-12",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2020年10月12日外交部发言人赵立坚主持例行记者会",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202010/t20201012_5419405.shtml",
+          "date": "2020-10-12",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "CGTN",
+          "title": "Samsung and FILA China remove BTS contents after band angered netizens",
+          "url": "https://news.cgtn.com/news/2020-10-13/Samsung-and-FILA-China-remove-BTS-contents-after-band-angered-netizens-UyacVWFG0w/index.html",
+          "date": "2020-10-13",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "China not restricting BTS-related products, despite its controversial Korea War speech",
+          "url": "https://www.globaltimes.cn/content/1204190.shtml",
+          "date": "2020-10-21",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Associated Press (via WJLA)",
+          "title": "Korean boy band BTS faces uproar in China over war comments",
+          "url": "https://wjla.com/news/entertainment/korean-boy-band-bts-faces-uproar-in-china-over-war-comments",
+          "date": "2020-10-13",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "BTS images deleted after China condemns band, report says",
+          "url": "https://www.upi.com/Top_News/World-News/2020/10/12/BTS-images-deleted-after-China-condemns-band-report-says/5721602508410/",
+          "date": "2020-10-12",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取环球时报英文版首篇指称报道发布日 2020-10-11（颁奖礼为 10-07，网民反应约 10-10/11）。wording 照录环球时报 2020-10-11 报道标题（正文另有「reflected a one-sided attitude」）。外交部 10-12 记者会实录系回应韩联社提问，发言人未点名批评 BTS，仅作 response，未计入 official 级。三星下架原因官方说法为「缺货」，环球时报将其与言论关联；Hyundai 删除内容只见于未核实的转述，未写入。缺：颁奖礼原始视频（韩国协会页面打开失败，未找到来源清楚的视频链接），trigger 以 Soompi 报道替代；环球时报 2020-10-11 推文原帖未打开。"
+    },
+    {
+      "id": "2020-08-milos-vystrcil-taiwan",
+      "date": "2020-08-31",
+      "target": {
+        "zh": "米洛什·维斯特奇尔（捷克参议院议长）",
+        "en": "Miloš Vystrčil (President of the Czech Senate)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "捷克",
+        "en": "Czech Republic"
+      },
+      "trigger": {
+        "zh": "2020年8月30日起率约89人代表团访问台湾，9月1日在台湾立法院演讲，结尾用中文说「我是台湾人」。",
+        "en": "Led a delegation of about 89 people to Taiwan from 30 August 2020 and, in a 1 September speech at Taiwan's Legislative Yuan, said \"I am Taiwanese\" in Chinese."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国务委员兼外长王毅",
+            "en": "State Councilor and Foreign Minister Wang Yi"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人赵立坚",
+            "en": "Foreign Ministry spokesperson Zhao Lijian"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人华春莹",
+            "en": "Foreign Ministry spokesperson Hua Chunying"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部副部长秦刚",
+            "en": "Vice Foreign Minister Qin Gang"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua News Agency"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "一定要让其……付出沉重代价",
+      "consequences": {
+        "zh": "外交部副部长秦刚约见捷克驻华大使提出严正交涉，称中方「必将做出必要的反应」；王毅9月1日在柏林称「你过线了！」。外交部发言人称其行为是「捷克反华势力」的「恶劣行径」。捷方召见中国驻捷大使。据报道，北京一家乐器经销商以访台为由取消（或暂停）向捷克佩卓夫（Petrof）钢琴公司的订单，捷克富商随后买下这批钢琴。",
+        "en": "Vice Foreign Minister Qin Gang summoned the Czech ambassador and said China \"will make necessary responses\"; on 1 September in Berlin Wang Yi said \"You've crossed the line!\" The ministry spokesperson called it a \"vile act\" by \"anti-China forces in the Czech Republic\". Prague summoned the Chinese ambassador. A Beijing distributor reportedly cancelled (or suspended) a piano order with Czech maker Petrof citing the visit; a Czech billionaire then bought the pianos."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "公视新闻网 PNN",
+          "title": "Vystrcil Gives Speech at Legislative Yuan|捷克議長中文高呼\"我是台灣人\" 全場鼓掌",
+          "url": "https://news.pts.org.tw/article/492506",
+          "date": "2020-09-01",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "TVBS新聞網",
+          "title": "表達對台支持！維特齊立院演講　用中文說「我是台灣人」",
+          "url": "https://news.tvbs.com.tw/politics/1378303",
+          "date": "2020-09-01",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2020年8月31日外交部发言人赵立坚主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202008/t20200831_5419290.shtml",
+          "date": "2020-08-31",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "外交部负责人就捷克议会参议院主席访台向捷驻华大使提出严正交涉",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/oz_678770/1206_679282/xgxw_679288/202008/t20200831_9341267.shtml",
+          "date": "2020-08-31",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2020年9月1日外交部发言人华春莹主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202009/t20200901_5419295.shtml",
+          "date": "2020-09-01",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新华网",
+          "title": "王毅：坚持一个中国原则是中捷关系的政治基础",
+          "url": "https://www.xinhuanet.com/world/2020-09/01/c_1126441142.htm",
+          "date": "2020-09-01",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Reuters（INQUIRER.net 转载）",
+          "title": "China says Czech senate speaker will pay 'heavy price' for Taiwan visit",
+          "url": "https://newsinfo.inquirer.net/1329262/china-says-czech-senate-speaker-will-pay-heavy-price-for-taiwan-visit",
+          "date": "2020-08-31",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "‘Heavy price’: China threatens Czech official over Taiwan visit",
+          "url": "https://www.aljazeera.com/news/2020/08/31/heavy-price-china-threatens-czech-official-over-taiwan-visit/?gb=true",
+          "date": "2020-08-31",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（转载美国之音）",
+          "title": "美国之音 | 中国外长王毅“代价说”引发捷克人士反弹",
+          "url": "https://chinadigitaltimes.net/chinese/654208.html",
+          "date": "2020-08-31",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Czech magnate buys piano order canceled by PRC",
+          "url": "https://www.taipeitimes.com/News/front/archives/2020/09/10/2003743138",
+          "date": "2020-09-10",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Piano firms expect hit after Czech senate speaker's Taiwan visit",
+          "url": "https://www.globaltimes.cn/content/1200167.shtml",
+          "date": "2020-09-07",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取外交部发言人赵立坚8月31日例行记者会（复述王毅表态）及路透、半岛电视台报道王毅表态之日；赵立坚原话称王毅「昨天在德国」表态，若按此为8月30日，与媒体所报8月31日略有出入，取8月31日。wording 出自外交部8月31日记者会实录赵立坚转述王毅原话「一定要让其为自己的短视行为和政治投机付出沉重代价」节录；另「在台湾问题上挑战一个中国原则，就是与14亿中国人民为敌」亦见同一实录。未找到外交部网站上王毅8月31日讲话的单独原文页面（中国台湾网转载版本作「深重代价」，未列入）；未找到来源清楚的立法院演讲视频，trigger 用公视、TVBS 报道替代。钢琴订单取消是针对捷克企业的商业行为，不是对本人的惩罚，故 outcome_tags 记为 none，仅在 consequences 中说明；订单金额各报道不一（环球时报写2380万美元，台北时报写530万克朗），未写入。"
     },
     {
       "id": "2020-04-bright-vachirawit",
@@ -7392,6 +7783,184 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。收录依据：中方官员点名对其个人作持续人身性抨击（「千古罪人」），不只是对英国政府的一般外交抗议；CSM 1992-12-08 报道分析人士称北京以罕见的一致和激烈程度针对其个人。date 取已核实的最早官方表态：外交部发言人吴建民 1992 年 10 月 8 日记者会（据美联社稿，Deseret News 转载）；吴建民原话只有英文转述（inconsistent with the provisions and spirit of the Joint Declaration / deeply disturbed），未找到外交部中文实录。wording「千古罪人」出自鲁平：凤凰网转载的 2007 年 6 月 19 日《羊城晚报》访谈中鲁平本人称「我说了他是『千古罪人』」，法新社、南华早报也报道其称彭定康为「sinner for a thousand years」。拿不准的是「千古罪人」一语的具体日期：鲁平 2007 年回忆称是彭定康 10 月访京后、自己开记者会时所说（即 1992 年 10 月下旬）；南华早报 2015 年评论称是 1993 年，当代中国 2021 年文章称在 1993 年 2 月 6 日鲁平表态约一个月后的北京记者会上（即约 1993 年 3 月）；未找到当时的原始报道或实录，故 date 未取该次表态。trigger 用立法局 1992 年 10 月 7 日会议正式纪录（施政报告全文），未找到视频。「三违反」「另起炉灶」等据鲁平访谈与当代中国文章转述；「大乱」据 CSM 英文引语（big chaos）回译，非中文原话；合约无效据 CSM 1992-12-08。2020 年外交部驻港公署表态只见于凤凰网转载的央视新闻标题，正文未出现「千古罪人」，作为后续列入。outcome_tags 取 none：中方拒绝合作、威胁另组政权属外交施压，没有道歉、禁入境等对其个人的惩罚。缺口：未找到人民日报、新华社 1992–1993 年原文，未找到纽约时报、洛杉矶时报当时报道（检索未命中）；CSM 原文为付费页，摘录据可公开读取部分。"
+    },
+    {
+      "id": "1990-10-richard-von-weizsacker-dalai-lama",
+      "date": "1990-10-06",
+      "target": {
+        "zh": "里夏德·冯·魏茨泽克（德国总统）",
+        "en": "Richard von Weizsäcker (President of Germany)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "德国",
+        "en": "Germany"
+      },
+      "trigger": {
+        "zh": "1990 年 10 月 4 日在柏林贝尔维尤宫私下会见达赖喇嘛，为时约一小时",
+        "en": "Received the Dalai Lama privately at Schloss Bellevue in Berlin on 4 October 1990, a meeting of about one hour"
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中华人民共和国外交部（西欧司负责人）",
+            "en": "Ministry of Foreign Affairs of the PRC (head of the Department of Western European Affairs)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国国家电台",
+            "en": "Chinese state radio"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "对中国内政的粗暴干涉",
+      "consequences": {
+        "zh": "中国外交部两次召见德国驻华大使韩培德：会见前要求取消会见，10 月 6 日会见后就此事提出严正交涉和抗议",
+        "en": "China's Foreign Ministry summoned German Ambassador Hannspeter Hellbeck twice: before the meeting to ask that it be called off, and on 6 October, after it took place, to lodge a stern protest"
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "西藏在线（中国人权研究会主办）",
+          "title": "10月6日-西藏在线",
+          "url": "https://www.tibetol.cn/2013/09/30/086d644cba9011eeb3d00c42a1e8003a.html",
+          "date": "2013-09-30",
+          "tier": "official",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Tibet und Buddhismus（Tibetisches Zentrum Hamburg），Heft 16",
+          "title": "Dalai Lama besuchte Deutschland",
+          "url": "https://www.tibet.de/fileadmin/migration/zeitschrift/pdf/1991/tibu016-1991-07-jm-besuch.pdf",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Konrad-Adenauer-Stiftung（Panorama 01/2009）",
+          "title": "The Fall of Berlin Wall in the Eyes of China: From the “Dramatic Changes in East Europe” to the “Unification of the Two Germany”",
+          "url": "https://www.kas.de/documents/252038/253252/wie.pdf/65a2687b-c011-babf-062c-9f3658742559",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Deutscher Bundestag, Wissenschaftliche Dienste",
+          "title": "Zur Menschenrechtspolitik Deutschlands gegenüber der Volksrepublik China",
+          "url": "https://www.bundestag.de/resource/blob/413610/e190ad7b0cf9f1ba1aff560035c0039c/WD-2-146-11-pdf.pdf",
+          "date": "2011-08-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Evangelische Akademie Tutzing",
+          "title": "„Mit allen Menschen in Frieden Leben“",
+          "url": "https://www.eatutzing.de/mit-allen-menschen-in-frieden-leben/",
+          "date": "2025-07-10",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取中国外交部西欧司负责人约见德国驻华大使韩培德、提出严正交涉的日期 1990-10-06（据西藏在线「10月6日」大事记，与康拉德·阿登纳基金会 Li Wei 文章一致）。会见日期：西藏在线、KAS 文章写 10 月 4 日；《Tibet und Buddhismus》第 16 期写「am Tag der deutschen Einheit」（10 月 3 日），以多数出处的 10 月 4 日为准。wording 照录西藏在线大事记原句「德国总统出面会见达赖，这是对达赖鼓吹西藏独立、分裂祖国、破坏民族团结的政治活动的公开支持，是对中国内政的粗暴干涉」。国家电台表态（「das Treffen stellt eine offene Unterstützung für den Dalai Lama dar …」）和大使两次被召见只见于《Tibet und Buddhismus》（德文转述，属西藏支持团体刊物），没有找到中文原文。「回应」环节：Tutzing 学院文章称魏茨泽克方面把会见定性为私人会谈（Privatgespräch）。缺少的材料：当时的外交部发言人实录、人民日报/新华社原文，以及 UPI、纽约时报、明镜等同期报道（检索没有找到，或站点无法访问）；西藏在线是 2013 年整理的回顾性大事记，并非 1990 年的原始文件。PDF 出处的内容用 pdftotext 抽取正文核实过。"
+    },
+    {
+      "id": "1989-10-martin-lee-szeto-wah-basic-law-committee",
+      "date": "1989-10-31",
+      "target": {
+        "zh": "李柱铭、司徒华（香港立法局议员，基本法起草委员会委员）",
+        "en": "Martin Lee and Szeto Wah (Hong Kong legislators, members of the Basic Law Drafting Committee)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "香港",
+        "en": "Hong Kong"
+      },
+      "trigger": {
+        "zh": "1989年声援北京学运、强烈抗议六四镇压，并在六四后宣布退出（或暂停参与）基本法起草委员会工作。",
+        "en": "Supported the 1989 Beijing protest movement, strongly protested the June 4 crackdown, and afterwards announced they would quit (or suspend participation in) the Basic Law Drafting Committee."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "全国人大常委会（七届第十次会议）",
+            "en": "Standing Committee of the National People's Congress (10th session of the 7th NPCSC)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "放弃敌视中国政府……的立场",
+      "consequences": {
+        "zh": "全国人大常委会1989年10月31日决定：鉴于二人「近期的言行同起草委员会委员的身份极不相符」，在他们放弃「敌视中国政府和企图否定中英联合声明的立场」之前，「不能再参加起草委员会的工作」。外媒和学者称之为开除或暂停资格。",
+        "en": "On 31 October 1989 the NPC Standing Committee decided that, since their recent words and deeds were \"extremely inconsistent\" with their status as committee members, they could no longer take part in the committee's work until they abandoned their \"stance of hostility toward the Chinese government and attempting to negate the Sino-British Joint Declaration\". Foreign media and scholars described this as an expulsion or suspension."
+      },
+      "topic_tags": [
+        "hong_kong",
+        "regime"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "改革大数据服务平台（转载基本法起草委员会名单及全国人大常委会决定）",
+          "title": "中华人民共和国香港特别行政区基本法起草委员会名单",
+          "url": "http://www.reformdata.org/1985/0618/15302.shtml",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "明報‧通通識（司徒華紀念網站轉載）",
+          "title": "88 附錄：笑對病魔哀無民主司徒華（文：陳業輝）",
+          "url": "https://szetowah.org/%E5%8F%B8%E5%BE%92%E8%8F%AF%E4%BD%9C%E5%93%81%E5%BD%99%E7%B7%A8/%E4%B8%89%E8%A8%80%E5%A0%82%E7%B5%90%E9%9B%8619-%E8%B5%B7%E7%9C%8B%E6%98%9F%E6%96%97/88-%E9%99%84%E9%8C%84%EF%BC%9A%E7%AC%91%E5%B0%8D%E7%97%85%E9%AD%94%E5%93%80%E7%84%A1%E6%B0%91%E4%B8%BB%E5%8F%B8%E5%BE%92%E8%8F%AF%EF%BC%88%E6%96%87%EF%BC%9A%E9%99%B3%E6%A5%AD%E8%BC%9D%EF%BC%89/",
+          "date": "2010-03-10",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Christian Science Monitor",
+          "title": "CHINA REJECTS FASTER CHANGE FOR HONG KONG",
+          "url": "https://www.csmonitor.com/1989/1219/oann.html",
+          "date": "1989-12-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "UK Parliament Hansard",
+          "title": "HC Deb 08 November 1989 vol 159 cc643-4W",
+          "url": "https://api.parliament.uk/historic-hansard/written-answers/1989/nov/08/hong-kong",
+          "date": "1989-11-08",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "UCLA Pacific Basin Law Journal（Fu H. L., Richard Cullen）",
+          "title": "National Security Law in Hong Kong: Quo Vadis - A Study of Article 23 of the Basic Law of Hong Kong",
+          "url": "https://escholarship.org/content/qt4kh840h4/qt4kh840h4.pdf",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台",
+          "title": "六四人物话当年：李柱铭（图）",
+          "url": "https://www.rfa.org/mandarin/yataibaodao/64-05292009132316.html",
+          "date": "2009-05-29",
+          "role": "trigger",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取全国人大常委会决定日1989-10-31（决定文本落款，UCLA 论文、明报文章日期一致；《基督教科学箴言报》写作「11月」，应是按公布或报道时间计）。wording 节录自决定第二条原文「在他们未放弃敌视中国政府和企图否定中英联合声明的立场之前，不能再参加起草委员会的工作」。决定原文出处是改革大数据平台转载页（中国人大网原页 npc.gov.cn/wxzl/wxzl/2004-02/09/content_327741.htm 现已重定向到首页，打不开）；该页和《基督教科学箴言报》页面用 WebFetch 打开时返回503/403，是用直接 HTTP 请求打开并核对了正文，请知悉。注意：香港律政司《基本法起草材料》及维基百科名单把二人标为「已辞职者／1989年辞职」，二人自己在六四后先宣布退出，人大常委会没有接受辞职，而是以上述理由停止其参加工作，各方「辞职／开除／暂停」的说法与此有关，不算事实矛盾。决定原文没有提到学运或「颠覆」；线索说「因支持学运」，依据是 UCLA 论文（因强烈抗议六四流血）。没有找到新华社1989年当日通稿原文，也没有找到二人当时言行的原始视频或原件，trigger 用自由亚洲电台2009年专访替代。outcome_tags 用 ban 表示不得再参加起草委员会，没有更贴切的标签。"
     }
   ]
 }
