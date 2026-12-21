@@ -38,6 +38,11 @@
   .topbar{display:flex;justify-content:space-between;align-items:center;font-family:var(--hand);font-size:17px;color:var(--muted);letter-spacing:.06em}
   .lang{font-family:var(--hand);font-size:17px;border:2px solid var(--ink);background:#fff;border-radius:var(--wob-s);padding:1px 14px;cursor:pointer;transform:rotate(1.5deg)}
   .lang:hover{background:var(--yellow)}
+  .top-r{display:flex;align-items:center;gap:12px}
+  .coffee{font-family:var(--hand);font-size:17px;line-height:1.5;letter-spacing:.02em;color:var(--ink);text-decoration:none;border:2px solid var(--ink);background:var(--yellow);border-radius:var(--wob-s);padding:1px 14px;transform:rotate(-1.5deg);box-shadow:2px 2px 0 var(--ink);white-space:nowrap;transition:transform .15s,box-shadow .15s}
+  .coffee:hover{transform:rotate(1deg) translate(-1px,-1px);box-shadow:3px 3px 0 var(--red)}
+  .coffee .s{display:none}
+  @media (max-width:640px){ .coffee .l{display:none} .coffee .s{display:inline} }
   .masthead{padding:40px 0 0}
   h1{font-family:var(--hand);font-size:clamp(38px,6.6vw,72px);line-height:1.1;margin:0;font-weight:400;color:var(--ink);letter-spacing:.01em}
   .squiggle{display:block;width:min(320px,70%);height:18px;margin:4px 0 14px}
@@ -186,7 +191,10 @@
 <div class="wrap">
   <div class="topbar">
     <span data-i18n="kicker"></span>
-    <button class="lang" id="langBtn" type="button">EN</button>
+    <div class="top-r">
+      <a class="coffee" id="coffee" href="https://buymeacoffee.com/visenyawang" target="_blank" rel="noopener"><span class="l" data-i18n="coffee"></span><span class="s" data-i18n="coffee_s"></span></a>
+      <button class="lang" id="langBtn" type="button">EN</button>
+    </div>
   </div>
   <header class="masthead">
     <h1 data-i18n="title"></h1>
@@ -237,6 +245,7 @@ const REPO = "https://github.com/LiciTN/Hurt-Feelings-Archive";
 const I18N = {
   zh: {
     kicker: "Hurt Feelings Archive",
+    coffee: "☕ 请站长喝杯咖啡，抚慰受伤的感情", coffee_s: "☕ 抚慰站长", coffee_tip: "本站全靠站长自掏腰包维持。请杯咖啡，支持继续记账。",
     title: "「伤害中国人民感情」档案",
     subtitle: "记录被中国官方、官媒或网民指称“辱华”“伤害中国人民感情”的境外公众人物（含政界人物）与文艺作品",
     search: "搜索人物、作品、国家、事由……",
@@ -282,6 +291,7 @@ const I18N = {
   },
   en: {
     kicker: "「伤害中国人民感情」档案",
+    coffee: "☕ Soothe my feelings with a coffee", coffee_s: "☕ Buy me a coffee", coffee_tip: "This archive runs on one person’s pocket money. A coffee keeps the ledger going.",
     title: "Hurt Feelings Archive",
     subtitle: "Foreign public figures (politicians included) and cultural works accused by Chinese officials, state media or netizens of “insulting China” or “hurting the feelings of the Chinese people”",
     search: "Search people, works, countries, triggers…",
@@ -352,6 +362,7 @@ function applyLang(){
   document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = L[el.dataset.i18n]);
   document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = L[el.dataset.i18nPh]);
   $("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+  $("coffee").title = L.coffee_tip;
   $("about").innerHTML = L.about;
   $("intro").innerHTML = L.intro;
   $("aboutLink").addEventListener("click", e => { e.preventDefault(); const box = $("aboutBox"); box.open = true; box.scrollIntoView({behavior: "smooth", block: "start"}); });
