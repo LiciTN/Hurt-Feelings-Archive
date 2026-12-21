@@ -456,6 +456,139 @@
       "review_note": "历史回填。date 取 11 月 10 日：林剑在当天外交部例行记者会上的答问是公开可查的最早官方表态（官网实录）；孙卫东 11 月 13 日召见日本大使时称「在中方多次严正交涉后」，说明此前已有外交交涉，但未找到更早的公开文本。wording 出自 11 月 10 日答问原句「……同日本政府迄今所作政治承诺严重不符，性质和影响极其恶劣」，照录末句。原始言行用国会会议录检索系统的众议院预算委员会会议录（高市答弁原文），未找到众议院网络直播的固定视频链接。旅行提醒、日本电影暂缓上映、航空公司退改等针对的是赴日旅行和日本作品整体，不是针对她本人的惩罚；outcome 记 cancelled 是指影片撤档及中方表示不安排总理会面，属宽泛归类，请复核。中国驻大阪总领事薛剑 11 月 8 日前后的争议帖文、水产品进口暂停、演唱会取消等后续，未逐一打开原始出处，没有写入。另：所列「日本动画电影暂停在华上映」这一备选与本条是同一事件链，已并入 consequences，不宜另立一条。"
     },
     {
+      "id": "2025-08-swatch-slanted-eyes",
+      "date": "2025-08-15",
+      "target": {
+        "zh": "Swatch（斯沃琪）ESSENTIALS 系列宣传图",
+        "en": "Swatch ESSENTIALS collection promotional images"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "瑞士",
+        "en": "Switzerland"
+      },
+      "trigger": {
+        "zh": "2025 年 8 月，瑞士手表品牌 Swatch 发布的 ESSENTIALS 系列宣传图中，一名亚裔男模特用手指向外向上拉扯眼角，做出「眯眯眼」姿势。",
+        "en": "In August 2025, a promotional image for Swiss watchmaker Swatch's ESSENTIALS collection showed an Asian male model pulling the corners of his eyes up and back with his fingers in a \"slanted eye\" pose."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国网民",
+            "en": "Chinese internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "还敢歧视中国人",
+      "consequences": {
+        "zh": "8 月 15 日「Swatch 眯眯眼」等话题登上微博热搜，网民认为该姿势带有对东亚人的种族歧视意味，要求道歉，部分人呼吁抵制。8 月 16 日，Swatch 在微博和 Instagram 发布中英文致歉声明，称已在全球范围内删除所有相关资料，「对于由此造成的冒犯和困扰，深表歉意」，Swatch 中国官网上已找不到相关图片。不少网民认为道歉敷衍，继续呼吁抵制斯沃琪集团旗下品牌（据法新社）。",
+        "en": "On August 15, hashtags such as \"Swatch slanted eyes\" trended on Weibo; users said the pose was racist toward East Asians, demanded an apology and some called for a boycott. On August 16, Swatch posted a bilingual apology on Weibo and Instagram, saying it had removed all related materials worldwide and \"sincerely apologize[d] for any distress or misunderstanding this may have caused\"; the images could no longer be found on Swatch's China website. Many users found the apology inadequate and kept calling for a boycott of Swatch Group brands (per AFP)."
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "apology",
+        "removed",
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "Yahoo 新闻（WWD 稿）",
+          "title": "Swatch Under Fire in China for Asian Model’s Slant Eye Pose",
+          "url": "https://www.yahoo.com/news/articles/swatch-under-fire-china-asian-161028035.html",
+          "date": "2025-08-15",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01（联合早报稿）",
+          "title": "西方品牌又「辱華」！Swatch「瞇瞇眼」廣告涉歧視　道歉能止血？",
+          "url": "https://www.hk01.com/中國觀察/60268699/西方品牌又-辱華-swatch-瞇瞇眼-廣告涉歧視-道歉能止血",
+          "date": "2025-08-21",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报",
+          "title": "Swiss watchmaker Swatch ‘sincerely apologizes’, removes promotional image featuring ‘slanted eyes’",
+          "url": "https://www.globaltimes.cn/page/202508/1341020.shtml",
+          "date": "2025-08-16",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "新京报",
+          "title": "全球删除！斯沃琪发文道歉，上半年业绩中国市场遭遇“滑铁卢”",
+          "url": "https://www.bjnews.com.cn/detail/1755427080168984.html",
+          "date": "2025-08-17",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "星岛头条",
+          "title": "辱华风波︱「瞇瞇眼」广告惹歧视质疑  Swatch急道歉兼全球下架",
+          "url": "https://www.stheadline.com/zh-hans/realtime-china/3491071/辱华风波瞇瞇眼广告惹歧视质疑-Swatch急道歉兼全球下架",
+          "date": "2025-08-17",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News（法新社稿）",
+          "title": "Swatch pulls \"slanted eye\" ad after Chinese social media uproar",
+          "url": "https://www.cbsnews.com/news/swatch-slanted-eye-ad-chinese-social-media-uproar/",
+          "date": "2025-08-18",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "PBS（美联社稿）",
+          "title": "Swatch apologizes for ad showing gesture seen as derogatory and racist",
+          "url": "https://www.pbs.org/newshour/world/swatch-apologizes-for-ad-showing-gesture-seen-as-derogatory-and-racist",
+          "date": "2025-08-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "公视新闻网",
+          "title": "模特兒拉眼角動作挨轟種族歧視 Swatch緊急道歉下架廣告",
+          "url": "https://news.pts.org.tw/article/766397",
+          "date": "2025-08-19",
+          "role": "report",
+          "format": "video"
+        },
+        {
+          "publisher": "NBC News（路透社稿）",
+          "title": "Watchmaker Swatch apologizes for 'slanted eye' ad after online backlash in China",
+          "url": "https://www.nbcnews.com/world/china/china-watchmaker-swatch-apologizes-slanted-eye-ad-online-backlash-rcna225537",
+          "date": "2025-08-18",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "第一财经",
+          "title": "从业绩下滑到宣传翻车，斯沃琪在中国市场持续遇冷",
+          "url": "https://www.yicai.com/news/102777274.html",
+          "date": "2025-08-16",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "瑞士资讯 swissinfo.ch",
+          "title": "Swatch withdraws 'slanted eyes' ad after China uproar",
+          "url": "https://www.swissinfo.ch/eng/workplace/swatch-withdraws-slanted-eyes-ad-after-china-uproar/89851222",
+          "date": "2025-08-18",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取微博热搜爆发日 2025 年 8 月 15 日（WWD 报道称当日周五 Swatch 登上微博热搜；凤凰网大风号文章亦称「8月15日」引发争议）；道歉为 8 月 16 日（环球时报、新京报、星岛）。wording「还敢歧视中国人」出自香港01转载的联合早报评论所引网民原话「Swatch從中國人身上賺錢，還敢歧視中國人」，页面为繁体，此处按微博原帖通行的简体录入。accuser_tier 取 online：未找到人民日报、新华社、央视等对该广告的批评性表态；环球时报英文版只报道了道歉（形容该手势「widely regarded as offensive to Asians」），作为回应类出处列入，不计入指称方。outcome_tags：apology、removed（全球删除宣传图）、boycott（法新社/CBS、星岛报道网民发起或持续呼吁抵制；未见实际销售影响的数据）。缺口：原始宣传图已全球删除，未放 trigger；Swatch 微博与 Instagram 原帖未能打开，声明中文措辞据新京报转述、英文据美联社/环球时报；PBS 页面显示日期为 2025-08-19，美联社正文称 Swatch 周一（8 月 18 日）致歉，与中文媒体所称 16 日微博发布时间不一致，可能指 Instagram 发布时间，已按中文媒体写 16 日；模特身份未公开，不涉及具名个人。"
+    },
+    {
       "id": "2024-05-jensen-huang",
       "date": "2024-06-12",
       "target": {
@@ -899,6 +1032,160 @@
       "review_note": "历史回填。date 取外交部声明发布日 2022-08-02（外交部官网标 23:04，与佩洛西抵台同日）；访台前 7 月下旬起外交部已多次就「可能访台」表态警告，但以抵台当日的正式声明为准。wording 照录该声明「她以任何形式任何理由赴台活动，都是升级美台官方交往的重大政治挑衅，中方绝不接受，中国人民绝不答应」中的后半句。outcome_tags 用 ban 表示对其本人的制裁，制裁具体内容中方未公布，标签是否合适请人工确认；8 项反制和军演针对美国政府和台湾，不是针对其个人的后果，只在 consequences 中交代背景。缺口：外交部官网中文制裁公告原页未找到，用驻美使馆转载页和外交部英文页；8 月 5 日记者会实录已打开，华春莹在其中称局面「完全是佩洛西及美国政客一手造成的」；《华盛顿邮报》原文未直接打开，用佩洛西办公室的转载页；未找到外交部记者会或抵台的官方视频链接（本轮搜索额度用尽，未再检索视频）。Al Jazeera 报道把抵台日写作 8 月 3 日（台北时间 8 月 2 日深夜），本条以外交部声明和佩洛西办公室 8 月 2 日声明为准。"
     },
     {
+      "id": "2022-07-dior-mamianqun",
+      "date": "2022-07-16",
+      "target": {
+        "zh": "迪奥 2022 秋季系列中长半身裙（被指与马面裙相似）",
+        "en": "Dior Fall 2022 mid-length pleated skirt (said to resemble the Chinese mamianqun)"
+      },
+      "target_type": "other",
+      "region": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "trigger": {
+        "zh": "2022 年 7 月，迪奥一款售价 2.9 万元的黑色中长半身裙被网民指与中国传统马面裙形制相同，而官网介绍称其「采用标志性的迪奥廓形，是一款全新的优雅时尚单品」，未提及灵感来源。",
+        "en": "In July 2022, Chinese internet users said a black mid-length Dior skirt priced at 29,000 yuan had the same construction as the traditional Chinese mamianqun (horse-face skirt), while Dior's website described it as featuring a \"hallmark Dior silhouette\" and as a \"new\" elegant piece, without crediting any source of inspiration."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "人民网评论",
+            "en": "People's Daily Online (People.cn) commentary"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国日报",
+            "en": "China Daily"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国网民、汉服爱好者及海外中国留学生",
+            "en": "Chinese internet users, Hanfu enthusiasts and Chinese students abroad"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "毫无愧色地称“全新设计”",
+      "consequences": {
+        "zh": "7 月 15 日起「迪奥抄袭」等话题登上微博热搜；16 日有媒体发现该裙已从迪奥中国官网下架，海外官网仍在售。人民网评论称该裙与马面裙「很多细节都雷同」，质问为何「毫无愧色地称『全新设计』」，称网友的不解乃至愤怒「完全可以理解」，「值得迪奥深思」；中国日报 7 月 21 日刊文称迪奥应注明来源。7 月 23 日，约 50 名在法中国留学生和华人身穿汉服在巴黎香榭丽舍大街迪奥旗舰店前举牌抗议，要求迪奥停止文化挪用并道歉。迪奥未作公开回应，也未道歉。",
+        "en": "From July 15, hashtags such as \"Dior plagiarism\" trended on Weibo; on the 16th media found the skirt had been removed from Dior's China website while still on sale on its overseas sites. A People.cn commentary said many of its details were identical to the mamianqun, asked why Dior \"unashamedly called it a 'new design'\", said netizens' confusion and even anger were \"completely understandable\" and that Dior should reflect on it; China Daily argued on July 21 that Dior should give credit where due. On July 23, about 50 Chinese students and overseas Chinese in Hanfu protested outside Dior's flagship store on the Champs-Élysées in Paris, demanding that Dior stop cultural appropriation and apologise. Dior made no public response and did not apologise."
+      },
+      "topic_tags": [
+        "symbols"
+      ],
+      "outcome_tags": [
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "网易（极目新闻稿）",
+          "title": "被指抄袭汉服马面裙的迪奥新款裙已下架，国外官网仍有售",
+          "url": "https://www.163.com/dy/article/HCDGL7JB053469LG.html",
+          "date": "2022-07-16",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "澎湃新闻（百家号）",
+          "title": "被指抄袭马面裙，迪奥不回应的选择是否能平息舆情？",
+          "url": "https://m.thepaper.cn/baijiahao_19379854",
+          "date": "2022-08-10",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Vice",
+          "title": "$3,800 Dior Skirt Accused of Appropriating Chinese Culture",
+          "url": "https://www.vice.com/en/article/dior-skirt-china-cultural-appropriation",
+          "date": "2022-07-18",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The National（路透社图）",
+          "title": "Dior accused of 'shamelessly' appropriating Chinese culture",
+          "url": "https://www.thenationalnews.com/lifestyle/fashion/2022/07/19/dior-accused-of-shamelessly-appropriating-chinese-culture",
+          "date": "2022-07-19",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国日报",
+          "title": "Why is Dior skirting credit to Chinese culture?",
+          "url": "https://www.chinadaily.com.cn/a/202207/21/WS62d89db6a310fd2b29e6d855.html",
+          "date": "2022-07-21",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "凤凰网",
+          "title": "Dior马面裙事件再发酵 中国留学生在品牌巴黎旗舰店抗议并要求道歉",
+          "url": "https://i.ifeng.com/c/8HuONgQ5Er5",
+          "date": "2022-07-24",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Yahoo 新闻（NextShark 稿）",
+          "title": "Dior sparks appropriation backlash in China for skirt that resembles ancient wraparound garment",
+          "url": "https://www.yahoo.com/news/dior-sparks-appropriation-backlash-china-004018817.html",
+          "date": "2022-07-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Yahoo 生活",
+          "title": "Dior Sparks Online Criticism for Traditional Chinese Dressing Design",
+          "url": "https://www.yahoo.com/lifestyle/dior-sparks-online-criticism-traditional-161709869.html",
+          "date": "2022-07-18",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "迪奥2.9万元裙子被指抄袭中国马面裙 如此借鉴合理吗",
+          "url": "https://finance.sina.com.cn/china/2022-07-19/doc-imizmscv2387511.shtml",
+          "date": "2022-07-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "环球网",
+          "title": "【环时深度】从“马面裙争议”看文化挪用与尊重",
+          "url": "https://world.huanqiu.com/article/493TsIHBTvE",
+          "date": "2022-07-31",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新华网（北京青年报稿）",
+          "title": "马面裙 流行中国600多年 时尚度UP",
+          "url": "https://www.xinhuanet.com/fashion/20220728/19ad15853c334de3840c7fb99a25be81/c.html",
+          "date": "2022-07-28",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "凤凰网",
+          "title": "迪奥“抄袭”马面裙后 为何拒不道歉？",
+          "url": "https://news.ifeng.com/c/8I49Og308mY",
+          "date": "2022-07-30",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取人民网评论发表日 2022 年 7 月 16 日：据澎湃新闻所载舆情分析，网民质疑始于 7 月 15 日，16 日「人民网发表评论」把传播声量推到峰值；Vice、The National（7 月 18–19 日）也报道了 People's Daily / People.cn 的评论。wording「毫无愧色地称“全新设计”」出自澎湃新闻文章引用的人民网评论原文：「为何毫无愧色地称“全新设计”，还冠以“标志性的dior廓形”？」；未找到人民网评论的原始页面或原帖（可能是人民网评论微博账号），英文媒体译作 shamelessly。accuser_tier 取 state_media（人民网为人民日报网站），另有中国日报英文评论。target_type 填 other（时装单品，不属既有作品类别）；按第二节品牌条款，本案由具体设计作品引发，非纯商业行为。outcome_tags 取 removed：该裙从迪奥中国官网下架（极目新闻、中国日报、NextShark 均有报道），但迪奥未说明下架原因，也未道歉。NextShark 称迪奥表示该系列灵感来自校服，Yahoo 生活版（Denni Hu）报道称这一说法出自秀场说明，并非迪奥针对争议的回应，故 consequences 未写入。12 个出处中迪奥一方无任何原始声明。缺口：原始言行（迪奥官网商品页及描述）已下架，只有媒体转述与截图描述，未放 trigger；未找到迪奥任何声明；巴黎抗议据凤凰网、环球网转述，未找到现场视频的可靠来源；南华早报相关报道无法打开。"
+    },
+    {
       "id": "2021-05-john-cena",
       "date": "2021-05-25",
       "target": {
@@ -1006,6 +1293,181 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。按调整后的收录标准收录：未找到官方或官媒用「辱华」「伤害中国人民感情」指称塞纳，但网民成规模施压、本人被迫道歉的事实清楚。accuser_tier 定为 online：环球网 5 月 25 日报道只说其言论「在微博上引发争议」，并转引网民评论，未以自身口吻批评；外交部 5 月 26 日赵立坚只回应了美国参议员科顿对道歉的批评，没有指称塞纳，列入后续。wording 出自环球网转引的网民评论「请你用中文说‘台湾是中国的一部分’否则我们不接受」，原句超 15 字，截取其中引语；路透、NBC 也报道了同一条高赞评论。date 取道歉与环球网报道之日 5 月 25 日；网民最初发难的具体日期未找到。缺口：塞纳微博道歉视频原帖（weibo.com/3477696732/Kh0DJbh7C，见 NBC 报道内嵌）需登录，无法打开核实，未列入出处，道歉内容据环球网、HKFP、路透转述；环球网原页未找到，用凤凰网转载页；未找到可信媒体报道里网民原帖的数量或规模数据。"
+    },
+    {
+      "id": "2021-02-bbc-world-news-xinjiang",
+      "date": "2021-02-11",
+      "target": {
+        "zh": "BBC 世界新闻台（英国广播公司）及其涉疆等涉华报道",
+        "en": "BBC World News (British Broadcasting Corporation) and its reporting on Xinjiang and other China topics"
+      },
+      "target_type": "tv",
+      "region": {
+        "zh": "英国",
+        "en": "United Kingdom"
+      },
+      "trigger": {
+        "zh": "2021 年 2 月 2 日，BBC 发布报道，援引前被拘押者证词称新疆「再教育营」中存在针对女性的系统性强奸、性虐待和酷刑；此前 BBC 还播出过涉港、涉新冠疫情等报道。",
+        "en": "On February 2, 2021, the BBC published a report citing former detainees' testimony alleging systematic rape, sexual abuse and torture of women in Xinjiang's \"re-education\" camps; it had earlier aired reports on Hong Kong and the Covid-19 pandemic."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人汪文斌",
+            "en": "MFA spokesperson Wang Wenbin"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "国家广播电视总局",
+            "en": "National Radio and Television Administration (NRTA)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国驻英国大使馆发言人",
+            "en": "Spokesperson of the Chinese Embassy in the UK"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人华春莹",
+            "en": "MFA spokesperson Hua Chunying"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报（钟声评论）",
+            "en": "People's Daily (\"Zhong Sheng\" commentary)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "破坏中国民族团结",
+      "consequences": {
+        "zh": "2 月 3 日，汪文斌在外交部记者会上称 BBC 有关报道「毫无事实依据」；4 日又称 BBC 是涉疆虚假信息背后的「熟悉的名字」，并点名称其采访过的一名维吾尔族女子编造谎言。2 月 11 日，国家广播电视总局通报称 BBC 世界新闻台涉华报道「违反新闻应当真实、公正的要求，损害中国国家利益，破坏中国民族团结」，不允许其继续在中国境内落地，对其新一年度落地申请不予受理。此举发生在英国通信管理局（Ofcom）2 月 4 日吊销中国国际电视台（CGTN）在英播出执照一周后；2 月 18 日华春莹称 BBC 在涉港、涉疆、涉疫情问题上制播假新闻，同时称英方撤销 CGTN 执照是政治打压、中方反应合情合理。中国驻英使馆称 BBC 涉华报道「引起中国人民的极大愤慨」，敦促其消除恶劣影响；人民日报钟声评论称任何人若执意「站在14亿中国人民的对立面」必将自食其果。BBC 表示对此决定「感到失望」。3 月，BBC 驻京记者约翰·苏德沃斯（John Sudworth）称遭到大规模监视、新疆当局以「假新闻」为由对其提起民事诉讼、官媒持续攻击，举家移居台湾；华春莹否认政府推动诉讼，称 BBC 播出「大量假新闻」。",
+        "en": "On February 3, Wang Wenbin told an MFA briefing the BBC's report had \"no factual basis\"; on the 4th he called the BBC a \"familiar name\" behind false information on Xinjiang and accused a Uyghur woman it had interviewed of fabricating lies. On February 11 the NRTA said BBC World News' China coverage \"violated the requirement that news be truthful and impartial, harmed China's national interests and undermined China's ethnic unity\", barred the channel from continuing to broadcast in China and refused its application for the new year. The move came a week after Britain's Ofcom revoked CGTN's UK licence on February 4; on February 18 Hua Chunying accused the BBC of fake news on Hong Kong, Xinjiang and the pandemic, while calling the CGTN decision political suppression and China's response reasonable. The Chinese Embassy in the UK said the BBC's China coverage had \"aroused great indignation among the Chinese people\" and urged it to undo the damage; a People's Daily \"Zhong Sheng\" commentary warned that anyone who insisted on standing \"against 1.4 billion Chinese people\" would pay for it. The BBC said it was \"disappointed\". In March, BBC Beijing correspondent John Sudworth moved with his family to Taiwan, citing massive surveillance, a civil lawsuit filed against him in Xinjiang over \"fake news\" and sustained attacks by state media; Hua Chunying denied the government was behind the lawsuit and said the BBC broadcast \"a large number of fake news\"."
+      },
+      "topic_tags": [
+        "xinjiang",
+        "hong_kong",
+        "covid"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "'Their goal is to destroy everyone': Uighur camp detainees allege systematic rape",
+          "url": "https://www.bbc.com/news/world-asia-china-55794071",
+          "date": "2021-02-02",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2021年2月3日外交部发言人汪文斌主持例行记者会",
+          "url": "https://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/202102/t20210203_7817192.shtml",
+          "date": "2021-02-03",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2021年2月4日外交部发言人汪文斌主持例行记者会",
+          "url": "https://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/202102/t20210204_7817198.shtml",
+          "date": "2021-02-04",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "国家广播电视总局",
+          "title": "国家广播电视总局 公告公示 简 讯",
+          "url": "http://www.nrta.gov.cn/art/2021/2/12/art_113_55123.html",
+          "date": "2021-02-12",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "央视网",
+          "title": "BBC世界新闻台被禁止继续在中国境内落地",
+          "url": "https://news.cctv.com/2021/02/12/ARTI1aYrw3WQ8E51Q5viLjX3210212.shtml",
+          "date": "2021-02-12",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新华网",
+          "title": "中国驻英大使馆驳斥英方涉中国国家广电总局有关决定的错误言论",
+          "url": "http://www.xinhuanet.com/world/2021-02/13/c_1127098304.htm",
+          "date": "2021-02-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "中方决不接受假新闻（钟声）",
+          "url": "https://www.peopleapp.com/article/6134550/6041772",
+          "date": "2021-02-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2021年2月18日外交部发言人华春莹主持例行记者会",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202102/t20210218_9604765.shtml",
+          "date": "2021-02-18",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "凤凰网（人民日报稿）",
+          "title": "人民日报批BBC妖魔化中国：“媒体自由”不应成为假新闻的遮羞布",
+          "url": "https://news.ifeng.com/c/83zH14nligQ",
+          "date": "2021-02-19",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "RNZ（法新社稿）",
+          "title": "China bans BBC World News from broadcasting",
+          "url": "https://www.rnz.co.nz/news/top/436285/china-bans-bbc-world-news-from-broadcasting",
+          "date": "2021-02-12",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "香港自由新闻（HKFP）",
+          "title": "BBC reporter John Sudworth leaves China for Taiwan after 9 years, says 'too risky to carry on'",
+          "url": "https://hongkongfp.com/2021/03/31/bbc-reporter-john-sudworth-leaves-china-for-taiwan-after-9-years-says-too-risky-to-carry-on/",
+          "date": "2021-03-31",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "PBS（美联社稿）",
+          "title": "China bans BBC news broadcasts in apparent retaliatory move",
+          "url": "https://www.pbs.org/newshour/world/china-bans-bbc-news-broadcasts-in-apparent-retaliatory-move",
+          "date": "2021-02-11",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。收录依据：广电总局以「损害中国国家利益，破坏中国民族团结」为由禁止 BBC 世界新闻台在华落地（禁播），外交部、驻英使馆、人民日报同期把 BBC 涉疆等报道定性为「世纪谎言」「假新闻」、称其「引起中国人民的极大愤慨」。需要用户留意的背景：此举紧随英国 Ofcom 吊销 CGTN 执照，外交部华春莹 2 月 18 日也把它放在 CGTN 事件框架下讲（「中方做出正当合理反应」），带有对等报复性质；但广电总局通报本身给出的理由是报道内容，按第二节触发要件 2 收录。date 取广电总局通报日：新华社、中国日报、央视网均称「11日通报」，广电总局官网页面路径为 2021/2/12、环球网称 12 日零时发布（即北京时间 11 日深夜至 12 日零时），英文媒体写作 2 月 11 日；外交部最早表态为 2 月 3 日汪文斌答问。wording「破坏中国民族团结」出自广电总局通报原文（官网简讯）。topic_tags：xinjiang 为主；华春莹 2 月 18 日答问明确点出 BBC 在「涉港、涉疆、涉新冠肺炎疫情」问题上散布虚假信息，故加 hong_kong、covid。target_type 取 tv（电视频道及其新闻报道）。凤凰网所载人民日报 2 月 19 日钟声评论为转载，未找到人民网原页面，故未标 tier。未找到外交部记者会视频。"
     },
     {
       "id": "2020-04-bright-vachirawit",
@@ -1125,6 +1587,311 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。按「官方或官方默许下的民族主义动员」标准收录（2026-12-21 用户确定）。说明：一、各出处对 Bright 本人做了什么说法不一：《环球时报》英文版和 Mothership 称他给一组把香港列为「国家」的照片点赞，维基百科引路透称他转发了该图，中国数字时代和自由亚洲电台则称他给女友那条涉武汉的推文点赞；原帖均已删除，未找到原始出处，原始言行用 Mothership 报道代替。二、wording「辱华」出自中国数字时代（「泰国男星Bright及女友Weetaya意外‘辱华’」）与自由亚洲电台对网民指称的转述，未找到网民原帖；《环球时报》英文版只说「inappropriate comment」，镜周刊称他被指「羞辱華人」。三、中国驻泰使馆 4 月 14 日晚（Mothership 称 15 日晚）的声明针对网络论战，未点名 Bright，也没有用「伤害感情」「辱华」一类说法，所以没有把使馆列为指称方，级别定为 online。四、4 月道歉原文未找到，「thoughtless」据《环球时报》英文版与 Mothership 转述；6 月 21 日道歉视频未找到原片，据镜周刊转述。date 取《环球时报》英文版首次报道网民抵制的 4 月 12 日。其女友 Weeraya（Nnevvy）是模特，只作背景，未单独成条。"
+    },
+    {
+      "id": "2020-02-wsj-sick-man-of-asia",
+      "date": "2020-02-06",
+      "target": {
+        "zh": "《华尔街日报》评论文章《中国是真正的亚洲病夫》及作者沃尔特·拉塞尔·米德",
+        "en": "The Wall Street Journal op-ed \"China Is the Real Sick Man of Asia\" and its author Walter Russell Mead"
+      },
+      "target_type": "other",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "2020 年 2 月 3 日，《华尔街日报》评论版刊发巴德学院教授米德撰写的专栏文章，评论中国应对新冠疫情及其经济金融风险，报社编辑为文章加上标题《中国是真正的亚洲病夫》。",
+        "en": "On February 3, 2020, The Wall Street Journal's opinion section published a column by Bard College professor Walter Russell Mead on China's handling of the coronavirus outbreak and its economic and financial risks; the paper's editors gave it the headline \"China Is the Real Sick Man of Asia\"."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人华春莹",
+            "en": "MFA spokesperson Hua Chunying"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人耿爽",
+            "en": "MFA spokesperson Geng Shuang"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "伤害了中国人民的感情",
+      "consequences": {
+        "zh": "2 月 6 日，华春莹在外交部网上记者会上称作者应为自己的言论和「傲慢、偏见和无知」感到羞愧。2 月 10 日，耿爽称报社编辑加上了「带有种族歧视色彩的耸人听闻的标题」，「伤害了中国人民的感情」，中方已向该报严正交涉，要求公开正式道歉并查处相关责任人。2 月 19 日，耿爽以该报「推诿、搪塞」、既未道歉也未查处责任人为由，宣布即日起吊销《华尔街日报》三名驻京记者（Josh Chin、Chao Deng、Philip Wen）的记者证；三人均属新闻部门，与该评论无关。道琼斯公司称对此「深感失望」；出版人威廉·刘易斯对标题造成的伤害表示遗憾、称无意冒犯，但没有正式道歉，也未修改标题。该报 53 名中国报道团队成员及同事联名致信管理层，要求更正标题并道歉。2 月 26 日，外交部发言人赵立坚称该报已承认「错误」（据路透社）。",
+        "en": "On February 6, Hua Chunying told an online MFA briefing that the author should be ashamed of his words and his \"arrogance, prejudice and ignorance\". On February 10, Geng Shuang said the editors had added a \"racially discriminatory and sensational headline\" that \"hurt the feelings of the Chinese people\", and that China had lodged stern representations demanding a formal public apology and that those responsible be held accountable. On February 19, saying the paper was still \"prevaricating\" and had neither apologised nor punished anyone, Geng announced that the press credentials of three Beijing-based Journal reporters (Josh Chin, Chao Deng and Philip Wen) were revoked with immediate effect; all three worked in the news division and had no involvement in the column. Dow Jones said it was \"deeply disappointed\"; publisher William Lewis expressed regret for any harm and said no offence was intended, but issued no formal apology and did not change the headline. Fifty-three members of the paper's China staff and colleagues wrote to management urging a correction and an apology. On February 26, MFA spokesperson Zhao Lijian claimed the paper had admitted its \"mistake\" (per Reuters)."
+      },
+      "topic_tags": [
+        "covid",
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "华尔街日报（Wayback Machine 存档）",
+          "title": "China Is the Real Sick Man of Asia - WSJ",
+          "url": "https://web.archive.org/web/20201231212830/https://www.wsj.com/articles/china-is-the-real-sick-man-of-asia-11580773677",
+          "date": "2020-02-03",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2020年2月6日外交部发言人华春莹主持网上例行记者会",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202002/t20200206_7815784.shtml",
+          "date": "2020-02-06",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2020年2月10日外交部发言人耿爽主持网上例行记者会",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202002/t20200210_5418582.shtml",
+          "date": "2020-02-10",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "环球网",
+          "title": "《华尔街日报》刊文妄称中国是“真正的亚洲病夫” 中方回应",
+          "url": "https://world.huanqiu.com/article/3wyuOKH6SUB",
+          "date": "2020-02-10",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2020年2月19日外交部发言人耿爽主持网上例行记者会",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202002/t20200219_7815823.shtml",
+          "date": "2020-02-19",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "环球网",
+          "title": "外交部：即日起，吊销美国《华尔街日报》三名驻京记者的记者证",
+          "url": "https://world.huanqiu.com/article/9CaKrnKptc4",
+          "date": "2020-02-19",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CGTN",
+          "title": "'Racist-like remarks are not welcome,' China says as it revokes press cards of 3 WSJ journalists",
+          "url": "https://news.cgtn.com/news/2020-02-19/-Racist-remarks-unwelcome-China-revokes-WSJ-journalists-credentials-OdafkuaD7y/index.html",
+          "date": "2020-02-19",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "保护记者委员会（CPJ）",
+          "title": "China expels 3 Wall Street Journal journalists over opinion headline",
+          "url": "https://cpj.org/2020/02/china-expels-3-wall-street-journal-journalists-ove.php",
+          "date": "2020-02-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Yahoo 新闻（今日美国稿）",
+          "title": "China expels Wall Street Journal reporters over 'racist' headline on coronavirus op-ed",
+          "url": "https://www.yahoo.com/news/china-expels-wall-street-journal-095750363.html",
+          "date": "2020-02-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Talking Biz News",
+          "title": "WSJ staff protest 'sick man' headline that upset Chinese government",
+          "url": "https://talkingbiznews.com/they-talk-biz-news/wsj-staff-protest-sick-man-headline-that-upset-chinese-government/",
+          "date": "2020-02-22",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Yahoo 新闻（路透社稿）",
+          "title": "China says WSJ admitted 'mistake' after its reporters were expelled",
+          "url": "https://sg.news.yahoo.com/china-says-wsj-admitted-mistake-125650644.html",
+          "date": "2020-02-26",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "PBS（美联社稿）",
+          "title": "China revokes 3 Wall Street Journal reporters' credentials",
+          "url": "https://www.pbs.org/newshour/world/china-revokes-3-wall-street-journal-reporters-credentials",
+          "date": "2020-02-19",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取外交部最早的公开表态：2020 年 2 月 6 日华春莹网上记者会（实录在外交部官网，原话为「你应该为自己的言论、你的傲慢、偏见和无知感到羞愧」）；2 月 10 日耿爽称已交涉并要求道歉，2 月 19 日宣布吊销记者证。wording「伤害了中国人民的感情」出自 2 月 10 日外交部记者会实录耿爽答问（环球网同日报道原文一致）。2 月 10 日实录页面的 <title> 只显示「例行记者会_中华人民共和国外交部」，title 字段照录页面正文标题。target 写评论文章及作者：外交部批评对象是文章内容和编辑所加标题，华春莹点名作者米德；惩罚落在报社三名新闻部记者身上。target_type 填 other（报纸评论文章，不属书籍、广告等既有类别）。topic_tags：covid（文章评论新冠疫情，外交部称其诋毁中国抗疫）、stereotype（外交部定性标题「带有种族歧视色彩」）；外交部未援引「东亚病夫」的历史含义，故未打 history。outcome_tags 取 ban（吊销记者证、实质驱逐），报社未正式道歉，故不打 apology。原文据 Wayback Machine 存档确认标题、作者和发布时间（2020-02-03T23:47Z），wsj.com 原链接无法直接打开。刘易斯「遗憾」表态据今日美国（Yahoo 转载）及 National Review 转述，未找到声明全文；53 人联名信据 Talking Biz News 转述，未打开纽约时报原报道。缺口：外交部 2020 年 2 月为网上记者会，未找到视频；未找到米德本人回应的原始出处。"
+    },
+    {
+      "id": "2019-12-mesut-ozil",
+      "date": "2019-12-16",
+      "target": {
+        "zh": "梅苏特·厄齐尔（德国足球运动员，阿森纳中场）",
+        "en": "Mesut Özil (German footballer, Arsenal midfielder)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "德国",
+        "en": "Germany"
+      },
+      "trigger": {
+        "zh": "12 月 13 日他在推特、Instagram 等社交媒体发文，把新疆称为「东突厥斯坦」，批评中国对维吾尔族穆斯林的政策（「古兰经被焚烧……清真寺被关闭……宗教学者被一个个杀害……兄弟们被强行送进营地」），并指责穆斯林国家保持沉默。",
+        "en": "On December 13 he posted on Twitter, Instagram and other platforms, calling Xinjiang \"East Turkistan\" and criticising China's treatment of Uyghur Muslims (\"Korans are being burnt … Mosques are being shut down … Religious scholars are being killed one by one … Brothers are forcefully being sent to camps\"), and accused Muslim countries of staying silent."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人耿爽",
+            "en": "MFA spokesperson Geng Shuang"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "环球时报",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "微博网民",
+            "en": "Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "被一些假新闻蒙蔽了双眼",
+      "consequences": {
+        "zh": "12 月 14 日中国足协一名官员对澎湃新闻称对其「如此不当言论」表示「极大愤慨和失望」，称其言论「伤害了中国人民的感情，这是我们无法接受的」；百度厄齐尔吧宣布关闭，虎扑停止关于他的一切资讯服务。阿森纳 12 月 14 日凌晨在微博发表中文声明，称「厄齐尔所发表的内容均为其个人观点」，俱乐部不涉足政治。央视体育频道撤下原定 12 月 16 日凌晨直播的阿森纳对曼城比赛，改播热刺对狼队录像，PPTV 也取消转播。12 月 16 日《环球时报》英文版社评称其帖子充满泛突厥主义和伊斯兰原教旨主义；同日外交部发言人耿爽称新疆是中国领土不可分割的一部分，他「似乎被一些假新闻蒙蔽了双眼」，欢迎他到新疆看看。12 月 18 日网易宣布从国服《实况足球》系列游戏中删除他，称其言论伤害了中国球迷的感情（据法新社）。",
+        "en": "On December 14 a Chinese Football Association official told The Paper the association was \"extremely indignant and disappointed\" at his \"inappropriate remarks\", saying they \"hurt the feelings of the Chinese people, which we cannot accept\"; the Baidu Özil fan forum announced it was closing and Hupu stopped all news coverage of him. Early on December 14 Arsenal posted a Chinese-language statement on Weibo saying \"the content Özil expressed is entirely his personal opinion\" and that the club does not engage in politics. CCTV's sports channel dropped its live broadcast of Arsenal v Manchester City scheduled for the early hours of December 16, airing a recording of Tottenham v Wolves instead, and PPTV also pulled the match. On December 16 a Global Times editorial said his post was full of pan-Turkism and Islamic fundamentalism; the same day MFA spokesperson Geng Shuang said Xinjiang is an inseparable part of China's territory, that he \"seems to have been blinded by some fake news\", and invited him to visit Xinjiang. On December 18 NetEase said it was removing him from the Chinese versions of its Pro Evolution Soccer games, saying his comments hurt the feelings of Chinese fans (per AFP)."
+      },
+      "topic_tags": [
+        "xinjiang",
+        "human_rights",
+        "religion"
+      ],
+      "outcome_tags": [
+        "ban",
+        "removed",
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "半岛电视台",
+          "title": "China state TV pulls Arsenal game after Ozil Uighur comments",
+          "url": "https://www.aljazeera.com/news/2019/12/china-state-tv-pulls-arsenal-game-ozil-uighur-comments-191215133957689.html",
+          "date": "2019-12-15",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2019年12月16日外交部发言人耿爽主持例行记者会",
+          "url": "https://www.fmprc.gov.cn/fyrbt_673021/jzhsl_673025/201912/t20191216_5418386.shtml",
+          "date": "2019-12-16",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "环球时报英文版",
+          "title": "Özil’s anti-China post smack of extremism",
+          "url": "https://www.globaltimes.cn/content/1173684.shtml",
+          "date": "2019-12-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报英文版",
+          "title": "Chinese soccer fans condemn Arsenal player Mesut Özil's tweet on Xinjiang",
+          "url": "https://www.globaltimes.cn/page/201912/1173447.shtml",
+          "date": "2019-12-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "每经网（券商中国稿）",
+          "title": "厄齐尔刷屏！阿森纳连夜声明撇清，160亿估值有点慌！英超重蹈NBA覆辙？足协火线回应，A股足球要崛起？",
+          "url": "https://www.nbd.com.cn/articles/2019-12-15/1393538.html",
+          "date": "2019-12-15",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "CGTN",
+          "title": "Chinese Football Association irate, disappointed at Mesut Ozil's comments on Xinjiang: official",
+          "url": "https://news.cgtn.com/news/2019-12-14/Chinese-Football-Association-irate-over-Ozil-s-words-on-Xinjiang-MqjgbYwIH6/index.html",
+          "date": "2019-12-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "凤凰网（环球网稿）",
+          "title": "厄齐尔发支持“东突”挑衅言论，阿森纳深夜回应",
+          "url": "https://news.ifeng.com/c/7sOEQTUxiAT",
+          "date": "2019-12-14",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报英文版",
+          "title": "Arsenal match off air amid furor over Ozil’s Xinjiang remarks",
+          "url": "https://globaltimes.cn/content/1173593.shtml",
+          "date": "2019-12-15",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "天空体育（法新社稿）",
+          "title": "Mesut Ozil removed from Pro Evolution Soccer 2020 in China",
+          "url": "https://www.skysports.com/football/news/11670/11890366/mesut-ozil-removed-from-pro-evolution-soccer-2020-in-china",
+          "date": "2019-12-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中央社",
+          "title": "英超球星聲援維族 中國官媒警告將牽連球隊",
+          "url": "https://www.cna.com.tw/news/acn/201912160179.aspx",
+          "date": "2019-12-16",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台普通话部",
+          "title": "球星厄齐尔为维吾尔人发声遭央视停播赛事",
+          "url": "https://www.rfa.org/mandarin/yataibaodao/shaoshuminzu/ql2-12162019074725.html",
+          "date": "2019-12-16",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取 12 月 16 日外交部例行记者会，这是唯一一次官方表态，也最权威；更早的有 12 月 14 日中国足协官员对澎湃新闻的表态和《环球时报》对网民谴责的报道。wording 出自耿爽答问原句「他似乎被一些假新闻蒙蔽了双眼」（外交部官网实录，凤凰网转载的环球网稿和自由亚洲电台引文一致）。中国足协官员说了「伤害了中国人民的感情，这是我们无法接受的」，但足协是否算 official 拿不准，比照姆巴佩条目的做法未列入 accusers，只写进 consequences；如认为足协应计为官方，可把它列为 accuser，wording 改为「伤害了中国人民的感情」，date 改为 2019-12-14。足协表态的澎湃新闻原文未找到，中文原话据每经网转载的券商中国稿（注明据澎湃采访），英文据 CGTN、《环球时报》。缺口：厄齐尔推特、Instagram 原帖未打开（推特需登录），帖子内容据半岛电视台英译和自由亚洲电台转述；阿森纳微博声明原帖未打开，据环球网稿；央视撤播未找到央视自己的公告，据《环球时报》（称阿森纳中国办公室确认）、半岛电视台；网易删除游戏角色的微博声明原帖未打开，据天空体育转载的法新社稿。《环球时报》中文社评（中央社称有「小丑式表演」「严重牵连」等语）未找到原文，未列入。topic_tags：东突厥斯坦、维吾尔族 → xinjiang；「被强行送进营地」→ human_rights；帖子以穆斯林受迫害为主题、《环球时报》社评以伊斯兰原教旨主义定性 → religion。"
     },
     {
       "id": "2019-10-daryl-morey",
@@ -1288,6 +2055,127 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。推文发布于美国时间 10 月 4 日（中央社 2020 年报道），id 用该月。官方层面（驻休斯敦总领馆 10 月 6 日声明、外交部耿爽 10 月 8 日答问）只用了「错误言论」「强烈不满」「了解中国民意」等说法，没有「伤害中国人民感情」「辱华」这类套语；最早以官媒自身口吻使用该套语的是新华社 10 月 9 日体育时评（同时点名莫雷与萧华），故 date 取 2019-10-09，wording 出自该文「……伤害中国人民感情的事情」；央视体育频道发言人 2020-10-16 重申「任何企图伤害中国人民感情的言行都要付出代价」（原句超 15 字，未作 wording）。accuser_tier 据此定为 state_media，总领馆与外交部表态列为指称出处但未计入 accusers；如认为官方谴责本身即构成指称，可改为 official。另：人民日报客户端 10 月 7 日报道引阿里巴巴公关负责人称其言论「严重伤害了中国人民的感情」，指称方是企业，列入后续。缺口：原推文已删除，未找到可靠存档，原始言行用 CNBC 报道代替；新华社时评用新浪（新华网账号）转载页，未找到新华网原页；外交部实录用中国日报网转载的英文版，未找到外交部官网中文实录，中文问答据中新网；人民日报「对中国人民的冒犯」评论只见中央社转述，未找到原文，未采用；央视 2019 年 10 月 6 日、8 日两份声明未找到央视原文，据环球时报、Sixth Tone 转述。"
+    },
+    {
+      "id": "2019-10-blitzchung",
+      "date": "2019-10-08",
+      "target": {
+        "zh": "吴伟聪（Blitzchung，香港《炉石传说》职业选手）",
+        "en": "Ng Wai Chung \"Blitzchung\" (Hong Kong Hearthstone pro player)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "香港",
+        "en": "Hong Kong"
+      },
+      "trigger": {
+        "zh": "10 月 6 日在《炉石传说》亚太区大师职业赛官方直播（台湾转播）的赛后采访中，他戴上与香港示威者相似的防毒面具和护目镜，高喊示威口号「光复香港，时代革命」。",
+        "en": "In a post-match interview on the official Asia-Pacific Hearthstone Grandmasters stream (Taiwan broadcast) on October 6, he put on a gas mask and goggles like those worn by Hong Kong protesters and shouted the protest slogan \"Liberate Hong Kong, revolution of our times\"."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "暴雪《炉石传说》中文官方微博（由网易运营）",
+            "en": "Blizzard's official Chinese Hearthstone Weibo account (run by NetEase)"
+          },
+          "tier": "online"
+        },
+        {
+          "name": {
+            "zh": "微博网民",
+            "en": "Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "We will, as always, resolutely safeguard national dignity",
+      "consequences": {
+        "zh": "暴雪 10 月 8 日以违反 2019 大师赛官方规则第 6.1(o) 条（使自己声誉受损、冒犯部分公众或损害暴雪形象）为由，将他逐出大师职业赛、取消第二赛季奖金，禁止他参加《炉石传说》电竞赛事 12 个月，并立即停止与两名解说合作，比赛回放被删除。同期暴雪及《炉石传说》中文官方微博（由网易运营）发文，据 IGN、《综艺》英译，表示对事件强烈愤慨和谴责，坚决反对在赛事中传播个人政治理念，并称将一如既往坚决维护国家尊严。处罚在美国引发玩家抵制和政界人士批评。10 月 12 日暴雪总裁 J. Allen Brack 发文，称其表达的观点不是处罚因素、与中国的关系没有影响决定，改为发还奖金，禁赛缩短为 6 个月，两名解说也改为暂停合作 6 个月。",
+        "en": "On October 8 Blizzard, citing rule 6.1(o) of the 2019 Grandmasters official rules (conduct that brings a player into public disrepute, offends a portion of the public or damages Blizzard's image), removed him from Grandmasters, cut his Season 2 prize money to zero, barred him from Hearthstone esports for 12 months and immediately ceased working with the two casters; the replay was removed. Around the same time Blizzard's and Hearthstone's official Chinese Weibo accounts (run by NetEase) posted, according to translations by IGN and Variety, that they felt strong indignation and condemnation, firmly opposed spreading personal political ideas at events, and \"will, as always, resolutely safeguard national dignity\". The penalty drew boycotts by players and criticism from US politicians. On October 12 Blizzard president J. Allen Brack wrote that the views expressed were not a factor and that \"our relationships in China had no influence on our decision\", restored the prize money and reduced the ban to six months, with the casters' suspensions also set at six months."
+      },
+      "topic_tags": [
+        "hong_kong"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "PC Gamer",
+          "title": "Hearthstone Grandmaster called for the liberation of Hong Kong in deleted post-match interview",
+          "url": "https://pcgamer.com/hearthstone-grandmaster-called-for-the-liberation-of-hong-kong-in-deleted-post-match-interview",
+          "date": "2019-10-07",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "IGN",
+          "title": "Blizzard/Netease Chinese Social Media Account Takes China's Side",
+          "url": "https://www.ign.com/articles/2019/10/10/verified-chinese-blizzard-account-doubles-down-on-political-policy",
+          "date": "2019-10-10",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "综艺（Variety）",
+          "title": "Blizzard Reinstates Hong Kong Gamer’s Prize but Reaffirms Censure of His Speech",
+          "url": "https://variety.com/2019/gaming/news/blizzard-hearthstone-overwatch-china-hong-kong-protests-1203369240/",
+          "date": "2019-10-14",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "财新国际（Caixin Global）",
+          "title": "Gaming Giant Blizzard Gets Frosty Response to Hong Kong Gamer Ban",
+          "url": "https://www.caixinglobal.com/2019-10-10/gaming-giant-blizzard-gets-frosty-response-to-hong-kong-gamer-ban-101469612.html",
+          "date": "2019-10-10",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "暴雪娱乐（《炉石战记》官网）",
+          "title": "《爐石戰記》亞太區大師職業賽賽事裁決",
+          "url": "https://hearthstone.blizzard.com/zh-tw/news/23179289",
+          "date": "2019-10-08",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "ESPN（路透社稿）",
+          "title": "Blizzard suspends Hearthstone player blitzchung after vocalizing support for anti-government Hong Kong protesters during postgame interview",
+          "url": "https://www.espn.com/gaming/story/_/id/27799570/blizzard-suspends-hearthstone-player-blitzchung-vocalizing-support-anti-government-hong-kong-protesters-postgame-interview",
+          "date": "2019-10-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "暴雪娱乐（《炉石战记》官网）",
+          "title": "關於上周的《爐石戰記》大師職業賽事件",
+          "url": "https://hearthstone.blizzard.com/zh-tw/blog/23185888",
+          "date": "2019-10-12",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "镜周刊",
+          "title": "《爐石》電競選手喊「光復香港」　慘遭禁賽連獎金都沒收",
+          "url": "https://www.mirrormedia.mg/story/20191008edi006",
+          "date": "2019-10-08",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Blizzard bans 'Hearthstone' pro for Hong Kong protest support",
+          "url": "https://www.engadget.com/2019-10-08-blizzard-bans-hearthstone-player-for-hong-kong-protest.html",
+          "date": "2019-10-08",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按第二节触发要件第 2 条收录：禁赛、取消奖金是惩罚性后果，报道把原因归于他的涉港言论，暴雪中文官方微博还以「维护国家尊严」定性。date 取暴雪公布处罚之日 10 月 8 日（官网裁决页标 10/08/2019；维基百科作 10 月 7 日，可能是美国时区）；中文微博声明据 IGN 称与英文裁决「大约同时」发布，具体日期未核实。accuser_tier 定为 online：未找到中国官方或官媒就此表态（维基百科称中国政府认为其言行有损国家尊严，引的是 IGN，IGN 原文说的是暴雪／网易微博账号，不是政府），指称方是网易运营的暴雪中文官方账号，既非官方也非官媒，按网民／自媒体一级计；如认为企业账号不宜列为 accusers 或应另立级别，请人工决定。wording 照录《综艺》对微博声明末句的英译；微博中文原文未找到（微博需登录，搜索未见转载），IGN 的英译为「we will protect [or safeguard] our national dignity」，两家措辞略有出入。财新称中国社交媒体上的反应「对吴伟聪的谴责比西方观察者多」，镜周刊称直播引起中国网民愤怒，作为微博网民指称的依据，但未见具体规模数据。缺口：原直播片段已被暴雪删除，未找到来源清楚的转载，原始言行用 PC Gamer 报道代替；他本人事后回应（对 IGN、Inven Global 称处罚不公但尊重）只见 ESPN 转述，未单列。备选蒂芙尼捂右眼广告未采用：同样只有网民级指称，出处更薄。"
     },
     {
       "id": "2019-10-south-park-band-in-china",
@@ -1825,6 +2713,376 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。按「官方或官方默许下的民族主义动员」标准收录（2026-12-21 用户确定）。官媒的说法是「种族歧视」，不是「辱华」原词。1）她退出上海秀没有说明原因，拒签只见《环球时报》说法，该评论自己也说不清楚拒签原因，外交部称不清楚，因果关系没有核实。2）视频由谁发布说法不一：法新社、BuzzFeed 称是妹妹贝拉发的视频，Daily Beast 称是她本人的 Instagram 快拍；视频已删除，没找到原片段，原始言行用 Daily Beast 当时的报道代替。3）微博道歉原帖与推特退出声明的原帖链接没有打开核实，内容据法新社、美联社、Refinery29 等转述；道歉日期法新社写 9 月 1 日，BuzzFeed 写 9 月 8 日，这里写「9 月初」。date 取环球网 11 月 17 日报道（目前找到的最早官媒表态），wording 照录该报道记者原话「非常公开的人种歧视」；网民指称始于 2017 年 2 月，id 用视频发布月份。outcome_tags 里的 cancelled 指她未参加上海秀，原因未证实。"
+    },
+    {
+      "id": "2016-08-mack-horton",
+      "date": "2016-08-07",
+      "target": {
+        "zh": "马克·霍顿（澳大利亚游泳运动员）",
+        "en": "Mack Horton (Australian swimmer)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "澳大利亚",
+        "en": "Australia"
+      },
+      "trigger": {
+        "zh": "里约奥运会男子 400 米自由泳决赛前，霍顿被问及为何不理会孙杨时称「我没时间理会服禁药的骗子」；8 月 6 日夺冠后的记者会上又说「我用『drug cheat』这个词，是因为他药检呈阳性」（指孙杨 2014 年因服用禁用心脏药物被禁赛三个月），拒绝收回。",
+        "en": "Before the men's 400m freestyle final at the Rio Olympics, asked why he had ignored Sun Yang, Horton said he didn't 'have time for drug cheats'; after winning on Aug 6 he told the press conference 'I used the words drug cheat because he tested positive', referring to Sun's three-month suspension in 2014 over a banned heart medication, and refused to retract it."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国游泳协会（中国游泳队领队）",
+            "en": "Chinese Swimming Association (Chinese swim team manager)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国网民",
+            "en": "Chinese internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "极大损害了中澳游泳的感情",
+      "consequences": {
+        "zh": "中国游泳协会 8 月 7 日向澳大利亚游泳协会发正式抗议邮件，称霍顿「恶意进行人身攻击」，其言论「是一种缺乏素质和教养的表现」，「强烈要求该运动员做出道歉」。大批中国网民涌到霍顿的 Instagram 等社交媒体留言辱骂、要求道歉，人民网英文版称有人称他为种族主义者。《环球时报》8 月 8 日社评称霍顿及其支持者代表了「澳大利亚社会的阴暗面」，同日一篇署笔名的评论称澳大利亚是西方人眼中「文明边缘」的国家、早年是英国的「海外监狱」。澳大利亚奥委会代表团团长基蒂·奇勒表示「我们无意道歉」，霍顿未道歉。",
+        "en": "On Aug 7 the Chinese Swimming Association sent a formal protest email to Swimming Australia saying Horton had 'maliciously launched a personal attack', that his remarks showed 'a lack of good manners and upbringing', and 'strongly demanding an apology from this swimmer'. Large numbers of Chinese internet users flooded Horton's Instagram and other accounts with abuse and demands for an apology; People's Daily Online said some called him a racist. A Global Times editorial on Aug 8 said Horton and his backers 'represent the dark side of Australian society', and a pen-name op-ed the same day described Australia as a country 'at the fringes of civilization' and Britain's former 'offshore prison'. Australia's chef de mission Kitty Chiller said 'we have no intention of making an apology', and Horton did not apologise."
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "SBS 中文",
+          "title": "Rio 2016: AOC defends Horton's right to call Chinese rival a 'drug cheat'",
+          "url": "https://www.sbs.com.au/language/chinese/en/article/rio-2016-aoc-defends-hortons-right-to-call-chinese-rival-a-drug-cheat/67vjheud0",
+          "date": "2016-08-08",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "澎湃新闻（新华网稿）",
+          "title": "国际奥委会：将进一步了解霍顿对孙杨进行人身攻击事件",
+          "url": "https://www.thepaper.cn/newsDetail_forward_1510314",
+          "date": "2016-08-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网英文版",
+          "title": "China demands Australian apology after 'malicious' attack on country's swimmers",
+          "url": "https://en.people.cn/n3/2016/0808/c90000-9096500.html",
+          "date": "2016-08-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网英文版",
+          "title": "Chinese netizens bash Australia over swimming spat",
+          "url": "https://en.people.cn/n3/2016/0808/c90000-9096758.html",
+          "date": "2016-08-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报英文版",
+          "title": "Smug Aussie swimmer won’t cloud Rio",
+          "url": "https://www.globaltimes.cn/content/999237.shtml",
+          "date": "2016-08-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Sports Illustrated（美联社稿）",
+          "title": "Australian, Chinese swim officials tangle amid doping feud",
+          "url": "https://www.si.com/olympics/2016/08/08/ap-oly-swm-swimming-feud-1st-ld-writethru",
+          "date": "2016-08-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CNN",
+          "title": "‘No apology’: Fury in China after Australian calls swimmer a drug cheat",
+          "url": "https://amp.cnn.com/cnn/2016/08/08/sport/sun-yang-mack-horton-australia-china",
+          "date": "2016-08-08",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "海湾时报（法新社稿）",
+          "title": "China paper calls Australia 'offshore prison' in drugs row",
+          "url": "https://www.gulf-times.com/story/506407/china-paper-calls-australia-offshore-prison-in-drugs-row",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "AFPBB News",
+          "title": "中国水泳協会、孫楊を「薬物違反者」と発言した豪選手に謝罪を要求",
+          "url": "https://www.afpbb.com/articles/-/3096774",
+          "date": "2016-08-08",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。首选的 2012-07 约翰·伦纳德质疑叶诗文一事未采用：叶诗文时年 16 岁，所有出处都以她为中心，中方官方（国家体育总局蒋志学、中国代表团）和官媒的批评只泛指「一些人」「西方媒体」，未找到点名伦纳德的官方或官媒原文，事件绕不开未成年人；备选西班牙篮球队眯眼照（中方反应很弱，赞助商李宁还为其开脱）和张根硕微博事件（查不到可靠出处）也不合适，故自选同类的体育议题事件霍顿称孙杨「drug cheat」（两人均为成年人，cases.json 无此事件）。date 取 8 月 7 日中国游泳协会发出抗议邮件之日（新华社稿称「7日早些时候」，人民网英文版称游泳队领队周日即 7 日表态）。wording 出自该邮件原文「他的不当言论极大损害了中澳游泳的感情」（据澎湃转载的新华网稿）。级别：中国游泳协会是全国性单项体育协会，代表中国游泳队对外表态，暂按官方计（它与国家体育总局游泳运动管理中心的关系未在已打开的出处中核实）；若认为体育协会不属官方，应降为 state_media（《环球时报》）。人民网英文版称表态人为中国游泳队领队「Xu Qi」，中文全名未在已打开的出处中核实，故未写人名。topic_tags 拿不准：霍顿的话针对孙杨个人的禁药记录，指称方定性为「恶意人身攻击」「缺乏教养」，只有部分网民称其种族主义，按「辱骂或贬低中国人」暂记 stereotype，现有标签都不太贴切，可能需要新议题（如「体育/兴奋剂争端」）。缺霍顿原话视频，原话据 SBS、法新社转述；《环球时报》「海外监狱」那篇署笔名评论原文未找到，据法新社（海湾时报转载）、美联社转述（《时代》周刊把这句话归给《中国日报》，与法新社、美联社不一致，未列入）。网民涌入 Instagram 等社交媒体留言据 CNN、人民网英文版。"
+    },
+    {
+      "id": "2016-07-leon-dai",
+      "date": "2016-07-06",
+      "target": {
+        "zh": "戴立忍（台湾演员、导演）",
+        "en": "Leon Dai (Taiwanese actor and director)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "他出演赵薇执导的电影《没有别的爱》男主角。大陆网民翻出他过去支持台湾太阳花学运、香港占中等社会运动的报道，指其涉「台独」：4 月 25 日赵薇公布主演名单时已有网民质疑，6 月 27 日赵薇在微博发布与他的杀青合影后抵制升温。",
+        "en": "He was cast as the male lead in No Other Love, a film directed by Zhao Wei. Mainland internet users dug up reports of his past support for social movements such as Taiwan's Sunflower Movement and Hong Kong's Occupy Central and accused him of backing \"Taiwan independence\": questions were raised when Zhao announced the cast on April 25, and the boycott intensified after she posted a wrap photo with him on Weibo on June 27."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "共青团中央（官方微博）",
+            "en": "Communist Youth League Central Committee (official Weibo account)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "微博网民",
+            "en": "Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "曾参与“台独”活动",
+      "consequences": {
+        "zh": "7 月 6 日共青团中央官方微博发表长文《赵薇、戴立忍及电影〈没有别的爱〉遭网友普遍谴责抵制》，汇集他支持太阳花学运、占中等活动的报道截图；据自由亚洲电台，文中称网友只要他说一句「我是中国人，台湾属于中国」就会相信他。该文一度无法打开，后恢复，据虎嗅阅读量超过 2700 万。7 月 15 日片方在电影官方微博发表声明，称他表态模糊，「导演和全部投资方集体决定，撤换本部电影的男主演戴立忍」，并「为此前的用人失察向广大网民致歉」。他当晚发表三千多字声明，称「我从来不是台独份子，也从未倡议台独」，对投资方和全体工作人员致歉并支持换角决定。电影此时已拍完，换角需大规模重拍。台湾文化部表示遗憾，称艺术创作自由不应因政治原因受审查。",
+        "en": "On July 6 the Communist Youth League's official Weibo account published a long post titled \"Zhao Wei, Leon Dai and the film No Other Love face widespread condemnation and boycott by netizens\", compiling screenshots of reports on his support for the Sunflower Movement, Occupy Central and other causes; according to Radio Free Asia it said netizens would believe him if he simply said \"I am Chinese, Taiwan belongs to China\". The post was briefly inaccessible and later restored, and Huxiu reported it was read more than 27 million times. On July 15 the production posted a statement on the film's official Weibo saying his position remained vague, that \"the director and all investors collectively decided to replace the film's male lead Leon Dai\", and apologising \"to netizens for our earlier failure in vetting\". That evening he issued a statement of more than 3,000 characters saying \"I have never been a Taiwan independence supporter and have never advocated Taiwan independence\", apologising to the investors and crew and supporting the recasting. Filming had already finished, so the recasting required extensive reshoots. Taiwan's Ministry of Culture expressed regret, saying artistic freedom should not be censored for political reasons."
+      },
+      "topic_tags": [
+        "taiwan",
+        "hong_kong",
+        "religion"
+      ],
+      "outcome_tags": [
+        "removed",
+        "boycott",
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "中国数字时代（转载澎湃新闻）",
+          "title": "【网络民议】演电影以后是不是要查三代？",
+          "url": "https://chinadigitaltimes.net/chinese/?p=535229",
+          "date": "2016-07-14",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台粤语部",
+          "title": "趙薇“跪低” 電影撤換戴立忍",
+          "url": "https://www.rfa.org/cantonese/news/film-07152016101356.html",
+          "date": "2016-07-15",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "虎嗅",
+          "title": "赵薇式教训——以后找演员得把他的Facebook都翻遍",
+          "url": "https://www.huxiu.com/article/156362.html",
+          "date": "2016-07-15",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民政协网（凤凰娱乐稿）",
+          "title": "赵薇新片宣布撤换男主角戴立忍：国家利益高于一切",
+          "url": "https://www.rmzxw.com.cn/c/2016-07-15/920073.shtml",
+          "date": "2016-07-15",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "三立新闻网",
+          "title": "【全文】新片遭換角　戴立忍反擊聲明：我從來不是台獨份子",
+          "url": "https://www.setn.com/news/164772",
+          "date": "2016-07-15",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "中国数字时代（转载戴立忍微博）",
+          "title": "微博 | 台湾演员戴立忍公开信",
+          "url": "https://chinadigitaltimes.net/chinese/535305.html",
+          "date": "2016-07-15",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "台北时报",
+          "title": "Actor replaced in Chinese film over political stance",
+          "url": "https://www.taipeitimes.com/News/front/archives/2016/07/16/2003651127",
+          "date": "2016-07-16",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "台北时报",
+          "title": "Ministry of Culture urges respect for artists' freedom",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2016/07/17/2003651214",
+          "date": "2016-07-17",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "New Bloom",
+          "title": "Leon Dai and Questions of Identity in the Sinophone Entertainment Industry",
+          "url": "https://newbloommag.net/2016/07/17/leon-dai-sinophone-entertainment/",
+          "date": "2016-07-17",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "界面新闻（娱乐硬糖稿）",
+          "title": "网友质疑赵薇事件涉舆论控制，不上头条正成为核心竞争力？",
+          "url": "https://www.jiemian.com/article/743025.html",
+          "date": "2016-07-18",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取共青团中央官方微博长文发布日 7 月 6 日（澎湃新闻经中国数字时代转载、人民政协网转载的凤凰娱乐稿称 7 月 6 日下午，虎嗅、界面也作 7 月 6 日；自由亚洲电台写作「上週四(7日)」，不一致，取多数）；这是唯一一次中央级机构账号表态，网民质疑始于 4 月 25 日。id 月份：被指称的是他多年来参与的社会运动，没有单一言行日期，按被集中指称的月份用 7 月。wording 出自澎湃新闻对团中央长文的转述「文章写道……就有不少网友在评论中指出主演之一戴立忍曾参与“台独”活动」，是团中央转述网友意见，节录关键短语；团中央长文原帖（微博头条文章）未能打开，标题与内容据澎湃、虎嗅、界面、自由亚洲电台转述，各家所引标题略有出入（界面作「一篇文告诉你：赵薇、戴立忍及《没有别的爱》为什么遭网友普遍谴责抵制」）。片方 7 月 15 日声明原帖（图片）未打开，引文据人民政协网转载的凤凰娱乐稿。缺口：没有可放的原始言行出处（他参与社运的原始报道未逐一核实），trigger 内容据虎嗅、New Bloom 转述。topic_tags 加 religion 的依据：自由亚洲电台称团中央长文列出他接受法轮功资助电视台访问的内容，界面转述微博方面解释该文「含某功等敏感词汇」被系统屏蔽，戴立忍声明也专门回应「不曾参加也没有支持其相关团体」；如认为牵强可删。中国数字时代转载页元数据日期为 2016-07-14，但页内引用 7 月 15 日声明，疑为美国时区日期。未找到国台办或外交部就此表态；网传《中国国防报》「底线不可触碰」评论只见标题，未打开原文，未列入。"
+    },
+    {
+      "id": "2016-07-kiko-mizuhara",
+      "date": "2016-07-06",
+      "target": {
+        "zh": "水原希子（模特、演员）",
+        "en": "Kiko Mizuhara (model and actress)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "她被宣布为赵薇执导的电影《没有别的爱》主演之一后，网民翻出三件旧事：2013 年她在 Instagram 上给朋友发布的一张对着天安门竖中指的照片（艾未未的作品）点赞；网传一张据称是她参拜靖国神社的照片；以及一张据称是她站在旭日旗前的合影。",
+        "en": "After she was announced as one of the leads of No Other Love, directed by Zhao Wei, internet users dug up three things: in 2013 she had \"liked\" a friend's Instagram post showing a middle finger raised at Tiananmen (a work by Ai Weiwei); a photo said to show her visiting Yasukuni Shrine; and a group photo said to show her in front of the Rising Sun flag."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "共青团中央（官方微博）",
+            "en": "Communist Youth League Central Committee (official Weibo account)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "微博网民",
+            "en": "Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "曾为辱华照片点赞",
+      "consequences": {
+        "zh": "7 月 6 日共青团中央官方微博长文转述网友意见，称她「曾为辱华照片点赞」，据虎嗅还提到她疑曾参拜靖国神社。7 月 15 日晚她在秒拍、微博发布约五分钟的道歉视频，用英语向中国人、特别是网上感到愤怒的人致歉，否认靖国神社和旭日旗照片中的人是她，就 2013 年给朋友的天安门照片点赞一事道歉，称约一小时后已取消点赞、朋友也删了照片，并用中文谈爱与和平。据中国数字时代转引，视频获逾 9 万次转发、14 万条评论。J-CAST 称靖国神社照片中的人实为其妹水原佑果。界面新闻、虎嗅称赵薇 7 月 11 日在微博说水原希子最终未参演该片，与《日本时报》称她是该片主演的说法不一致。",
+        "en": "On July 6 the Communist Youth League's official Weibo account, relaying netizens' comments, said she \"had liked insulting-to-China photos\"; according to Huxiu it also raised the claim that she might have visited Yasukuni Shrine. On the night of July 15 she posted a roughly five-minute apology video on Miaopai and Weibo, apologising in English to Chinese people, especially those angry online; she denied being the person in the Yasukuni and Rising Sun flag photos, apologised for liking the friend's Tiananmen photo in 2013, saying she removed the like within about an hour and her friend deleted the photo, and spoke in Mandarin about love and peace. China Digital Times reported the video drew more than 90,000 shares and 140,000 comments. J-CAST said the woman in the Yasukuni photo was actually her younger sister Yuka Mizuhara. Jiemian and Huxiu reported that Zhao Wei said on Weibo on July 11 that Mizuhara ultimately did not appear in the film, which conflicts with the Japan Times describing her as its star."
+      },
+      "topic_tags": [
+        "history",
+        "symbols"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "中国数字时代（转载澎湃新闻）",
+          "title": "【网络民议】演电影以后是不是要查三代？",
+          "url": "https://chinadigitaltimes.net/chinese/?p=535229",
+          "date": "2016-07-14",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "虎嗅",
+          "title": "赵薇式教训——以后找演员得把他的Facebook都翻遍",
+          "url": "https://www.huxiu.com/article/156362.html",
+          "date": "2016-07-15",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "J-CAST ニュース",
+          "title": "水原希子を襲った「中国侮辱」騒動　動画で釈明した「3つの疑惑」とは",
+          "url": "https://www.j-cast.com/2016/07/16272725.html?p=all",
+          "date": "2016-07-16",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "日本时报",
+          "title": "Actress Mizuhara makes apology video following anti-China accusations",
+          "url": "https://www.japantimes.co.jp/culture/2016/07/19/entertainment-news/actress-mizuhara-makes-apology-video-following-anti-china-accusations/",
+          "date": "2016-07-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "China Digital Times",
+          "title": "Searching for the Best Apology to China",
+          "url": "https://chinadigitaltimes.net/2016/07/searching-best-apology-china/",
+          "date": "2016-07-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（404文库）",
+          "title": "【404文库】公元1874 ｜你们爱国，我也爱；同时，还爱赵薇",
+          "url": "https://chinadigitaltimes.net/chinese/?p=535330",
+          "date": "2016-07-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "界面新闻（娱乐硬糖稿）",
+          "title": "网友质疑赵薇事件涉舆论控制，不上头条正成为核心竞争力？",
+          "url": "https://www.jiemian.com/article/743025.html",
+          "date": "2016-07-18",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。与同批的戴立忍条目出自同一场风波（团中央同一篇长文），按协调方分配单列；如认为应合并请人工决定。date 取共青团中央官方微博长文 7 月 6 日（日期考证见戴立忍条目），网民质疑早在 4 月 25 日公布主演名单时就已出现（据澎湃转述）。id 月份用 7 月：被指称的点赞发生在 2013 年，靖国神社、旭日旗照片日期不明，按被集中指称和道歉的月份计。wording 出自澎湃新闻（中国数字时代转载）对团中央长文的转述「文章写道……另一位主演水原希子曾为辱华照片点赞」，是团中央转述网友意见；团中央原帖未能打开。道歉视频原帖（秒拍／微博）未打开，内容据 J-CAST、《日本时报》、中国数字时代英文版转述；发布平台 J-CAST 作秒拍、《日本时报》作微博，均写入。缺口：没有原始言行出处（三张照片及点赞记录均未找到可靠存档）；未找到中国官媒自己的报道；BBC 2016-07-18《Why a US-Japan actress apologised to China》只见维基百科引注，未能打开，未列入。拿不准：她是否最终出现在该片中各方说法不一（见 consequences）；自由亚洲电台粤语部 7 月 19 日报道称她与戴立忍同「被指支持台獨」，与其他出处不符，未采用。topic_tags：靖国神社、旭日旗 → history；对天安门竖中指的照片 → symbols。"
     },
     {
       "id": "2016-06-lady-gaga",
@@ -2721,6 +3979,155 @@
       "review_note": "历史回填。date 取外交部发言人刘为民在例行记者会上表态之日（北京时间 2011 年 12 月 21 日，美联社、CBS 当天报道；美国之音页面所标 12 月 20 日晚为美国时间），id 用探访发生的 12 月。wording 照录美联社英译的刘为民原话（NBC、CBS、Deseret 所载美联社稿一致）；路透社版本（据 IBTimes、中国数字时代）作 If he wants to create news, I don't think that would be welcomed by China。未找到外交部官网 12 月 21 日记者会实录（检索未见，可能实录未收此问答），也未找到中文官媒原文，中文原话只见于新唐人报道（「整个事情应该感到尴尬的是贝尔，而不是中国」），因不属可信媒体清单未列入。收录理由：外交部点名批评并称其「制造新闻」在华不受欢迎，属官方把具体人物当作对华挑衅一方公开批评；但无惩罚性后果，也未见官媒或网民的进一步动员。CNN 原始报道页内嵌 CNN 现场视频（Stan Grant 报道，2 分 45 秒），format 按文章页填写。缺贝尔本人对外交部批评的回应。"
     },
     {
+      "id": "2010-10-thorbjorn-jagland-nobel-committee",
+      "date": "2010-10-08",
+      "target": {
+        "zh": "挪威诺贝尔委员会及其主席托比约恩·雅格兰（挪威前首相）",
+        "en": "Norwegian Nobel Committee and its chairman Thorbjørn Jagland (former Norwegian prime minister)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "挪威",
+        "en": "Norway"
+      },
+      "trigger": {
+        "zh": "2010 年 10 月 8 日，雅格兰在奥斯陆宣布挪威诺贝尔委员会将 2010 年诺贝尔和平奖授予在押的刘晓波，表彰他「为中国基本人权进行的长期非暴力斗争」。",
+        "en": "On Oct 8, 2010, Jagland announced in Oslo that the Norwegian Nobel Committee had awarded the 2010 Nobel Peace Prize to the imprisoned Liu Xiaobo 'for his long and non-violent struggle for fundamental human rights in China'."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人马朝旭",
+            "en": "MFA spokesperson Ma Zhaoxu"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人姜瑜",
+            "en": "MFA spokesperson Jiang Yu"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "对和平奖的亵渎",
+      "consequences": {
+        "zh": "马朝旭当晚答记者问称，诺委会把和平奖授予刘晓波「完全违背了该奖项的宗旨，也是对和平奖的亵渎」，并「会给中挪关系带来损害」。原定 10 月 13 日的中挪渔业部长级会晤随即被取消。12 月，姜瑜称颁奖是「政治闹剧」、诺委会的决定「不能代表世界大多数人」，外媒报道她称诺委会成员是「小丑」；在中国施压抵制下，除中国外另有 18 国未出席 12 月 10 日颁奖礼。此后中挪政治关系冻结六年，期间双边自贸谈判暂停、挪威三文鱼对华出口受限，直到 2016 年 12 月两国宣布关系正常化。此前 6 月，外交部副部长傅莹曾在奥斯陆警告诺贝尔研究所，授奖会被视为「不友好行为」。",
+        "en": "That evening Ma said awarding the prize to Liu 'completely violates the purpose of the prize and is a desecration of the Peace Prize', and 'will harm China-Norway relations'. A China-Norway fisheries ministers' meeting set for Oct 13 was then cancelled. In December Jiang Yu called the ceremony a 'political farce' and said the committee's decision 'cannot represent the majority of the world'; foreign media reported she called committee members 'clowns'. Amid Chinese pressure for a boycott, 18 countries besides China stayed away from the Dec 10 ceremony. Political ties between China and Norway were frozen for six years, with free-trade talks suspended and Norwegian salmon facing restrictions in China, until the two sides normalised relations in December 2016. Earlier, in June, Vice Foreign Minister Fu Ying had warned the Nobel Institute in Oslo that such an award would be seen as 'an unfriendly act'."
+      },
+      "topic_tags": [
+        "human_rights"
+      ],
+      "outcome_tags": [
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "NobelPrize.org",
+          "title": "The Nobel Peace Prize 2010 - Press release",
+          "url": "https://www.nobelprize.org/prizes/peace/2010/press-release/",
+          "date": "2010-10-08",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部（互联网档案馆存档）",
+          "title": "外交部发言人马朝旭答记者问",
+          "url": "http://web.archive.org/web/20120618102157/http://www.fmprc.gov.cn/chn/gxh/tyb/fyrbt/t759532.htm",
+          "date": "2010-10-08",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中国新闻网（新华网稿）",
+          "title": "外交部：诺委会授予刘晓波和平奖是对该奖的亵渎",
+          "url": "http://www.chinanews.com.cn/gn/2010/10-08/2573424.shtml",
+          "date": "2010-10-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "光明日报（新华社稿）",
+          "title": "诺委会授予刘晓波和平奖是对该奖的亵渎",
+          "url": "https://epaper.gmw.cn/gmrb/html/2010-10/09/nw.D110000gmrb_20101009_5-08.htm",
+          "date": "2010-10-09",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "外交部发言人姜瑜答记者问",
+          "url": "https://www.fmprc.gov.cn/fyrbt_673021/dhdw_673027/201012/t20101210_5431810.shtml",
+          "date": "2010-12-10",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "NBC News（美联社稿）",
+          "title": "China-Norway summit cancelled amid Nobel spat",
+          "url": "https://www.nbcnews.com/id/wbna39611034",
+          "date": "2010-10-11",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "自由欧洲电台",
+          "title": "Nobel Committee Says Peace Prize Not Against China",
+          "url": "https://www.rferl.org/a/china_dissident_nobel_peace_prize/2243158.html",
+          "date": "2010-12-09",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "日本时报（路透稿）",
+          "title": "Norway and China normalize ties after Nobel Peace Prize flap",
+          "url": "https://www.japantimes.co.jp/news/2016/12/19/asia-pacific/norway-china-normalize-ties-nobel-peace-prize-flap",
+          "date": "2016-12-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "基督教科学箴言报",
+          "title": "Norway, China restore ties after Nobel Peace Prize foofaraw",
+          "url": "https://www.csmonitor.com/World/2016/1219/Norway-China-restore-ties-after-Nobel-Peace-Prize-foofaraw",
+          "date": "2016-12-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "半岛电视台",
+          "title": "Chinese anger at Nobel Prize choice",
+          "url": "https://www.aljazeera.com/news/2010/10/9/chinese-anger-at-nobel-prize-choice",
+          "date": "2010-10-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "半岛电视台",
+          "title": "China defiant over Nobel pressure",
+          "url": "https://www.aljazeera.com/news/2010/12/9/china-defiant-over-nobel-pressure",
+          "date": "2010-12-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（转载法新社稿）",
+          "title": "China Warns Norway Against Peace Nobel for Dissident",
+          "url": "https://chinadigitaltimes.net/2010/09/china-warns-norway-against-peace-nobel-for-dissident/",
+          "date": "2010-09-28",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取 10 月 8 日外交部发言人马朝旭答记者问（授奖当天，最早也最权威的官方表态）。wording 出自该答问原句「诺委会把和平奖授予这样一个人，完全违背了该奖项的宗旨，也是对和平奖的亵渎」，据外交部旧站页面的互联网档案馆存档（原链接现跳转到外交部首页），新华社稿（中新网、光明日报）一致。按收录规则：外交部点名的是「诺贝尔委员会」「诺委会」「挪威诺委会」，没有点名雅格兰本人；雅格兰是以主席身份宣布授奖的人，故以委员会及其主席为对象，target_type 按雅格兰前首相身份记 politician。冻结关系、三文鱼限制等后果主要落在挪威国家层面。姜瑜「小丑」一说未找到中文实录（12 月 10 日实录里只有「政治闹剧」等语），据半岛电视台、自由欧洲电台转述，未作 wording。傅莹警告一事出自诺贝尔研究所所长伦德斯塔德对挪威通讯社的转述（中国数字时代转载），中方未公开证实。未找到《环球时报》等官媒点名雅格兰的原文。"
+    },
+    {
       "id": "2010-02-obama-dalai-lama",
       "date": "2010-02-19",
       "target": {
@@ -2989,6 +4396,133 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。按「官方或官方默许下的民族主义动员」标准收录（2026-12-21 用户确定）。驻墨尔本总领馆要求撤片属官方施压；wording 出自新华社电讯引述的和统会副会长陈蔚东，官方表态本身的理由是热比娅被指为「民族分裂分子」。原疑点（已按新标准处理）：已打开的官方表态（驻墨尔本总领馆要求撤片、驻澳使馆官员反对放映、外交部秦刚 7 月 16 日称反对为热比娅提供舞台）都没有「伤害中国人民感情」「辱华」一类说法，理由是热比娅被指为「民族分裂分子」；唯一的「伤害到中国人民的感情」出自新华社 8 月 2 日电（央视网 8 月 3 日转载）引述的澳大利亚首都地区和平统一促进会副会长陈蔚东，他不是官方或官媒，且说的是电影节「邀请热比娅来访的做法」，不是影片本身。撤片等后果在报道中被归因于抗议放映热比娅纪录片、邀请她访澳，而不是「伤害感情」这一指称。其他说明：date 取含 wording 的新华社电讯日期 2009-08-02（央视网转载页日期为 8 月 3 日），id 月份用总领馆致电施压、导演撤片的 7 月。秦刚 7 月 16 日记者会实录的使馆转载页已失效，未找到可打开的原文，故未列出处。总领馆施压只有电影节总监的转述（VOA、RFA），总领馆方面没有书面声明。撤片数量各报道不一（3、4、6、7 部），consequences 用新华社 8 月 2 日的 7 部。VOA 页面显示的日期是 2009-11-02，与网址中的 2009-07-16 不符，故没填日期。影片本身没有找到来源清楚的官方预告片，原始言行只放了电影节节目档案页。"
+    },
+    {
+      "id": "2009-02-pierre-berge-christies-bronzes",
+      "date": "2009-02-24",
+      "target": {
+        "zh": "皮埃尔·贝尔热（伊夫·圣罗兰品牌联合创始人）与佳士得拍卖行",
+        "en": "Pierre Bergé (co-founder of Yves Saint Laurent) and Christie's"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "trigger": {
+        "zh": "佳士得 2009 年 2 月 23 日至 25 日在巴黎拍卖贝尔热与已故设计师伊夫·圣罗兰的藏品，其中包括 1860 年英法联军从圆明园劫掠的鼠首、兔首铜像。中方要求撤拍期间，贝尔热周末接受法国电台采访称，只要中国宣布践行人权、「还西藏人自由」并接受达赖喇嘛回国，他就乐意亲自把两件铜像送回圆明园。",
+        "en": "From Feb 23 to 25, 2009, Christie's auctioned in Paris the collection of Pierre Bergé and the late designer Yves Saint Laurent, including the rat and rabbit bronze heads looted from the Old Summer Palace by British and French troops in 1860. As China demanded their withdrawal, Bergé told French radio over the weekend that if China declared it would apply human rights, 'give the Tibetans back their freedom' and accept the Dalai Lama, he would gladly bring the two heads back to the Summer Palace himself."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人马朝旭",
+            "en": "MFA spokesperson Ma Zhaoxu"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "国家文物局",
+            "en": "State Administration of Cultural Heritage"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua News Agency"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "严重损害中国人民的……民族感情",
+      "consequences": {
+        "zh": "马朝旭 2 月 24 日称拍卖圆明园文物「有悖于相关国际公约的基本精神，将严重损害中国人民的文化权益和民族感情」，并就贝尔热的提议称「打着人权的旗号侵犯中国人民的基本文化权利，这本身就是荒谬的」；新华社 2 月 25 日评论点名贝尔热「以“人权”绑架文物」，「既荒唐又可悲」。国家文物局 2 月 17 日致函佳士得要求撤拍未果，两件铜像 2 月 25 日各以 1400 万欧元被电话竞拍者拍下；国家文物局 2 月 26 日发表声明称拍卖将对佳士得在华发展造成严重影响，并通知各地文物进出境审核机构严格审核佳士得及其代理人、雇员申报进出境的文物，要求提供合法来源证明。竞拍者蔡铭超 3 月 2 日表示不会付款，贝尔热称若对方不付款就保留铜像。",
+        "en": "On Feb 24 Ma said auctioning Old Summer Palace relics 'runs against the basic spirit of relevant international conventions and will seriously harm the cultural rights and national feelings of the Chinese people', and, of Bergé's offer, that 'infringing the Chinese people's basic cultural rights under the banner of human rights is itself absurd'. A Feb 25 Xinhua commentary named Bergé for 'kidnapping cultural relics with human rights', calling it 'absurd and pitiful'. The heritage administration had written to Christie's on Feb 17 asking it to withdraw the lots; the sale went ahead and the two heads sold on Feb 25 for 14 million euros each to a telephone bidder. On Feb 26 the administration said the sale would seriously affect Christie's development in China and ordered heritage entry-exit offices to strictly check items Christie's, its agents and employees seek to bring in or out of China, requiring proof of legal provenance. The winning bidder, Cai Mingchao, said on March 2 he would not pay, and Bergé said he would keep the heads if payment was not made."
+      },
+      "topic_tags": [
+        "history",
+        "tibet",
+        "human_rights"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "洛杉矶时报（互联网档案馆存档）",
+          "title": "Bronze heads gnaw at China",
+          "url": "https://web.archive.org/web/20090227084920/http://www.latimes.com/news/nationworld/world/la-fg-zodiac24-2009feb24,0,936006.story",
+          "date": "2009-02-24",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中国驻菲律宾大使馆（外交部实录转载）",
+          "title": "2009年2月24日外交部发言人马朝旭举行例行记者会",
+          "url": "http://ph.china-embassy.gov.cn/fyrth/200902/t20090224_1228604.htm",
+          "date": "2009-02-24",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "央视国际（新华社英文稿）",
+          "title": "China says auction of looted sculptures will seriously hurt national sentiment",
+          "url": "https://www.cctv.com/english/20090225/101189.shtml",
+          "date": "2009-02-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪军事（解放军报转载新华社评论）",
+          "title": "用“人权”绑架文物荒唐可悲！",
+          "url": "http://mil.news.sina.com.cn/2009-02-26/0736543545.html",
+          "date": "2009-02-26",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国驻菲律宾大使馆（外交部实录转载）",
+          "title": "2009年2月26日外交部发言人马朝旭举行例行记者会",
+          "url": "http://ph.china-embassy.gov.cn/fyrth/200902/t20090226_1228612.htm",
+          "date": "2009-02-26",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新华网英文版（互联网档案馆存档）",
+          "title": "China tightens control on Christie's after auction",
+          "url": "https://web.archive.org/web/20090301031650/http://news.xinhuanet.com/english/2009-02/26/content_10901300.htm",
+          "date": "2009-02-26",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "BBC",
+          "title": "China 'patriot' sabotages auction",
+          "url": "http://news.bbc.co.uk/2/hi/asia-pacific/7918128.stm",
+          "date": "2009-03-02",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音中文网",
+          "title": "中国拒绝以人权换圆明园兽首",
+          "url": "https://www.voachinese.com/a/a-21-n2009-02-24-voa45-61319597/1023188.html",
+          "date": "2009-02-24",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取 2 月 24 日外交部例行记者会：这是官方首次就贝尔热的人权条件公开表态（国家文物局 2 月 17 日致函佳士得，但 2 月 24 日才公布）。wording 节录自马朝旭当天答问原句「拍卖圆明园文物有悖于相关国际公约的基本精神，将严重损害中国人民的文化权益和民族感情」（实录据驻菲律宾使馆转载页），新华社 2 月 25 日评论点名贝尔热时用了同样说法。注意：外交部这句话针对的是拍卖本身，答问中未点名贝尔热或佳士得（问题里提到「法国佳士得公司」和「铜像持有人」），回应贝尔热的是「打着人权的旗号……荒谬」一句；点名贝尔热的是新华社评论，点名佳士得的是国家文物局声明和通知。外交部官网未找到这两天的实录页面，用使馆转载。贝尔热电台采访原片段未找到，原话据洛杉矶时报转述。国家文物局 2 月 26 日声明与通知的中文原文未找到，据新华网英文版存档；「严重影响」为英文 serious effects 的回译。outcome 记 ban，指国家文物局对佳士得进出境文物的限制措施。据维基百科条目所引 chinaSMACK，网民中出现反法情绪，未打开原文，未写入；另有报道称贝尔热后来说曾受到死亡威胁，相关页面（fashionnetwork）无法打开，未写入。"
     },
     {
       "id": "2008-12-sarkozy-dalai-lama",
@@ -4120,6 +5654,115 @@
       "review_note": "历史回填。date 取国家广电总局发出停播通知之日（12 月 3 日，据中新网、京华时报所载时间表）；id 用广告在华播出的月份（中文报道称 11 月下旬在央视体育频道播出）。wording 出自广电总局通知所引《广播电视广告播放管理暂行办法》第七条原文，通知全文据中新网 12 月 6 日转述，未找到广电总局官网原件。通知本身未用「辱华」「伤害感情」字样，但中新网标题称其「涉嫌侮辱国人」，美联社报道称政府认定广告 insults national dignity，属于「导致明确后果且报道把原因归于上述指称」。原始广告片为个人上传（2009 年），官方渠道未见留存。曾检索到的 China Daily 英文报道链接均已失效，未列入。"
     },
     {
+      "id": "2004-09-nippon-paint-dragon-ad",
+      "date": "2004-09-23",
+      "target": {
+        "zh": "立邦漆《龙篇》平面广告（李奥贝纳广州分公司制作）",
+        "en": "Nippon Paint 'Dragon' print ad (by Leo Burnett Guangzhou)"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "《国际广告》杂志 2004 年 9 月号第 48 页刊登李奥贝纳广告公司广州分公司为立邦「木器清漆」设计的平面广告《龙篇》：中式亭子的两根立柱各盘一条龙，涂了立邦漆、色彩光鲜的一根柱子上的龙滑落在地，杂志所附点评称「创意非常棒，戏剧化地表现了产品的特点」。",
+        "en": "Page 48 of the September 2004 issue of International Advertising magazine carried 'Dragon', a print ad Leo Burnett's Guangzhou branch designed for Nippon Paint's wood varnish: a Chinese pavilion has a dragon coiled around each of its two pillars, and the dragon on the glossy pillar painted with Nippon Paint has slid to the ground. The accompanying commentary called it 'a brilliant idea that dramatically shows the product's features'."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "网民（含人民网「网友热评」选登的留言）",
+            "en": "Internet users (including comments selected by People's Daily Online)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "有损国格的广告",
+      "consequences": {
+        "zh": "网民称「龙是中国的象征，怎么能遭到这样的戏弄」，要求立邦「向中国人民道歉」，并有人号召抵制立邦漆。李奥贝纳发声明称广告意在用夸张手法表现产品光滑，对造成的影响「始料不及，深感遗憾」；《国际广告》杂志社 9 月 24 日向《北京晨报》发声明，对读者的批评「表示歉意」，称《龙篇》并非杂志刊登的商业广告，只是在一篇文章中被提及。未见立邦公司公开回应或抵制实际发生的报道。",
+        "en": "Internet users said 'the dragon is a symbol of China, how can it be mocked like this', demanded that Nippon Paint 'apologise to the Chinese people', and some called for a boycott of its paint. Leo Burnett issued a statement saying the ad used exaggeration to show the paint's smoothness and that it 'did not anticipate and deeply regrets' the impact; on Sept 24 International Advertising sent a statement to the Beijing Morning Post 'expressing apology' to readers, saying 'Dragon' was not a commercial ad run by the magazine but was mentioned in one of its articles. No public response from Nippon Paint itself, and no actual boycott, was reported."
+      },
+      "topic_tags": [
+        "symbols"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "新浪财经（北京晨报稿）",
+          "title": "立邦漆广告中“盘龙滑落”画面引起争议(图)",
+          "url": "https://finance.sina.cn/sa/2004-09-23/detail-ikkntiak8395265.d.html",
+          "date": "2004-09-23",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "网易新闻（交锋专题）",
+          "title": "立邦漆滑倒中国龙,是创意还是挑衅?",
+          "url": "http://news.163.com/special/j/jiaofeng040923.html",
+          "date": "2004-09-23",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网（互联网档案馆存档）",
+          "title": "28日网友留言精选：有损国格 国际广告判别力何在",
+          "url": "http://web.archive.org/web/20050126091618/http://www.people.com.cn:80/GB/guandian/35534/2825369.html",
+          "date": "2004-09-28",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪财经（北京晨报稿）",
+          "title": "立邦漆盘龙广告作品事件后续 杂志社向读者致歉",
+          "url": "https://finance.sina.cn/sa/2004-09-25/detail-ikkntiak8401653.d.html",
+          "date": "2004-09-25",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "搜狐",
+          "title": "立邦漆“龙”广告起争议 中国象征被戏弄？(图)",
+          "url": "https://m.sohu.com/n/222185937/",
+          "date": "2004-09-23",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪新闻（浙江在线转北京晨报稿）",
+          "title": "立邦漆广告侮辱\"中国龙\"形象 引起轩然大波 (图)",
+          "url": "http://news.sina.com.cn/c/2004-09-25/10583767377s.shtml",
+          "date": "2004-09-25",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪财经（人民网稿）",
+          "title": "时评 立邦漆广告“盘龙滑落”道歉还是炒作",
+          "url": "https://finance.sina.cn/sa/2004-09-27/detail-ikkntiak8405293.d.html",
+          "date": "2004-09-27",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国日报网（上海星报稿，互联网档案馆存档）",
+          "title": "Controversial Japan ads draw Chinese anger",
+          "url": "http://web.archive.org/web/20260729180709/https://www.chinadaily.com.cn/english/doc/2004-12/22/content_402391.htm",
+          "date": "2004-12-22",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取 9 月 23 日：《北京晨报》（记者杨丽丽）当天最早报道网民指称，称广告「几天来」在网上掀起轩然大波，网民发帖的确切起始日查不到；id 用杂志出刊月份 2004-09。wording 出自人民网 9 月 28 日「网友留言精选」中网民原话「对于如此显而易见的有损国格的广告」；该页注明「留言仅表达网友观点，不代表人民网立场」，人民网 9 月 27 日时评反而质疑杂志社道歉是炒作，故未把人民网算作指称方，级别定为 online（出处里的人民网、中国日报只标来源级别）。未见官方或中央级官媒以自身口吻指称。缺「原始言行」出处：广告原图未找到来源清楚的在线原件（Lürzer's Archive 有一条 Nippon Paint 条目但无法打开，未核实是否即此广告）。李奥贝纳声明全文未找到，据《北京晨报》转述；纽约时报 2004 年 10 月 4 日报道（MediaPost 列出标题）未能打开，未列入。中国日报原链接已 404，用互联网档案馆存档。另有学术文章称立邦方面后来说该作品只是代理公司的「创意练习稿」、从未投放，未找到可打开的原始出处，未写入。"
+    },
+    {
       "id": "2003-12-toyota-prado-ad",
       "date": "2003-12",
       "target": {
@@ -4549,6 +6192,122 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取参拜当天 8 月 13 日：外交部发言人当天下午答记者问、副部长王毅当天约见日本驻华大使阿南惟茂交涉，均为当日最早且最权威的表态。wording 出自外交部发言人答问原句「伤害了中国人民和亚洲广大受害国人民的感情」，全句 20 字超出 15 字上限，故用省略号节录；王毅交涉辞同句。未在外交部官网找到 2001 年答问的原始实录，指称原文据新浪转载的中国新闻网、中国日报网站、新华网当日稿件；中国日报网站稿称章启月「在一份声明中」作此表述，中新网稿为问答体，两者文字一致。原始言行未找到参拜现场视频，用《日本时报》刊登的小泉谈话译文代替；日本首相官邸与外务省的原始页面未能打开。全国人大外委会谈话用的是「伤害了……亚洲各国人民的感情」，《人民日报》评论员文章称「极大地伤害了中国人民的感情」。没有道歉、下架等后果，故省略 consequences。小泉 2006 年 8 月 15 日的参拜另成一条。"
+    },
+    {
+      "id": "2000-10-gao-xingjian-nobel",
+      "date": "2000-10-13",
+      "target": {
+        "zh": "高行健（法籍华裔作家、2000 年诺贝尔文学奖得主）",
+        "en": "Gao Xingjian (French-Chinese writer, 2000 Nobel laureate in Literature)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "trigger": {
+        "zh": "2000 年 10 月 12 日获瑞典文学院授予诺贝尔文学奖。高行健的剧作自 1986 年起在大陆被禁演，他 1987 年离开中国、定居巴黎；瑞典文学院新闻公报称其小说《一个人的圣经》的核心是清算文革。",
+        "en": "On Oct 12, 2000 the Swedish Academy awarded him the Nobel Prize in Literature. His plays had been banned in mainland China since 1986 and he left China in 1987 to live in Paris; the Academy's press release said his novel One Man's Bible centers on settling the score with the Cultural Revolution."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国作家协会有关负责人（接受新华社采访）",
+            "en": "Unnamed official of the China Writers Association (interviewed by Xinhua)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人朱邦造",
+            "en": "MFA spokesperson Zhu Bangzao"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "别有用心的政治目的，不值一评",
+      "consequences": {
+        "zh": "获奖消息公布后大陆媒体基本保持沉默；高行健作品此前已在大陆被禁，获奖后大陆读者仍无法读到。",
+        "en": "Mainland media largely stayed silent on the award; Gao's works, already banned in mainland China, remained unavailable to readers there after the prize."
+      },
+      "topic_tags": [
+        "regime"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "NobelPrize.org",
+          "title": "Nobel Prize in Literature 2000 - Press release",
+          "url": "https://www.nobelprize.org/prizes/literature/2000/press-release/",
+          "date": "2000-10-12",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "图文：瑞典文学院授予高行健诺贝尔文学奖",
+          "url": "https://www.chinanews.com.cn/2000-10-12/26/50417.html",
+          "date": "2000-10-12",
+          "tier": "state_media",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "China's Gao Wins Literature Nobel",
+          "url": "https://www.cbsnews.com/news/chinas-gao-wins-literature-nobel/",
+          "date": "2000-10-12",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（新华网稿）",
+          "title": "中国作协负责人指出诺贝尔文学奖被用于政治目的",
+          "url": "https://news.sina.com.cn/china/2000-10-13/134664.html",
+          "date": "2000-10-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中新社稿）",
+          "title": "朱邦造指出别有政治目的的诺贝尔文学奖不值一评",
+          "url": "https://news.sina.com.cn/china/2000-10-17/135780.html",
+          "date": "2000-10-17",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "title": "Nobel Prize Winner: Gao Xingjian",
+          "url": "https://www.pbs.org/newshour/show/nobel-prize-winner-gao-xingjian",
+          "date": "2001-02-27",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中国数字时代",
+          "title": "余杰：不能沉默——我看高行健的获奖",
+          "url": "https://chinadigitaltimes.net/chinese/76786.html",
+          "date": "2010-06-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Times Higher Education",
+          "title": "Astute decision by the academy or deliberate provocation of China?",
+          "url": "https://www.timeshighereducation.com/features/astute-decision-by-the-academy-or-deliberate-provocation-of-china/158179.article",
+          "date": "2001-03-16",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取最早一次指称：新华网 2000 年 10 月 13 日电，中国作协有关负责人称诺贝尔文学奖「实质上已被用于政治目的，失去了权威性」；最权威的一次是 10 月 17 日外交部例行记者会上朱邦造的表态。wording 出自中新社 10 月 17 日电（新浪转载）所引朱邦造原话「诺贝尔文学奖已经被用于别有用心的政治目的，不值一评」，节录 14 字。两份中文原文均在新浪打开核对；未找到外交部官网当日记者会实录。中国作协是党领导的人民团体，本条把其负责人归为 official，若按更严口径可改为 state_media，不影响 accuser_tier（朱邦造为 official）。检索摘要称美联社 10 月 13 日报道外交部当天另有一份未点名高行健的简短声明（「for political purposes with ulterior motives」），但 News24 转载页已失效，未收。consequences 中「媒体沉默」据余杰评论（2000 年旧文，中国数字时代 2010 年转载），「作品在大陆仍读不到」据 PBS 2001 年访谈中本人所述及 Times Higher Education 文章；「1986 年起被禁演、1987 年离开中国」据 CBS 报道所引瑞典文学院材料；作品被禁早于获奖，故 outcome_tags 打 none。topic_tags 打 regime：高行健作品因政治内容在大陆被禁、获奖作品清算文革，指称方定性为「政治目的」。"
     },
     {
       "id": "2000-05-a-mei-national-anthem",
@@ -5300,6 +7059,201 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取 6 月 16 日国务院台办发言人谈话：这是访美后官方首次点名指其「鼓吹国家分裂，宣扬“两个中国”」并宣布第二次汪辜会谈不能如期举行，wording 照录该谈话原句（据《人民日报》6 月 17 日刊新华社北京 6 月 16 日电）。id 月份按访美及演讲所在的 6 月。5 月 23 日外交部声明主要针对美国政府批准访问，但也指其「度假外交」「过境外交」制造「两个中国」，故一并列为指称出处；声明中「无视十二亿中国人民的民族感情」指美国政府，未用作 wording。最权威的点名批判是 7 月 24–27 日《人民日报》评论员与新华社评论员联名的「四评李登辉在康奈尔大学的演讲」（已打开一评、四评原文；一评称其「必将身败名裂，沦为中华民族的千古罪人」，四评标题「李登辉是破坏两岸关系的罪人」）。《人民日报》原文据 rmrb.zhouenlai.info 的人民日报数据库镜像（非人民网官方页面），未找到人民网官方公开页；外交部官网无 1995 年实录。中时戚嘉林文称四评自 6 月 23 日起刊出，与《人民日报》版面日期（7 月 24–27 日）不符，以版面为准。召回大使、导弹演习主要针对美国政府和台湾当局，consequences 照报道记述；outcome 只标 cancelled（汪辜会谈）。未找到纽约时报、美联社当时报道的可打开页面（华盛顿邮报 1995-06-17 报道页面打不开）。"
+    },
+    {
+      "id": "1994-05-shigeto-nagano",
+      "date": "1994-05",
+      "target": {
+        "zh": "永野茂门（日本法务大臣）",
+        "en": "Shigeto Nagano (Justice Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "就任羽田孜内阁法务大臣约一周后接受《每日新闻》采访，称「南京大屠杀是捏造的」，并称把太平洋战争称为侵略战争是错误的；采访于 1994 年 5 月 4 日刊出。",
+        "en": "About a week after becoming justice minister in Tsutomu Hata's cabinet, he told the Mainichi Shimbun that the Nanjing Massacre was \"a fabrication\" and that it was a mistake to call the Pacific War a war of aggression; the interview was published on May 4, 1994."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人吴建民",
+            "en": "MFA spokesperson Wu Jianmin"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "made representations to the Japanese side over the history-distorting remarks",
+      "consequences": {
+        "zh": "首相羽田孜称其发言不妥；永野于 5 月 6 日召开记者会撤回发言并道歉，5 月 7 日仍被迫辞职，就任仅约 10 天。",
+        "en": "Prime Minister Tsutomu Hata called the remark inappropriate; Nagano retracted it and apologized at a press conference on May 6, but was forced to resign on May 7, about 10 days after taking office."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "Christian Science Monitor",
+          "title": "Japan's Justice Minister Resigns",
+          "url": "https://www.csmonitor.com/1994/0509/09021.html",
+          "date": "1994-05-09",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Japanese PM blasts minister for comments",
+          "url": "https://www.upi.com/Archives/1994/05/06/Japanese-PM-blasts-minister-for-comments/8360768196800/",
+          "date": "1994-05-06",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Minister apologizes about China remarks",
+          "url": "https://www.upi.com/Archives/1994/05/06/Minister-apologizes-about-China-remarks/3039768196800/",
+          "date": "1994-05-06",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Japan's Nagano to resign over WWII comment",
+          "url": "https://www.upi.com/Archives/1994/05/07/Japans-Nagano-to-resign-over-WWII-comment/1589768283200/",
+          "date": "1994-05-07",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "The Baltimore Sun（纽约时报新闻社稿）",
+          "title": "Japanese justice minister fired for inflammatory remark on Nanking massacre",
+          "url": "https://www.baltimoresun.com/1994/05/08/japanese-justice-minister-fired-for-inflammatory-remark-on-nanking-massacre/",
+          "date": "1994-05-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "South China Morning Post",
+          "title": "Chinese hearts still burning",
+          "url": "https://www.scmp.com/article/73186/chinese-hearts-still-burning",
+          "date": "1994-05-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Christian Science Monitor",
+          "title": "Japanese Nationalism",
+          "url": "https://www.csmonitor.com/1994/0509/09181.html",
+          "date": "1994-05-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Deseret News",
+          "title": "JAPAN CABINET TOLD TO WATCH WAR REMARKS",
+          "url": "https://www.deseret.com/1994/5/10/19107940/japan-cabinet-told-to-watch-war-remarks/",
+          "date": "1994-05-10",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。指定事件「1990-10 石原慎太郎《花花公子》访谈」已核实访谈本身（英文版 1990 年 10 月号，称南京大屠杀是「中国人编造的故事」），但中英日文检索均未找到中国外交部、官媒或其他指称方当时的表态原文或可信媒体转述（只找到美国华人团体抗议、1990 年 12 月《纽约时报》华人广告的二手提及），不满足触发要件的出处要求，故按备选「其他日本政要否认侵华言论」换成本案。本案与备选所举樱井新（1994-08）、岛村宜伸（1995-08）同类；岛村一案有莫斯科时报转述外交部发言人陈健「缺乏起码的历史知识」，但出处更薄，故选永野。date 只写到月：UPI 5 月 6 日东京电称中方在羽田讲话「前一天」敦促日方「端正态度」、吴建民称已就「歪曲历史的言论」向日方交涉，但未写明具体日期（应为 5 月 4 日或 5 日），故写 1994-05。wording 出自 UPI 对吴建民原话的英文引述「The Chinese side has already made representations to the Japanese side over the history-distorting remarks」节录 11 词；未找到外交部中文实录或人民日报原文。原始言行（《每日新闻》采访原文）未在网上找到，用基督教科学箴言报报道代替。outcome_tags 只打 apology；辞职在现有标签中无对应项，写在 consequences。华盛顿邮报 1994-05-05「Japan's Hata Reprimands Justice Chief」检索到但打不开，未收。"
+    },
+    {
+      "id": "1993-12-bbc-chairman-mao-the-last-emperor",
+      "date": "1993-12-23",
+      "target": {
+        "zh": "《毛主席：最后的皇帝》（BBC 二台《Timewatch》纪录片）",
+        "en": "Chairman Mao: The Last Emperor (BBC Two Timewatch documentary)"
+      },
+      "target_type": "tv",
+      "region": {
+        "zh": "英国",
+        "en": "United Kingdom"
+      },
+      "trigger": {
+        "zh": "1993 年 12 月 20 日、毛泽东百年诞辰前夕在 BBC 二台播出，片中大量采用毛的前保健医生李志绥的讲述，包括毛与年轻女性的性关系。",
+        "en": "Aired on BBC Two on December 20, 1993, on the eve of Mao Zedong's centenary, the film drew heavily on Mao's former physician Li Zhisui, including his account of Mao's sexual encounters with young women."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人吴建民",
+            "en": "MFA spokesperson Wu Jianmin"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国政府（播出前要求 BBC 停播）",
+            "en": "Chinese government (demanded the BBC pull the program before broadcast)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "The Chinese people feel strong indignation at this.",
+      "consequences": {
+        "zh": "中方在播出前要求 BBC 撤下节目，遭 BBC 拒绝，英国驻华使馆称 BBC 是独立机构；播出后中方向英国政府和 BBC 提出正式抗议。节目照常播出。",
+        "en": "China asked the BBC to pull the program before broadcast; the BBC refused, and the British embassy in Beijing said the BBC was independent. After the broadcast China lodged a formal protest with the British government and the BBC. The program aired as scheduled."
+      },
+      "topic_tags": [
+        "leader"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "TheTVDB",
+          "title": "Timewatch - S1993E14 - Chairman Mao - The Last Emperor",
+          "url": "https://thetvdb.com/series/timewatch/episodes/2440731",
+          "date": "1993-12-20",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "China attacks Britain, BBC for vicious slander of Mao",
+          "url": "https://www.upi.com/Archives/1993/12/23/China-attacks-Britain-BBC-for-vicious-slander-of-Mao/2226756622800/",
+          "date": "1993-12-23",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Christian Science Monitor",
+          "title": "Chinese Leaders Carefully Cultivate Image of Mao on His Centennial",
+          "url": "https://www.csmonitor.com/1993/1223/23031.html",
+          "date": "1993-12-23",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "서울신문 (Seoul Shinmun)",
+          "title": "영 BBC방송 프로 「모택동 그룹섹스」/영·중 외교분쟁 새불씨로",
+          "url": "https://www.seoul.co.kr/news/1993/12/18/19931218007007",
+          "date": "1993-12-18",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Green Left",
+          "title": "Was the chairman an 'emperor'?",
+          "url": "https://greenleft.org.au/node/18043",
+          "date": "1996-04-24",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。指定事件「1994-10 李志绥《毛泽东私人医生回忆录》出版」核实后出处太薄：只找到基督教科学箴言报 1994-11-23 转述中国领导层称该书「no value whatsoever」，未点名指称方，也没有外交部或官媒原文；书在大陆被禁只见于维基百科类来源。故换成备选、同样以李志绥讲述为核心的 BBC 纪录片。date 取外交部发言人吴建民 12 月 23 日（周四）例行记者会表态，这是最权威的一次；更早的施压（播出前一周要求 BBC 撤片、派员赴 BBC 交涉）见 UPI 与《首尔新闻》12 月 18 日报道，具体日期不详。wording 出自 UPI 对吴建民原话的英文引述，未找到外交部中文实录或人民日报原文；UPI 同篇另引吴建民称节目「viciously slandered and attacked Chairman Mao」「despicable」。原始言行只找到 TheTVDB 节目资料页（播出日期、内容简介），BBC Genome 页面未能打开；片名标点各处略有出入。英国外交电报档案（hkintexts.histsyn.com）检索到但打不开，未收；该电报据检索摘要记载中国驻英使馆 11 月 23 日、25 日分别联系英国外交部和 BBC，待人工核实。博客称中国驻英使馆指 BBC「别有政治用心」，来源不够可信，未收。Green Left 为 1996 年澳大利亚 ABC 重播时的影评，仅佐证节目内容。"
     },
     {
       "id": "1992-10-chris-patten",
