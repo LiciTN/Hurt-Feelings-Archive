@@ -113,9 +113,17 @@
   .years a:hover{color:var(--ink)}
   .years a.on{color:var(--red);border-color:var(--red)}
   .years .yl{display:none}
+  .years .ys{display:flex;gap:4px;flex:none}
   @media (min-width:1000px){
-    .years{flex-direction:column;align-self:start;top:24px;border:0;padding:0;overflow:visible;gap:2px;background:none}
-    .years .yl{display:block;font-family:var(--hand);font-size:17px;color:var(--muted);margin:0 0 6px 10px}
+    .years{flex-direction:column;align-self:start;top:24px;border:0;padding:0;overflow:visible;gap:0;background:none}
+    .years .yl{display:block;font-family:var(--hand);font-size:17px;color:var(--muted);margin:0 0 2px 10px}
+    /* the year list scrolls inside a short window whose top and bottom edges fade out */
+    .years .ys{--ft:0px;--fb:0px;position:relative;flex-direction:column;gap:2px;max-height:min(55vh,460px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:10px 0;
+      -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%);
+              mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%)}
+    .years .ys::-webkit-scrollbar{display:none}
+    .years .ys.fade-top{--ft:56px}
+    .years .ys.fade-bottom{--fb:56px}
     .years a{align-self:flex-start}
   }
   .years:empty{display:none}
@@ -558,15 +566,32 @@ function render(){
     ${g.items.map(caseHtml).join("")}</section>`).join("");
   // stagger the first few cards so they drop in one after another
   [...$("list").querySelectorAll(".year-h, .case")].slice(0, 10).forEach((el, i) => el.style.animationDelay = (i * 60) + "ms");
-  $("yearNav").innerHTML = `<span class="yl">${esc(L.years_label)}</span>` + groups.map(g => `<a href="#y${esc(g.y)}" data-y="${esc(g.y)}">${esc(g.y)}</a>`).join("");
+  $("yearNav").innerHTML = `<span class="yl">${esc(L.years_label)}</span><div class="ys">` + groups.map(g => `<a href="#y${esc(g.y)}" data-y="${esc(g.y)}">${esc(g.y)}</a>`).join("") + `</div>`;
+  const ys = $("yearNav").querySelector(".ys");
+  ys.addEventListener("scroll", updateYearFade, {passive:true});
+  updateYearFade();
   watchYears();
 }
 
+// fade the top/bottom edge of the year list only where more years are hidden
+function updateYearFade(){
+  const ys = document.querySelector("#yearNav .ys");
+  if (!ys) return;
+  ys.classList.toggle("fade-top", ys.scrollTop > 2);
+  ys.classList.toggle("fade-bottom", ys.scrollTop + ys.clientHeight < ys.scrollHeight - 2);
+}
+
+window.addEventListener("resize", updateYearFade, {passive:true});
+
 function setActiveYear(y){
+  const ys = document.querySelector("#yearNav .ys");
   document.querySelectorAll("#yearNav a").forEach(a => {
     const on = a.dataset.y === y;
     a.classList.toggle("on", on);
-    if (on && window.innerWidth < 1000) a.scrollIntoView({block:"nearest", inline:"nearest"});
+    if (!on) return;
+    if (window.innerWidth < 1000) a.scrollIntoView({block:"nearest", inline:"nearest"});
+    // keep the current year in the middle of the list, unless the reader is scrolling it
+    else if (ys && !ys.matches(":hover")) ys.scrollTo({top: a.offsetTop - ys.clientHeight / 2 + a.offsetHeight / 2, behavior: "smooth"});
   });
 }
 function watchYears(){
