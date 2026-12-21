@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>「伤害中国人民感情」档案 · Hurt Feelings Archive</title>
+<meta name="description" content="记录被中国官方、官媒或网民指称“辱华”“伤害中国人民感情”的境外公众人物（含政界人物）与文艺作品案例。An archive of foreign public figures (politicians included) and works accused of “hurting the feelings of the Chinese people.”">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=ZCOOL+KuaiLe&display=swap">
+<style>
+  :root{
+    --bg:#ffffff; --ink:#1f1f1f; --text:#2b2b2b; --muted:#6f6f6f; --faint:#a3a3a3; --soft:#f5f5f3;
+    --red:#e5383b; --yellow:#ffe45c;
+    --official:#e5383b; --state_media:#e07a1f; --online:#6f6f6f;
+    --flash:#fff6bf;
+    --hand:"Patrick Hand","ZCOOL KuaiLe","Comic Sans MS","Segoe Print","KaiTi","STKaiti",cursive;
+    --sans:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    /* hand-drawn box shapes: uneven radii make straight borders look drawn by hand */
+    --wob-a:255px 12px 225px 14px/14px 225px 12px 255px;
+    --wob-b:14px 225px 12px 255px/255px 12px 225px 14px;
+    --wob-c:225px 14px 255px 12px/12px 255px 14px 225px;
+    --wob-s:14px 5px 12px 6px/5px 12px 6px 14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-padding-top:76px;scroll-behavior:smooth}
+  @media (min-width:1000px){ html{scroll-padding-top:24px} }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  .hand{font-family:var(--hand)}
+  .wrap{max-width:1080px;margin:0 auto;padding:20px 24px 80px}
+  .box{border:2px solid var(--ink);border-radius:var(--wob-a)}
+
+  /* ---------- header ---------- */
+  .topbar{display:flex;justify-content:space-between;align-items:center;font-family:var(--hand);font-size:17px;color:var(--muted);letter-spacing:.06em}
+  .lang{font-family:var(--hand);font-size:17px;border:2px solid var(--ink);background:#fff;border-radius:var(--wob-s);padding:1px 14px;cursor:pointer;transform:rotate(1.5deg)}
+  .lang:hover{background:var(--yellow)}
+  .masthead{padding:40px 0 0}
+  h1{font-family:var(--hand);font-size:clamp(38px,6.6vw,72px);line-height:1.1;margin:0;font-weight:400;color:var(--ink);letter-spacing:.01em}
+  .squiggle{display:block;width:min(320px,70%);height:18px;margin:4px 0 14px}
+  .sub{color:var(--muted);margin:0;max-width:40em;font-size:16px}
+  .intro{margin:24px 0 0;max-width:46em;border:2px solid var(--ink);border-radius:var(--wob-b);padding:12px 22px 14px;background:#fff;transform:rotate(-.3deg);font-size:15.5px;line-height:1.65}
+  .intro h2{font-family:var(--hand);font-weight:400;font-size:23px;margin:0 0 4px;color:var(--ink)}
+  .intro ul{margin:0;padding-left:1.25em}
+  .intro li{margin:4px 0}
+  .intro li::marker{color:var(--red)}
+  .intro a{color:var(--ink);text-underline-offset:3px}
+  .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .stat{border:2px solid var(--ink);padding:6px 18px 8px;min-width:92px;background:#fff}
+  .stat:nth-child(3n+1){border-radius:var(--wob-a);transform:rotate(-1deg)}
+  .stat:nth-child(3n+2){border-radius:var(--wob-b);transform:rotate(.8deg)}
+  .stat:nth-child(3n){border-radius:var(--wob-c);transform:rotate(-.5deg)}
+  .stat span{display:block;font-family:var(--hand);font-size:15px;color:var(--muted)}
+  .stat b{display:block;font-family:var(--hand);font-weight:400;font-size:34px;color:var(--ink);line-height:1.1}
+  .stat.small b{font-size:20px;line-height:1.7}
+  .stat.s-official b{color:var(--official)} .stat.s-state_media b{color:var(--state_media)}
+
+  /* ---------- overview charts ---------- */
+  .overview{margin:46px 0 8px}
+  .sec-h{font-family:var(--hand);font-weight:400;font-size:24px;color:var(--ink);margin:0 0 14px;display:inline-block;background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 92%,transparent 92%);padding:0 4px}
+  .charts{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
+  @media (min-width:760px){ .charts{grid-template-columns:1.6fr 1fr 1fr} }
+  .chart{border:2px solid var(--ink);padding:16px 18px 14px;background:#fff}
+  .chart:nth-child(1){border-radius:var(--wob-a)} .chart:nth-child(2){border-radius:var(--wob-b)} .chart:nth-child(3){border-radius:var(--wob-c)}
+  .chart h3{font-family:var(--hand);font-weight:400;font-size:21px;margin:0 0 12px;color:var(--ink)}
+  .chart .note{font-size:14px;color:var(--muted);margin-left:8px}
+  .cols{display:flex;align-items:stretch;gap:4px;height:132px;border-bottom:2px solid var(--ink);padding:0 2px}
+  .col{flex:1 1 0;min-width:0;display:flex;align-items:flex-end;background:none;border:0;padding:0;cursor:pointer}
+  .col:disabled{cursor:default}
+  .col .bar{display:block;width:100%;border:2px solid var(--ink);border-bottom:0;border-radius:6px 3px 0 0/4px 6px 0 0;
+    background:repeating-linear-gradient(-55deg,var(--ink) 0 1.5px,transparent 1.5px 6px)}
+  .col:not(:disabled):hover .bar,.col:focus-visible .bar{background:repeating-linear-gradient(-55deg,var(--ink) 0 2px,transparent 2px 4px)}
+  .col.on .bar{background:repeating-linear-gradient(-55deg,var(--red) 0 2.5px,transparent 2.5px 5px);border-color:var(--red)}
+  .col:focus-visible{outline:2px dashed var(--red);outline-offset:3px}
+  .xaxis{display:flex;gap:4px;font-family:var(--hand);font-size:14px;color:var(--muted);margin-top:4px;padding:0 2px}
+  .xaxis span{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap}
+  .hrows{display:grid;grid-template-columns:auto 1fr auto;gap:9px 10px;align-items:center;font-size:14px}
+  .hrow{display:grid;grid-column:1/-1;grid-template-columns:subgrid;align-items:center;cursor:pointer}
+  .hrow:focus-visible{outline:2px dashed var(--red);outline-offset:3px}
+  .hrow .lab{white-space:nowrap}
+  .hrow .track{height:14px;position:relative}
+  .hrow .fill{position:absolute;left:0;top:0;bottom:0;border:2px solid var(--ink);border-radius:3px 8px 6px 3px/6px 3px 8px 4px;
+    background:repeating-linear-gradient(-55deg,var(--ink) 0 1.5px,transparent 1.5px 5px)}
+  .hrow .n{font-family:var(--hand);font-size:18px;color:var(--ink);text-align:right;min-width:2ch}
+  .hrow:hover .fill{background:repeating-linear-gradient(-55deg,var(--ink) 0 2px,transparent 2px 4px)}
+  .hrow.on .lab{color:var(--red);font-weight:700}
+  .fill.t-official{border-color:var(--official);background:repeating-linear-gradient(-55deg,var(--official) 0 2px,transparent 2px 5px)}
+  .fill.t-state_media{border-color:var(--state_media);background:repeating-linear-gradient(-55deg,var(--state_media) 0 2px,transparent 2px 5px)}
+  .fill.t-online{border-color:var(--online);background:repeating-linear-gradient(-55deg,var(--online) 0 2px,transparent 2px 5px)}
+  .tip{position:fixed;pointer-events:none;z-index:50;background:#fff;color:var(--ink);font-family:var(--hand);font-size:17px;padding:2px 12px;border:2px solid var(--ink);border-radius:var(--wob-s);white-space:nowrap;opacity:0;transition:opacity .1s}
+  .tip.show{opacity:1}
+
+  /* ---------- layout ---------- */
+  .layout{display:block;margin-top:38px}
+  @media (min-width:1000px){ .layout{display:grid;grid-template-columns:96px minmax(0,1fr);gap:40px} }
+  .years{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);display:flex;gap:4px;overflow-x:auto;padding:10px 0;border-bottom:2px solid var(--ink);scrollbar-width:none}
+  .years::-webkit-scrollbar{display:none}
+  .years a{font-family:var(--hand);text-decoration:none;font-size:19px;padding:0 10px;color:var(--muted);white-space:nowrap;border:2px solid transparent;border-radius:50% 45% 55% 48%/52% 50% 46% 50%}
+  .years a:hover{color:var(--ink)}
+  .years a.on{color:var(--red);border-color:var(--red)}
+  .years .yl{display:none}
+  @media (min-width:1000px){
+    .years{flex-direction:column;align-self:start;top:24px;border:0;padding:0;overflow:visible;gap:2px;background:none}
+    .years .yl{display:block;font-family:var(--hand);font-size:17px;color:var(--muted);margin:0 0 6px 10px}
+    .years a{align-self:flex-start}
+  }
+  .years:empty{display:none}
+  .main{min-width:0;max-width:760px}
+
+  /* ---------- controls ---------- */
+  .controls{display:grid;gap:12px;margin:16px 0 6px}
+  @media (min-width:1000px){ .controls{margin-top:0} }
+  .search{width:100%;font-family:var(--hand);font-size:20px;padding:8px 16px;border:2px solid var(--ink);border-radius:var(--wob-a);background:#fff;color:var(--ink)}
+  .search::placeholder{color:var(--faint)}
+  .search:focus,select:focus{outline:none;box-shadow:3px 3px 0 var(--yellow)}
+  .row{display:flex;flex-wrap:wrap;gap:10px}
+  select{flex:1 1 140px;font-family:var(--hand);font-size:17px;padding:4px 10px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+  select:nth-child(1){border-radius:var(--wob-s)} select:nth-child(2){border-radius:5px 14px 6px 12px/12px 6px 14px 5px} select:nth-child(3){border-radius:12px 6px 14px 5px/6px 14px 5px 12px} select:nth-child(4){border-radius:6px 12px 5px 14px/14px 5px 12px 6px}
+  .status{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-family:var(--hand);font-size:18px;color:var(--muted);margin:8px 0 4px}
+  .reset{font-family:var(--hand);font-size:18px;background:none;border:0;padding:0 2px;color:var(--red);cursor:pointer;text-decoration:underline wavy;text-underline-offset:4px}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted)}
+
+  /* ---------- stamps ---------- */
+  .stamp{display:inline-block;font-family:var(--hand);font-size:16px;line-height:1.35;padding:0 8px;border:2px solid currentColor;border-radius:var(--wob-s);transform:rotate(-4deg);white-space:nowrap;background:#fff}
+  .s-official{color:var(--official)} .s-state_media{color:var(--state_media)} .s-online{color:var(--online)}
+
+  /* ---------- cases ---------- */
+  .year-group{margin-top:36px}
+  .year-h{display:flex;align-items:baseline;gap:12px;font-family:var(--hand);font-weight:400;font-size:38px;color:var(--ink);margin:0 0 14px;line-height:1.2}
+  .year-h::after{content:"";flex:1;height:10px;align-self:center;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q 15 1 30 5 T 60 5 T 90 5 T 120 5' fill='none' stroke='%231f1f1f' stroke-width='2'/%3E%3C/svg%3E") repeat-x left center/120px 10px;opacity:.35}
+  .year-h small{font-size:18px;color:var(--muted)}
+  .case{background:#fff;border:2px solid var(--ink);margin-bottom:20px;overflow:hidden;transition:background-color .6s}
+  .case:nth-of-type(3n+1){border-radius:var(--wob-a)}
+  .case:nth-of-type(3n+2){border-radius:var(--wob-b)}
+  .case:nth-of-type(3n){border-radius:var(--wob-c)}
+  .case.flash{background:var(--flash)}
+  .case-body{padding:16px 22px 16px}
+  .fig{margin:0;border-bottom:2px solid var(--ink)}
+  .fig a{display:block}
+  .fig img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--soft)}
+  .fig figcaption{font-size:12px;color:var(--muted);padding:7px 22px 0;line-height:1.5}
+  .fig figcaption .credit{color:var(--faint)}
+  .thumbs{display:flex;gap:8px;padding:8px 22px 10px;overflow-x:auto}
+  .thumbs a{flex:0 0 auto}
+  .thumbs img{display:block;width:88px;height:56px;object-fit:cover;border:2px solid var(--ink);border-radius:var(--wob-s)}
+  .fig figcaption:last-child{padding-bottom:9px}
+  .case-head{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+  .case-head .meta{flex:1;min-width:0}
+  .case-head .meta .nw{white-space:nowrap}
+  .perma{font-family:var(--hand);text-decoration:none;color:var(--muted);font-size:16px;padding:0 8px;border:2px solid transparent;border-radius:var(--wob-s);white-space:nowrap}
+  .perma:hover{color:var(--ink);border-color:var(--ink)}
+  @media (max-width:520px){ .perma .pl{display:none} }
+  .case h3{font-family:var(--hand);font-weight:400;font-size:28px;line-height:1.25;margin:10px 0 6px;color:var(--ink)}
+  .wording{margin:8px 0 12px;font-family:var(--hand);font-size:24px;line-height:1.4;color:var(--ink)}
+  .wording .hl{background:linear-gradient(100deg,transparent 0 1%,var(--yellow) 2% 97%,transparent 98%) 0 62%/100% 58% no-repeat;padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .case dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:15px}
+  .case dt{font-family:var(--hand);font-size:17px;color:var(--muted);white-space:nowrap;line-height:1.55}
+  .case dd{margin:0}
+  .tags{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{font-family:var(--hand);font-size:15px;border:1.5px solid var(--ink);border-radius:var(--wob-s);padding:0 10px;color:var(--ink);background:#fff;cursor:pointer}
+  .tag:hover{background:var(--yellow)}
+  .sources{margin:14px 0 0;padding:10px 0 0;border-top:2px dashed #cfcfcf;font-size:13px;color:var(--muted)}
+  .sources ul{margin:0 0 6px;padding-left:20px}
+  .src-h{font-family:var(--hand);font-size:15px;color:var(--ink);margin:6px 0 2px}
+  .src-fmt{display:inline-block;font-size:11px;line-height:1.5;padding:0 6px;margin-right:6px;border:1px solid var(--ink);border-radius:999px;color:var(--ink);vertical-align:1px}
+  .src-fmt.video{background:var(--yellow)}
+  .sources li{margin:2px 0}
+  .sources a{color:var(--text);text-decoration-color:#cfcfcf;text-underline-offset:3px}
+  .sources a:hover{text-decoration-color:var(--ink)}
+  .src-tier{font-size:12px;margin-left:4px;color:var(--faint)}
+  .empty{font-family:var(--hand);font-size:20px;color:var(--muted);text-align:center;padding:56px 16px;border:2px dashed var(--faint);border-radius:var(--wob-a);margin-top:18px}
+
+  /* ---------- about / footer ---------- */
+  details.about{margin-top:50px;border-top:2px solid var(--ink);padding-top:14px;font-size:15px}
+  details.about summary{cursor:pointer;font-family:var(--hand);font-size:22px;color:var(--ink)}
+  footer{margin-top:22px;color:var(--muted);font-family:var(--hand);font-size:17px;display:flex;flex-wrap:wrap;gap:4px 20px}
+  footer a{text-underline-offset:3px}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px) rotate(-1deg);background:#fff;color:var(--ink);font-family:var(--hand);font-size:19px;padding:4px 18px;border:2px solid var(--ink);border-radius:var(--wob-a);box-shadow:3px 3px 0 var(--yellow);opacity:0;transition:all .2s;pointer-events:none;z-index:60}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0) rotate(-1deg)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span data-i18n="kicker"></span>
+    <button class="lang" id="langBtn" type="button">EN</button>
+  </div>
+  <header class="masthead">
+    <h1 data-i18n="title"></h1>
+    <svg class="squiggle" viewBox="0 0 320 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 40 3, 70 16, 110 9 S 180 4, 220 10 S 290 14, 317 6" fill="none" stroke="#e5383b" stroke-width="3.5" stroke-linecap="round"/></svg>
+    <p class="sub" data-i18n="subtitle"></p>
+    <div class="intro" id="intro"></div>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <section class="overview" id="overview" hidden>
+    <h2 class="sec-h" data-i18n="overview"></h2>
+    <div class="charts">
+      <div class="chart" id="chYear"></div>
+      <div class="chart" id="chTier"></div>
+      <div class="chart" id="chTopic"></div>
+    </div>
+  </section>
+
+  <div class="layout">
+    <nav class="years" id="yearNav" aria-label="Years"></nav>
+    <div class="main">
+      <div class="controls">
+        <input type="search" class="search" id="q" data-i18n-ph="search">
+        <div class="row">
+          <select id="fTier"></select>
+          <select id="fType"></select>
+          <select id="fTopic"></select>
+          <select id="fYear"></select>
+        </div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="status"><span id="count"></span><button class="reset" id="reset" type="button" hidden data-i18n="reset"></button></div>
+      <main id="list"></main>
+    </div>
+  </div>
+
+  <details class="about" id="aboutBox">
+    <summary data-i18n="about_h"></summary>
+    <div id="about"></div>
+  </details>
+  <footer id="footer"></footer>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const REPO = "https://github.com/LiciTN/Hurt-Feelings-Archive";
+const I18N = {
+  zh: {
+    kicker: "Hurt Feelings Archive",
+    title: "「伤害中国人民感情」档案",
+    subtitle: "记录被中国官方、官媒或网民指称“辱华”“伤害中国人民感情”的境外公众人物（含政界人物）与文艺作品",
+    search: "搜索人物、作品、国家、事由……",
+    all_tiers: "全部指称来源", all_types: "全部类型", all_topics: "全部议题", all_years: "全部年份",
+    tier_official: "官方", tier_state_media: "官媒", tier_online: "网民",
+    tier_official_desc: "外交部、监管部门、驻外使领馆等正式表态",
+    tier_state_media_desc: "人民日报、新华社、央视、环球时报、共青团等",
+    tier_online_desc: "仅见于网民或自媒体",
+    count: n => `共 ${n} 条`,
+    shown: (n, total) => n === total ? `共 ${n} 条` : `显示 ${n} / ${total} 条`,
+    stat_total: "收录", stat_updated: "数据更新",
+    empty: "暂无符合条件的案例。",
+    empty_archive: "档案建立中。首批案例正在逐条核实出处，核实后陆续发布。",
+    reset: "清除筛选",
+    overview: "概览",
+    by_year: "按年份", by_tier: "按指称来源", by_topic: "按议题",
+    peak: n => `最高 ${n} 条`,
+    click_hint: "点击筛选",
+    years_label: "年份",
+    region: "国籍/地区", trigger: "事由", accusers: "指称方", consequences: "后果", sources: "出处", updated: "更新",
+    src_roles: {trigger:"原始言行", accusation:"指称原文", response:"回应与后续", report:"相关报道"},
+    src_fmts: {video:"▶ 视频", post:"社交媒体", transcript:"实录", statement:"声明原件"},
+    image_by: "图片：",
+    copy_link: "复制链接", copied: "已复制本条链接",
+    sep: "；", colon: "：",
+    intro: `<h2>这是什么？</h2>
+<ul>
+<li>中国人民的感情十分珍贵，也十分脆弱：一张地图、一句采访、一集动画片，都可能让它碎一地。</li>
+<li>本站专门替它记账：谁伤的、怎么伤的、谁出来喊疼、原话怎么说，事后有没有人赔礼道歉。</li>
+<li>心碎分三级：外交部亲自出面的<b>官方</b>，党媒代为发声的<b>官媒</b>，网友自发心碎的<b>网民</b>。</li>
+<li>每一笔都附原始出处，有据可查。至于到底伤没伤着，本站不予置评。<a href="#aboutBox" id="aboutLink">收录标准与方法 ↓</a></li>
+</ul>`,
+    about_h: "关于本站与收录标准",
+    about: `<p>本站记录境外公众人物（含政界人物）与文艺作品（电影、剧集、音乐、游戏、书籍、广告等）被指称“辱华”或“伤害中国人民感情”的事件，只记录指称本身，不评判被指称一方是否确有冒犯，也不代表任何立场。</p>
+<p><b>收录范围。</b>中国大陆以外的公众人物（政界人物、外交官、演艺人员、运动员、企业高管、学者等）与文艺/文化作品，港澳台也收录。须有可核查的出处显示有人用“辱华”“伤害中国人民（的）感情”“伤害中华民族感情”“hurt the feelings of the Chinese people”“insult China”或同义说法指称该对象；或出现下架、禁映、封杀、被迫道歉等明确后果，且报道把原因归于这类指称。以国家、政府、议会、国际组织名义作出且未点名具体人物的行为，与人物或作品无关的纯商业行为，普通个人，以及未成年人，不收录。</p>
+<p><b>分级。</b>每条案例按最高一级的指称来源标注：<b>官方</b>（外交部、国家网信办、广电总局、文旅部、驻外使领馆等正式表态）；<b>官媒</b>（中央级党媒与其官方账号）；<b>网民</b>（仅见于社交媒体或自媒体）。</p>
+<p><b>出处。</b>每条案例至少附一个可核查的出处，并尽量按事件经过分组列出：原始言行、指称原文、回应与后续、相关报道，有视频的优先放视频。“原话”栏只照录出处里的关键短语；如果只找到外媒的英文转述，就照录英文。</p>
+<p><b>更新方式。</b>每日更新，最近一次更新日期见页面顶部的“数据更新”；历史案例不定期补录。欢迎网友投稿：发现漏收的案例，请在 <a href="${REPO}/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处链接即可。</p>
+<p><b>数据与纠错。</b>全部数据公开在 <a href="${REPO}/blob/main/data/cases.json" target="_blank" rel="noopener">data/cases.json</a>。发现错误或出处失效，请在 <a href="${REPO}/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，最好附上出处链接。</p>`,
+    footer_repo: "GitHub 仓库", footer_issue: "报告错误",
+    types: {politician:"政界人物", person:"其他公众人物", film:"电影", tv:"剧集/节目", music:"音乐", game:"游戏", book:"书籍/出版", ad:"广告/营销", art:"美术/展览", sport:"体育", other:"其他"},
+    topics: {taiwan:"台湾", hong_kong:"香港", tibet:"西藏/达赖喇嘛", xinjiang:"新疆", map:"地图/领土", stereotype:"刻板印象/外貌", leader:"领导人", history:"历史", covid:"新冠", sovereignty:"主权/国名", religion:"宗教", other:"其他"},
+  },
+  en: {
+    kicker: "「伤害中国人民感情」档案",
+    title: "Hurt Feelings Archive",
+    subtitle: "Foreign public figures (politicians included) and cultural works accused by Chinese officials, state media or netizens of “insulting China” or “hurting the feelings of the Chinese people”",
+    search: "Search people, works, countries, triggers…",
+    all_tiers: "All accuser levels", all_types: "All types", all_topics: "All topics", all_years: "All years",
+    tier_official: "Official", tier_state_media: "State media", tier_online: "Online",
+    tier_official_desc: "Foreign Ministry, regulators, embassies",
+    tier_state_media_desc: "People’s Daily, Xinhua, CCTV, Global Times, Youth League…",
+    tier_online_desc: "Netizens or self-media only",
+    count: n => `${n} case${n===1?"":"s"}`,
+    shown: (n, total) => n === total ? `${n} case${n===1?"":"s"}` : `Showing ${n} of ${total}`,
+    stat_total: "Cases", stat_updated: "Last updated",
+    empty: "No matching cases.",
+    empty_archive: "The archive is being built. The first cases are being checked against their original sources and will be published as they are verified.",
+    reset: "Clear filters",
+    overview: "Overview",
+    by_year: "By year", by_tier: "By accuser level", by_topic: "By topic",
+    peak: n => `peak ${n}`,
+    click_hint: "click to filter",
+    years_label: "Years",
+    region: "Country/region", trigger: "Trigger", accusers: "Accused by", consequences: "Consequences", sources: "Sources", updated: "Updated",
+    src_roles: {trigger:"The original remark or act", accusation:"The accusation", response:"Response and aftermath", report:"Coverage"},
+    src_fmts: {video:"▶ Video", post:"Social media", transcript:"Transcript", statement:"Statement"},
+    image_by: "Image: ",
+    copy_link: "Copy link", copied: "Link to this case copied",
+    sep: "; ", colon: ": ",
+    intro: `<h2>What is this?</h2>
+<ul>
+<li>The feelings of the Chinese people are precious, and remarkably fragile: a map, an interview or a single cartoon episode can leave them in pieces.</li>
+<li>This site keeps the ledger: who did the hurting, how, who cried out, in what words, and whether anyone said sorry afterward.</li>
+<li>Heartbreak comes in three grades: <b>Official</b>, when the Foreign Ministry steps in personally; <b>State media</b>, when Party papers grieve on its behalf; and <b>Online</b>, when netizens are heartbroken on their own initiative.</li>
+<li>Every entry comes with its original sources. Whether anyone was actually hurt, we leave to you. <a href="#aboutBox" id="aboutLink">Criteria and method ↓</a></li>
+</ul>`,
+    about_h: "About this site and inclusion criteria",
+    about: `<p>This site records incidents in which foreign public figures (politicians included) and cultural works (films, TV, music, games, books, advertising, etc.) were accused of “insulting China” or “hurting the feelings of the Chinese people.” It records the accusation itself and takes no position on whether the accused party in fact gave offense.</p>
+<p><b>Scope.</b> Public figures (politicians, diplomats, entertainers, athletes, executives, academics and others) and cultural works from outside mainland China, including Hong Kong, Macau and Taiwan. A verifiable source must show someone accusing the subject of “insulting China,” “hurting the feelings of the Chinese people” or equivalent wording, or a clear consequence (removal, ban, blacklisting, forced apology) that reporting attributes to such an accusation. Acts by states, governments, legislatures or international bodies not attributed to a named person, purely commercial matters unrelated to a person or work, private individuals and minors are excluded.</p>
+<p><b>Levels.</b> Each case is labeled by the highest-level accuser: <b>Official</b> (formal statements by the Foreign Ministry, the Cyberspace Administration, the broadcasting and culture regulators, embassies and consulates); <b>State media</b> (central Party media and their official accounts); <b>Online</b> (social media or self-media only).</p>
+<p><b>Sources.</b> Every case cites at least one verifiable source, grouped where possible by stage: the original remark or act, the accusation, the response and aftermath, and coverage. Video is listed first where it exists. The quoted wording is copied from the source; where only an English-language wire report was found, the English is quoted.</p>
+<p><b>How it is updated.</b> Updated daily; the date of the latest update is shown as “Last updated” at the top of the page. Historical cases are added from time to time. Submissions are welcome: if you know of a missing case, open an Issue in the <a href="${REPO}/issues" target="_blank" rel="noopener">GitHub repository</a> with a source link.</p>
+<p><b>Data and corrections.</b> All data is public in <a href="${REPO}/blob/main/data/cases.json" target="_blank" rel="noopener">data/cases.json</a>. To report an error or a dead link, open an Issue in the <a href="${REPO}/issues" target="_blank" rel="noopener">GitHub repository</a>, ideally with a source link.</p>`,
+    footer_repo: "GitHub repository", footer_issue: "Report an error",
+    types: {politician:"Politician", person:"Other public figure", film:"Film", tv:"TV/show", music:"Music", game:"Game", book:"Book/publishing", ad:"Advertising", art:"Art/exhibition", sport:"Sport", other:"Other"},
+    topics: {taiwan:"Taiwan", hong_kong:"Hong Kong", tibet:"Tibet/Dalai Lama", xinjiang:"Xinjiang", map:"Maps/territory", stereotype:"Stereotypes/appearance", leader:"Leaders", history:"History", covid:"COVID-19", sovereignty:"Sovereignty/naming", religion:"Religion", other:"Other"},
+  }
+};
+const TIERS = ["official","state_media","online"];
+
+let lang = (() => { try { return localStorage.getItem("hfa-lang") || "zh"; } catch(e){ return "zh"; } })();
+let CASES = [], META = {};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const t = obj => obj == null ? "" : (typeof obj === "string" ? obj : (obj[lang] || obj.zh || obj.en || ""));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+// images may be absolute http(s) URLs or files stored in this repo (e.g. img/2019-10-x.jpg)
+const safeImg = u => (/^https?:\/\//i.test(u || "") || (/^[\w\-./]+$/.test(u || "") && !(u || "").includes(".."))) ? u : "";
+const yearOf = c => (c.date || "").slice(0, 4);
+const FILTERS = ["q","fTier","fType","fTopic","fYear"];
+
+function fillSelect(sel, allLabel, entries){
+  const prev = sel.value;
+  sel.innerHTML = `<option value="">${esc(allLabel)}</option>` + entries.map(([v,l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
+  sel.value = entries.some(([v]) => v === prev) ? prev : "";
+}
+
+function applyLang(){
+  const L = I18N[lang];
+  document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+  document.title = lang === "zh" ? "「伤害中国人民感情」档案 · Hurt Feelings Archive" : "Hurt Feelings Archive · 「伤害中国人民感情」档案";
+  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = L[el.dataset.i18n]);
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = L[el.dataset.i18nPh]);
+  $("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+  $("about").innerHTML = L.about;
+  $("intro").innerHTML = L.intro;
+  $("aboutLink").addEventListener("click", e => { e.preventDefault(); const box = $("aboutBox"); box.open = true; box.scrollIntoView({behavior: "smooth", block: "start"}); });
+  $("legend").innerHTML = TIERS.map(k => `<span><span class="stamp s-${k}">${esc(L["tier_"+k])}</span> ${esc(L["tier_"+k+"_desc"])}</span>`).join("");
+  fillSelect($("fTier"), L.all_tiers, TIERS.map(k => [k, L["tier_"+k]]));
+  const types = [...new Set(CASES.map(c => c.target_type))].filter(Boolean);
+  fillSelect($("fType"), L.all_types, types.map(k => [k, L.types[k] || k]));
+  const topics = [...new Set(CASES.flatMap(c => c.topic_tags || []))];
+  fillSelect($("fTopic"), L.all_topics, topics.map(k => [k, L.topics[k] || k]));
+  const years = [...new Set(CASES.map(yearOf))].filter(Boolean).sort().reverse();
+  fillSelect($("fYear"), L.all_years, years.map(y => [y, y]));
+  const stats = [[L.stat_total, CASES.length, ""]];
+  if (CASES.length) TIERS.forEach(k => stats.push([L["tier_"+k], CASES.filter(c => c.accuser_tier === k).length, "s-"+k]));
+  if (META.last_updated) stats.push([L.stat_updated, META.last_updated, "small"]);
+  $("stats").innerHTML = stats.map(([label, v, cls]) => `<div class="stat ${cls}"><span>${esc(label)}</span><b>${esc(v)}</b></div>`).join("");
+  $("footer").innerHTML = `<a href="${REPO}" target="_blank" rel="noopener">${esc(L.footer_repo)}</a><a href="${REPO}/issues" target="_blank" rel="noopener">${esc(L.footer_issue)}</a>`;
+  render();
+}
+
+/* ---------- overview charts (always from the full dataset) ---------- */
+function renderOverview(){
+  const L = I18N[lang];
+  $("overview").hidden = CASES.length === 0;
+  if (!CASES.length) return;
+  const curYear = $("fYear").value, curTier = $("fTier").value, curTopic = $("fTopic").value;
+
+  // by year: continuous range, zero years included
+  const ys = CASES.map(c => +yearOf(c)).filter(Boolean);
+  const minY = Math.min(...ys), maxY = Math.max(...ys);
+  const yearCounts = [];
+  for (let y = minY; y <= maxY; y++) yearCounts.push([String(y), CASES.filter(c => yearOf(c) === String(y)).length]);
+  const peak = Math.max(...yearCounts.map(([,n]) => n));
+  const step = yearCounts.length > 24 ? 5 : yearCounts.length > 12 ? 2 : 1;
+  $("chYear").innerHTML = `<h3>${esc(L.by_year)}<span class="note">${esc(L.peak(peak))} · ${esc(L.click_hint)}</span></h3>
+    <div class="cols">${yearCounts.map(([y,n]) => `<button type="button" class="col${y===curYear?" on":""}" data-filter="fYear" data-val="${y}" data-tip="${y} · ${esc(L.count(n))}" aria-label="${y}: ${esc(L.count(n))}" ${n?"":"disabled"}>${n ? `<span class="bar" style="height:${Math.max(n/peak*100, 4)}%"></span>` : ""}</button>`).join("")}</div>
+    <div class="xaxis">${yearCounts.map(([y],i) => `<span>${(i % step === 0 || i === yearCounts.length-1) ? (yearCounts.length>8 ? "’"+y.slice(2) : y) : ""}</span>`).join("")}</div>`;
+
+  const hbars = (rows, filterId, cur, cls) => {
+    const max = Math.max(1, ...rows.map(([,,n]) => n));
+    return `<div class="hrows">${rows.map(([k,label,n]) => `<div class="hrow${k===cur?" on":""}" data-filter="${filterId}" data-val="${esc(k)}" data-tip="${esc(label)} · ${esc(L.count(n))}" role="button" tabindex="0" aria-label="${esc(label)}: ${esc(L.count(n))}">
+      <span class="lab">${esc(label)}</span><span class="track">${n ? `<span class="fill ${cls ? cls(k) : ""}" style="width:${n/max*100}%"></span>` : ""}</span><span class="n">${n}</span></div>`).join("")}</div>`;
+  };
+  $("chTier").innerHTML = `<h3>${esc(L.by_tier)}</h3>` +
+    hbars(TIERS.map(k => [k, L["tier_"+k], CASES.filter(c => c.accuser_tier === k).length]), "fTier", curTier, k => "t-"+k);
+  const topicMap = {};
+  CASES.forEach(c => (c.topic_tags||[]).forEach(k => topicMap[k] = (topicMap[k]||0) + 1));
+  const topicRows = Object.entries(topicMap).sort((a,b) => b[1]-a[1]).slice(0, 8).map(([k,n]) => [k, L.topics[k]||k, n]);
+  $("chTopic").innerHTML = `<h3>${esc(L.by_topic)}</h3>` + hbars(topicRows, "fTopic", curTopic);
+}
+
+/* ---------- list ---------- */
+function filtersActive(){ return FILTERS.some(id => $(id).value.trim()); }
+
+function imagesHtml(c){
+  const L = I18N[lang];
+  const imgs = (c.images || []).filter(i => safeImg(i.url));
+  if (!imgs.length) return "";
+  const [first, ...rest] = imgs;
+  const link = i => esc(safeUrl(i.source_url) !== "#" ? i.source_url : safeImg(i.url));
+  const parts = [];
+  if (t(first.caption)) parts.push(esc(t(first.caption)));
+  if (first.credit) parts.push(`<span class="credit">${esc(L.image_by)}${esc(first.credit)}</span>`);
+  return `<figure class="fig">
+    <a href="${link(first)}" target="_blank" rel="noopener noreferrer"><img src="${esc(safeImg(first.url))}" alt="${esc(t(first.caption) || t(c.target))}" loading="lazy"></a>
+    ${parts.length ? `<figcaption>${parts.join(" · ")}</figcaption>` : ""}
+    ${rest.length ? `<div class="thumbs">${rest.map(i => `<a href="${link(i)}" target="_blank" rel="noopener noreferrer" title="${esc(t(i.caption))}${i.credit ? " · " + esc(L.image_by) + esc(i.credit) : ""}"><img src="${esc(safeImg(i.url))}" alt="${esc(t(i.caption) || t(c.target))}" loading="lazy"></a>`).join("")}</div>` : ""}
+  </figure>`;
+}
+
+function caseHtml(c){
+  const L = I18N[lang];
+  const accusers = (c.accusers||[]).map(a => esc(t(a.name)) + (a.tier && a.tier !== c.accuser_tier ? ` <span class="src-tier">(${esc(L["tier_"+a.tier]||"")})</span>` : "")).join(esc(L.sep));
+  const tags = (c.topic_tags||[]).map(k => `<button type="button" class="tag" data-filter="fTopic" data-val="${esc(k)}">${esc(L.topics[k]||k)}</button>`).join("");
+  const srcLi = s => `<li>${L.src_fmts[s.format] ? `<span class="src-fmt ${esc(s.format)}">${esc(L.src_fmts[s.format])}</span>` : ""}<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.publisher||"")}${s.title ? esc(L.colon) + esc(s.title) : ""}</a>${s.date ? " · " + esc(s.date) : ""}${s.tier ? `<span class="src-tier">${esc(L["tier_"+s.tier]||"")}</span>` : ""}</li>`;
+  const roleOf = s => L.src_roles[s.role] ? s.role : "report";
+  const srcs = Object.keys(L.src_roles).map(r => {
+    const g = (c.sources||[]).filter(s => roleOf(s) === r).sort((a, b) => (b.format === "video") - (a.format === "video"));
+    return g.length ? `<div class="src-h">${esc(L.src_roles[r])}</div><ul>${g.map(srcLi).join("")}</ul>` : "";
+  }).join("");
+  const meta = [L.types[c.target_type]||c.target_type, t(c.region), c.date].filter(Boolean).map(x => `<span class="nw">${esc(x)}</span>`).join(" · ");
+  return `<article class="case" id="${esc(c.id)}">
+    ${imagesHtml(c)}
+    <div class="case-body">
+      <div class="case-head"><span class="stamp s-${esc(c.accuser_tier)}">${esc(L["tier_"+c.accuser_tier]||"")}</span><span class="meta">${meta}</span><a class="perma" href="#${esc(c.id)}" data-id="${esc(c.id)}" title="${esc(L.copy_link)}" aria-label="${esc(L.copy_link)}">🔗<span class="pl"> ${esc(L.copy_link)}</span></a></div>
+      <h3>${esc(t(c.target))}</h3>
+      ${c.wording ? `<blockquote class="wording"><span class="hl">“${esc(c.wording)}”</span></blockquote>` : ""}
+      <dl>
+        ${c.trigger ? `<dt>${esc(L.trigger)}</dt><dd>${esc(t(c.trigger))}</dd>` : ""}
+        ${accusers ? `<dt>${esc(L.accusers)}</dt><dd>${accusers}</dd>` : ""}
+        ${c.consequences ? `<dt>${esc(L.consequences)}</dt><dd>${esc(t(c.consequences))}</dd>` : ""}
+        ${c.updated ? `<dt>${esc(L.updated)}</dt><dd>${esc(c.updated)}${c.update_note ? " — " + esc(t(c.update_note)) : ""}</dd>` : ""}
+      </dl>
+      ${tags ? `<div class="tags">${tags}</div>` : ""}
+      ${srcs ? `<div class="sources">${srcs}</div>` : ""}
+    </div>
+  </article>`;
+}
+
+let observer;
+function render(){
+  const L = I18N[lang];
+  renderOverview();
+  const q = $("q").value.trim().toLowerCase();
+  const tier = $("fTier").value, type = $("fType").value, topic = $("fTopic").value, year = $("fYear").value;
+  const rows = CASES.filter(c =>
+    (!tier || c.accuser_tier === tier) &&
+    (!type || c.target_type === type) &&
+    (!topic || (c.topic_tags||[]).includes(topic)) &&
+    (!year || yearOf(c) === year) &&
+    (!q || JSON.stringify(c).toLowerCase().includes(q))
+  ).sort((a,b) => (b.date||"").localeCompare(a.date||""));
+  $("count").textContent = L.shown(rows.length, CASES.length);
+  $("reset").hidden = !filtersActive();
+
+  if (!CASES.length){ $("list").innerHTML = `<div class="empty">${esc(L.empty_archive)}</div>`; $("yearNav").innerHTML = ""; return; }
+  if (!rows.length){ $("list").innerHTML = `<div class="empty">${esc(L.empty)}</div>`; $("yearNav").innerHTML = ""; return; }
+
+  const groups = [];
+  rows.forEach(c => { const y = yearOf(c) || "—"; const g = groups[groups.length-1]; if (g && g.y === y) g.items.push(c); else groups.push({y, items:[c]}); });
+  $("list").innerHTML = groups.map(g => `<section class="year-group" id="y${esc(g.y)}" data-y="${esc(g.y)}">
+    <h2 class="year-h">${esc(g.y)}<small>${esc(L.count(g.items.length))}</small></h2>
+    ${g.items.map(caseHtml).join("")}</section>`).join("");
+  $("yearNav").innerHTML = `<span class="yl">${esc(L.years_label)}</span>` + groups.map(g => `<a href="#y${esc(g.y)}" data-y="${esc(g.y)}">${esc(g.y)}</a>`).join("");
+  watchYears();
+}
+
+function setActiveYear(y){
+  document.querySelectorAll("#yearNav a").forEach(a => {
+    const on = a.dataset.y === y;
+    a.classList.toggle("on", on);
+    if (on && window.innerWidth < 1000) a.scrollIntoView({block:"nearest", inline:"nearest"});
+  });
+}
+function watchYears(){
+  if (observer) observer.disconnect();
+  if (!("IntersectionObserver" in window)) return;
+  const visible = new Map();
+  observer = new IntersectionObserver(entries => {
+    entries.forEach(e => e.isIntersecting ? visible.set(e.target.dataset.y, e.target) : visible.delete(e.target.dataset.y));
+    const first = [...document.querySelectorAll(".year-group")].find(el => visible.has(el.dataset.y));
+    if (first) setActiveYear(first.dataset.y);
+  }, {rootMargin: "-80px 0px -60% 0px"});
+  document.querySelectorAll(".year-group").forEach(el => observer.observe(el));
+}
+
+/* ---------- permalinks ---------- */
+function toast(msg){
+  const el = $("toast"); el.textContent = msg; el.classList.add("show");
+  clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove("show"), 1800);
+}
+function focusCase(id){
+  if (!CASES.some(c => c.id === id)) return false;
+  if (!document.getElementById(id)){ FILTERS.forEach(f => $(f).value = ""); render(); }
+  const el = document.getElementById(id);
+  el.scrollIntoView({block:"start"});
+  el.classList.add("flash");
+  setTimeout(() => el.classList.remove("flash"), 2200);
+  return true;
+}
+function handleHash(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (!h) return;
+  if (/^y\d{4}$/.test(h)){ document.getElementById(h)?.scrollIntoView({block:"start"}); return; }
+  focusCase(h);
+}
+
+/* ---------- events ---------- */
+$("langBtn").addEventListener("click", () => {
+  lang = lang === "zh" ? "en" : "zh";
+  try { localStorage.setItem("hfa-lang", lang); } catch(e){}
+  applyLang();
+});
+FILTERS.forEach(id => $(id).addEventListener("input", render));
+$("reset").addEventListener("click", () => { FILTERS.forEach(f => $(f).value = ""); render(); });
+
+function toggleFilter(id, val){
+  const sel = $(id);
+  sel.value = sel.value === val ? "" : val;
+  render();
+  if (sel.value) document.querySelector(".controls").scrollIntoView({block:"start"});
+}
+document.addEventListener("click", e => {
+  const perma = e.target.closest("a.perma");
+  if (perma){
+    e.preventDefault();
+    const id = perma.dataset.id;
+    history.replaceState(null, "", "#" + encodeURIComponent(id));
+    const url = location.href;
+    const done = () => toast(I18N[lang].copied);
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => toast(url)); else toast(url);
+    const el = document.getElementById(id); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1200);
+    return;
+  }
+  const f = e.target.closest("[data-filter]");
+  if (f) toggleFilter(f.dataset.filter, f.dataset.val);
+});
+document.addEventListener("keydown", e => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.matches?.(".hrow")){ e.preventDefault(); toggleFilter(e.target.dataset.filter, e.target.dataset.val); }
+});
+window.addEventListener("hashchange", handleHash);
+
+// tooltip
+const tip = $("tip");
+document.addEventListener("pointermove", e => {
+  const el = e.target.closest?.("[data-tip]");
+  if (!el || e.pointerType === "touch"){ tip.classList.remove("show"); return; }
+  tip.textContent = el.dataset.tip;
+  const w = tip.offsetWidth;
+  tip.style.left = Math.min(window.innerWidth - w - 8, e.clientX + 12) + "px";
+  tip.style.top = (e.clientY - 40) + "px";
+  tip.classList.add("show");
+});
+document.addEventListener("pointerleave", () => tip.classList.remove("show"));
+
+fetch("data/cases.json", {cache:"no-store"}).then(r => r.json()).then(d => {
+  CASES = d.cases || []; META = d.meta || {}; applyLang(); handleHash();
+}).catch(() => { applyLang(); });
+</script>
+</body>
+</html>

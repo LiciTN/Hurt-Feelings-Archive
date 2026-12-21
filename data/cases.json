@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "last_updated": "2026-12-21",
+    "schema_version": 1
+  },
+  "cases": [
+    {
+      "id": "2013-10-jimmy-kimmel-kids-table",
+      "date": "2013-11-11",
+      "target": {
+        "zh": "《吉米鸡毛秀》「儿童圆桌」节目片段（ABC）",
+        "en": "Jimmy Kimmel Live! 'Kids Table' segment (ABC)"
+      },
+      "target_type": "tv",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "10 月 16 日播出的节目中，主持人问美国应如何偿还欠中国的债务，一名儿童答「把中国人都杀了」，主持人回应「这是个有趣的想法」。",
+        "en": "In the Oct 16 broadcast, asked how the US should repay its debt to China, a child said 'kill everyone in China' and the host replied 'that's an interesting idea'."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人秦刚",
+            "en": "MFA spokesperson Qin Gang"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "抗议美国广播公司辱华言论",
+      "consequences": {
+        "zh": "ABC 于 10 月 25 日致函华人团体道歉，从各平台删除片段并取消「儿童圆桌」环节，11 月 8 日再发公开道歉声明；吉米·基梅尔 10 月 28 日在节目中道歉，10 月 31 日发表书面道歉。旅美华人 11 月 9 日在多个城市抗议；白宫请愿获逾 10 万人联署，白宫回应称无权要求 ABC 停播节目。",
+        "en": "ABC apologised in an Oct 25 letter to Chinese American groups, removed the segment from all platforms and dropped 'Kids Table', then issued a public apology on Nov 8; Kimmel apologised on air on Oct 28 and in a written statement on Oct 31. Chinese Americans protested in several cities on Nov 9; a White House petition passed 100,000 signatures, and the White House replied that it could not make ABC take the show off the air."
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "apology",
+        "removed",
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "YouTube（个人上传，南加州公共电台 KPCC 报道引用）",
+          "title": "Jimmy Kimmel Kids Table makes inappropriate remark",
+          "url": "https://www.youtube.com/watch?v=cWMYae2CJWc",
+          "date": "2013-10-25",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "中国新闻网（央视视频）",
+          "title": "外交部：美国广播公司应正视自身错误",
+          "url": "https://www.chinanews.com.cn/shipin/2013/11-11/news325606.shtml",
+          "date": "2013-11-11",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "video"
+        },
+        {
+          "publisher": "外交部（驻纽约总领事馆转载）",
+          "title": "2013年11月11日外交部发言人秦刚主持例行记者会",
+          "url": "https://newyork.china-consulate.gov.cn/fyrth/201311/t20131111_4269768.htm",
+          "date": "2013-11-11",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "外交部：美国广播公司应真诚回应旅美华侨正当要求",
+          "url": "http://www.chinanews.com/gn/2013/11-11/5489025.shtml",
+          "date": "2013-11-11",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Disney | ABC Television Group（80-20 促进会存档）",
+          "title": "ABC 致 80-20 促进会道歉信",
+          "url": "http://www.80-20initiative.net/pdf/abc-kimmel-apology.pdf",
+          "date": "2013-10-25",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "E! Online",
+          "title": "Jimmy Kimmel Apologizes for \"Kill Everyone in China\" Skit: \"It Was Certainly Not My Intent to Upset Anyone\"",
+          "url": "https://www.eonline.com/news/476417/jimmy-kimmel-apologizes-for-kill-everyone-in-china-skit-it-was-certainly-not-my-intent-to-upset-anyone",
+          "date": "2013-10-31",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "BroadwayWorld",
+          "title": "Jimmy Kimmel Apologizes for Last Week's LIVE Segment",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Jimmy-Kimmel-Apologizes-for-Last-Weeks-LIVE-Segment-20131101",
+          "date": "2013-11-01",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "半月谈网（新华社稿）",
+          "title": "美国广播公司就辱华言论发布公开道歉声明",
+          "url": "http://www.banyuetan.org/chcontent/zx/yw/20131111/84249.shtml",
+          "date": "2013-11-12",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "白宫（We the People 请愿存档）",
+          "title": "What We Have to Say About Jimmy Kimmel",
+          "url": "https://petitions.obamawhitehouse.archives.gov/petition/investigate-jimmy-kimmel-kids-table-government-shutdown-show-abc-network",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "CGTN",
+          "title": "Chinese Americans angry over Jimmy Kimmel's offensive skit",
+          "url": "https://www.youtube.com/watch?v=4EIgdkmskAs",
+          "date": "2013-11-08",
+          "tier": "state_media",
+          "role": "report",
+          "format": "video"
+        },
+        {
+          "publisher": "路透社（经 Yahoo 转载）",
+          "title": "China criticizes 'kill everyone' remark on U.S. talk show",
+          "url": "https://www.yahoo.com/news/china-criticizes-kill-everyone-remark-u-talk-show-132355485.html",
+          "date": "2013-11-11",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "'Jimmy Kimmel' skit sparks protest after child suggests 'kill everyone in China'",
+          "url": "https://www.nbcnews.com/entertainment/jimmy-kimmel-skit-sparks-protest-after-child-suggests-kill-everyone-8C11487721",
+          "date": "2013-10-29",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网（环球时报）",
+          "title": "美华人27城示威抗议辱华节目 美主流媒体普遍失声",
+          "url": "http://world.people.com.cn/n/2013/1111/c1002-23494621.html",
+          "date": "2013-11-11",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。2026-12-21 补全出处：找到外交部 2013 年 11 月 11 日记者会中文实录（驻纽约总领馆转载）与央视视频，wording 改为中文原话。原始片段 ABC 已撤下，现存为个人上传。基梅尔 10 月 28 日节目内道歉未找到官方视频。id 用节目播出月份，date 为外交部表态日。〔2026-12-21 用户批准〕"
+    },
+    {
+      "id": "2008-05-sharon-stone",
+      "date": "2008-05-28",
+      "target": {
+        "zh": "莎朗·斯通（演员）",
+        "en": "Sharon Stone (actress)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "5 月 22 日在戛纳电影节红毯接受香港有线电视采访时谈及中国对待藏人的方式，并问四川地震「是不是报应（karma）」。",
+        "en": "In a Cannes red-carpet interview with Hong Kong's Cable TV on May 22 she criticised China's treatment of Tibetans and asked whether the Sichuan earthquake was 'karma'."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社评论",
+            "en": "Xinhua commentary"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "超出了人类道德标准的底线",
+      "consequences": {
+        "zh": "迪奥中国 5 月 26 日声明不认同其言论，29 日宣布撤下与她有关的全部在华广告；5 月 28 日迪奥中国发出以其经纪人名义的中文致歉信，外交部发言人秦刚 29 日表示注意到她已通过代理人道歉。莎朗·斯通 29 日对《纽约时报》称这封致歉信歪曲了她的话，6 月 4 日发表本人声明道歉，2009 年 9 月再次致歉。上海国际电影节称短期内不会再邀请她。",
+        "en": "Dior China said on May 26 it did not agree with her remarks and on May 29 withdrew all her advertising in China; a Chinese-language apology in her agent's name was released through Dior China on May 28, and MFA spokesperson Qin Gang said on May 29 he had noted her apology through her agent. Stone told The New York Times on May 29 that the statement distorted her words, then apologised in her own statement on June 4 and again in September 2009. The Shanghai International Film Festival said she would not be invited back soon."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "apology",
+        "endorsement_lost"
+      ],
+      "sources": [
+        {
+          "publisher": "YouTube（个人上传的香港有线电视新闻片段）",
+          "title": "Sharon Stone's cold blooded speech about China Sichuan earthquake",
+          "url": "https://www.youtube.com/watch?v=DYoZEn9vlzE",
+          "date": "2008-05-24",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "YouTube（个人上传的有线娱乐台完整版）",
+          "title": "Full version of Sharon Stone's \"earthquake karma\" interview",
+          "url": "https://www.youtube.com/watch?v=5zTNnSh2xSQ",
+          "date": "2008-06-02",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "央视网（新华网稿）",
+          "title": "莎朗•斯通为了好友达赖出离底线",
+          "url": "http://news.cctv.com/china/20080528/102842.shtml",
+          "date": "2008-05-28",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国新闻网（新华网稿）",
+          "title": "莎朗•斯通和朱学勤为何诅咒中国",
+          "url": "http://www.chinanews.com.cn/yl/kong/news/2008/05-29/1265615.shtml",
+          "date": "2008-05-29",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "央视网（中国新闻网稿）",
+          "title": "女星莎朗·斯通称四川大地震是\"报应\"引发声讨",
+          "url": "http://news.cctv.com/china/20080528/103196.shtml",
+          "date": "2008-05-28",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪娱乐（迪奥中国声明全文）",
+          "title": "Dior迪奥声明：拒不认同莎朗-斯通言论",
+          "url": "http://ent.sina.com.cn/s/2008-05-27/16102038967.shtml",
+          "date": "2008-05-27",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "新浪娱乐（致歉信全文）",
+          "title": "莎朗-斯通就冷血言论发布致歉信全文",
+          "url": "http://ent.sina.com.cn/s/u/2008-05-29/09392040986.shtml",
+          "date": "2008-05-29",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部（常驻联合国代表团转载）",
+          "title": "2008年5月29日外交部发言人秦刚举行例行记者会",
+          "url": "http://un.china-mission.gov.cn/fyrth/200805/t20080529_8312667.htm",
+          "date": "2008-05-29",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新浪娱乐（迪奥中国声明全文）",
+          "title": "迪奥中国声明：撤销并停止任何与斯通有关合作",
+          "url": "http://ent.sina.com.cn/s/2008-05-30/08282042161.shtml",
+          "date": "2008-05-30",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "新浪娱乐（转载《纽约时报》）",
+          "title": "《纽约时报》采访莎朗-斯通原文",
+          "url": "http://ent.sina.com.cn/s/u/2008-05-31/20332043598.shtml",
+          "date": "2008-05-31",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪娱乐",
+          "title": "莎朗-斯通再次为针对中国地震恶劣言论道歉",
+          "url": "http://ent.sina.com.cn/s/u/2008-06-05/16062050034.shtml",
+          "date": "2008-06-05",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News（美联社稿）",
+          "title": "Sharon Stone Not Welcome In Shanghai",
+          "url": "https://www.cbsnews.com/news/sharon-stone-not-welcome-in-shanghai",
+          "date": "2008-06-04",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "AP Archive",
+          "title": "China reacts to Sharon Stone Karma comment",
+          "url": "https://www.youtube.com/watch?v=tZOctIW13VI",
+          "date": "2008-05-28",
+          "role": "report",
+          "format": "video"
+        },
+        {
+          "publisher": "Fox News（美联社稿）",
+          "title": "Dior drops Sharon Stone from Chinese ads for 'karma' remarks; actress apologizes",
+          "url": "https://www.foxnews.com/story/dior-drops-sharon-stone-from-chinese-ads-for-karma-remarks-actress-apologizes",
+          "date": "2008-05-29",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "ABC News（澳大利亚，法新社稿）",
+          "title": "Stone apologises for China quake remark",
+          "url": "https://www.abc.net.au/news/2008-05-29/stone-apologises-for-china-quake-remark/2453440",
+          "date": "2008-05-29",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。2026-12-21 补全出处：采访日期据《纽约时报》、美联社为 5 月 22 日，中文媒体所说 24 日应为播出日。常被引用的「人类公敌（public enemy of all mankind）」只见西方媒体转述，未找到新华社原文；中文报道里「公敌」一说出自香港艺人肥妈，故 wording 改为新华社评论中文原话，date 改为该评论日期。原始采访视频为个人上传的有线电视片段。外交部秦刚 5 月 29 日的回答只是注意到道歉，列入「回应与后续」。〔2026-12-21 用户批准〕"
+    }
+  ]
+}
