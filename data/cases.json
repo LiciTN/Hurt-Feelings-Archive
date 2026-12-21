@@ -5,6 +5,609 @@
   },
   "cases": [
     {
+      "id": "2019-10-daryl-morey",
+      "date": "2019-10-09",
+      "target": {
+        "zh": "达里尔·莫雷（休斯敦火箭队总经理）",
+        "en": "Daryl Morey (Houston Rockets general manager)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "10 月 4 日在推特发布写有「Fight for Freedom. Stand with Hong Kong」（为自由而战，与香港站在一起）的图片，声援香港示威，随后删除。",
+        "en": "On Oct 4 he tweeted an image reading 'Fight for Freedom. Stand with Hong Kong' in support of the Hong Kong protests, and later deleted it."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社体育时评",
+            "en": "Xinhua sports commentary"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中央广播电视总台央视体育频道发言人",
+            "en": "Spokesperson of CMG's CCTV Sports channel"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "伤害中国人民感情的事情",
+      "consequences": {
+        "zh": "10 月 6 日中国驻休斯敦总领馆称对其「错误言论」深感震惊，要求火箭队纠正；中国篮协宣布暂停与火箭队的交流合作；央视体育频道、腾讯体育暂停转播火箭队比赛，多家赞助商暂停合作，淘宝下架火箭队商品。莫雷当天发推称无意冒犯火箭队的中国球迷和朋友，火箭队老板称莫雷不代表球队。10 月 8 日外交部发言人耿爽称总领馆已提出严正交涉；同日央视因 NBA 总裁萧华支持莫雷言论自由，宣布暂停 NBA 季前赛中国赛转播。央视直到 2020 年 10 月才恢复转播 NBA。莫雷 2020 年 10 月 15 日宣布辞职，央视体育频道发言人次日称「任何企图伤害中国人民感情的言行都要付出代价」，并祝他「一路走好」。",
+        "en": "On Oct 6 the Chinese Consulate-General in Houston said it was deeply shocked by his 'erroneous comments' and urged the Rockets to correct them; the Chinese Basketball Association suspended cooperation with the team; CCTV Sports and Tencent Sports stopped showing Rockets games, several sponsors suspended deals, and Taobao pulled Rockets merchandise. Morey tweeted the same day that he had not intended to offend Rockets fans and friends in China, and the team's owner said Morey did not speak for the Rockets. On Oct 8 MFA spokesperson Geng Shuang said the consulate had lodged solemn representations; the same day CCTV suspended its broadcasts of the NBA's China preseason games after Commissioner Adam Silver defended Morey's freedom of expression. CCTV did not resume NBA broadcasts until October 2020. Morey announced his resignation on Oct 15, 2020; the next day a CCTV Sports spokesperson said 'any words and deeds that attempt to hurt the feelings of the Chinese people will have to pay a price' and wished him well with the phrase 'yi lu zou hao'."
+      },
+      "topic_tags": [
+        "hong_kong"
+      ],
+      "outcome_tags": [
+        "ban",
+        "removed",
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "CNBC",
+          "title": "Houston Rockets GM apologizes for Hong Kong tweet after China consulate tells team to 'correct the error'",
+          "url": "https://www.cnbc.com/2019/10/07/houston-rockets-gm-morey-deletes-tweet-about-hong-kong.html",
+          "date": "2019-10-06",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "手机新浪网（新华网账号，新华社稿）",
+          "title": "新华社：莫拿言论自由作挡箭牌 双重标准要不得",
+          "url": "https://news.sina.cn/2019-10-09/detail-iicezuev1067429.d.html",
+          "date": "2019-10-09",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "央视网",
+          "title": "总台央视体育频道发言人谈莫雷辞职",
+          "url": "https://sports.cctv.com/2020/10/16/ARTIFoXkerJSlmOEGalrnkwp201016.shtml",
+          "date": "2020-10-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "video"
+        },
+        {
+          "publisher": "中国日报网（新华社稿）",
+          "title": "Chinese diplomat condemns Houston Rockets manager for erroneous comments on HK",
+          "url": "https://global.chinadaily.com.cn/a/201910/07/WS5d9ab620a310cf3e3556ef1e.html",
+          "date": "2019-10-07",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "外交部回应央视暂停NBA转播：跟中方交流合作需了解中国民意",
+          "url": "https://www.chinanews.com/gn/2019/10-08/8973539.shtml",
+          "date": "2019-10-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部（中国日报网转载）",
+          "title": "Foreign Ministry Spokesperson Geng Shuang's Regular Press Conference on October 8, 2019",
+          "url": "https://govt.chinadaily.com.cn/s/201910/08/WS5da1b13c498ebcb190579f29/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-october-8-2019.html",
+          "date": "2019-10-08",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "人民日报客户端（中国篮协微博声明）",
+          "title": "中国篮协：将暂停与休斯顿火箭俱乐部交流合作事宜",
+          "url": "https://www.peopleapp.com/article/4658307/4541425",
+          "date": "2019-10-06",
+          "tier": "state_media",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "环球时报",
+          "title": "Chinese consulate general urges Houston Rockets to correct manager's erroneous comments on HK riots",
+          "url": "https://globaltimes.cn/content/1166101.shtml",
+          "date": "2019-10-06",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报客户端",
+          "title": "淘宝回应下架火箭队商品：涉及主权问题没有讨价还价余地",
+          "url": "https://www.peopleapp.com/article/4660391/4543592",
+          "date": "2019-10-07",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Sixth Tone",
+          "title": "China’s State TV Network Cancels All NBA Broadcasts",
+          "url": "https://www.sixthtone.com/news/1004645",
+          "date": "2019-10-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中央社",
+          "title": "NBA火箭隊總經理摩瑞辭職 央視：一路走好",
+          "url": "https://www.cna.com.tw/news/acn/202010160079.aspx",
+          "date": "2020-10-16",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "NBA.com（美联社稿）",
+          "title": "Rockets working to mend ties with China after executive's Hong Kong tweet",
+          "url": "https://www.nba.com/article/2019/10/06/cba-suspends-cooperation-rockets",
+          "date": "2019-10-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中央社",
+          "title": "成敗皆因中國情結 反送中讓NBA火箭隊引禍燒身",
+          "url": "https://www.cna.com.tw/news/acn/201910070198.aspx",
+          "date": "2019-10-07",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。推文发布于美国时间 10 月 4 日（中央社 2020 年报道），id 用该月。官方层面（驻休斯敦总领馆 10 月 6 日声明、外交部耿爽 10 月 8 日答问）只用了「错误言论」「强烈不满」「了解中国民意」等说法，没有「伤害中国人民感情」「辱华」这类套语；最早以官媒自身口吻使用该套语的是新华社 10 月 9 日体育时评（同时点名莫雷与萧华），故 date 取 2019-10-09，wording 出自该文「……伤害中国人民感情的事情」；央视体育频道发言人 2020-10-16 重申「任何企图伤害中国人民感情的言行都要付出代价」（原句超 15 字，未作 wording）。accuser_tier 据此定为 state_media，总领馆与外交部表态列为指称出处但未计入 accusers；如认为官方谴责本身即构成指称，可改为 official。另：人民日报客户端 10 月 7 日报道引阿里巴巴公关负责人称其言论「严重伤害了中国人民的感情」，指称方是企业，列入后续。缺口：原推文已删除，未找到可靠存档，原始言行用 CNBC 报道代替；新华社时评用新浪（新华网账号）转载页，未找到新华网原页；外交部实录用中国日报网转载的英文版，未找到外交部官网中文实录，中文问答据中新网；人民日报「对中国人民的冒犯」评论只见中央社转述，未找到原文，未采用；央视 2019 年 10 月 6 日、8 日两份声明未找到央视原文，据环球时报、Sixth Tone 转述。"
+    },
+    {
+      "id": "2018-11-dolce-gabbana",
+      "date": "2018-11-21",
+      "target": {
+        "zh": "杜嘉班纳（Dolce & Gabbana）「起筷吃饭」系列广告片及联合创始人斯蒂芬诺·嘉班纳的私信言论",
+        "en": "Dolce & Gabbana 'Eating with Chopsticks' ad series and co-founder Stefano Gabbana's private messages"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "意大利",
+        "en": "Italy"
+      },
+      "trigger": {
+        "zh": "为 11 月 21 日上海大秀预热，品牌 11 月 17 日起在微博和 Instagram 发布「起筷吃饭」系列短片，亚裔女模特用筷子吃披萨、意大利面和甜卷；21 日，网传联合创始人斯蒂芬诺·嘉班纳在 Instagram 私信中回应质疑时用粗鄙字眼称呼中国的截图。",
+        "en": "Ahead of its Nov 21 Shanghai show, the brand posted an 'Eating with Chopsticks' video series on Weibo and Instagram from Nov 17, showing an Asian model eating pizza, pasta and cannoli with chopsticks; on Nov 21 screenshots circulated of co-founder Stefano Gabbana's Instagram direct messages using crude terms about China in reply to criticism."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua News Agency"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "光明日报",
+            "en": "Guangming Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "一系列粗鄙不堪的辱华言论",
+      "consequences": {
+        "zh": "上海大秀于 11 月 21 日当晚取消（品牌称「改期」；人民网转载《北京商报》称系文化和旅游部下发通知取消），陈坤、章子怡、李冰冰、迪丽热巴、王俊凯等原定出席者宣布不出席，品牌大使迪丽热巴、王俊凯宣布终止合作；天猫、京东、苏宁易购等电商平台下架其商品，连卡佛将该品牌撤出中国内地及香港门店。品牌先称嘉班纳账号被盗，11 月 23 日两位创始人发布道歉视频，用中文说「对不起」。外交部发言人耿爽 22 日称这个问题本质上不是外交问题。",
+        "en": "The Shanghai show was called off on the night of Nov 21 (the brand said it was 'rescheduled'; a Beijing Business Today report carried by People's Daily Online said the Ministry of Culture and Tourism issued a notice cancelling it). Invited celebrities including Chen Kun, Zhang Ziyi, Li Bingbing, Dilireba and Karry Wang pulled out, and brand ambassadors Dilireba and Karry Wang ended their cooperation; Tmall, JD.com, Suning and other platforms removed its products, and Lane Crawford pulled the brand from its stores in mainland China and Hong Kong. The brand first said Gabbana's account had been hacked; on Nov 23 the two founders posted a video apology ending with 'sorry' in Chinese. MFA spokesperson Geng Shuang said on Nov 22 that the matter was essentially not a diplomatic issue."
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "apology",
+        "cancelled",
+        "boycott",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "YouTube（个人上传的三段宣传片合集）",
+          "title": "Dolce  Gabbana Eating with Chopsticks video series",
+          "url": "https://www.youtube.com/watch?v=29AfMJymGu8",
+          "date": "2018-11-29",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "新华网（新华社稿）",
+          "title": "D&G设计师被曝辱华遭众人抵制，上海大秀已宣布取消！",
+          "url": "https://www.xinhuanet.com/politics/2018-11/21/c_1123748728.htm",
+          "date": "2018-11-21",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "光明日报",
+          "title": "D&G自取其辱 道歉须有诚意",
+          "url": "http://epaper.gmw.cn/gmrb/html/2018-11/24/nw.D110000gmrb_20181124_5-08.htm",
+          "date": "2018-11-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Dolce&Gabbana（官方 YouTube 频道）",
+          "title": "Dolce&Gabbana apologizes.",
+          "url": "https://www.youtube.com/watch?v=7Ih62lTKicg",
+          "date": "2018-11-23",
+          "role": "response",
+          "format": "video"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2018年11月22日外交部发言人耿爽主持例行记者会",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/201811/t20181122_5416878.shtml",
+          "date": "2018-11-22",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "NBC News（美联社稿）",
+          "title": "Dolce & Gabbana founders make video apology to China after racism accusations",
+          "url": "https://www.nbcnews.com/news/asian-america/dolce-gabbana-founders-make-video-apology-china-after-racism-accusations-n939461",
+          "date": "2018-11-23",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "ANSA",
+          "title": "D&G taken off Chinese e-commerce over advert row",
+          "url": "https://www.ansa.it/english/news/2018/11/22/dg-taken-off-chinese-e-commerce-over-advert-row_74a8c07e-7536-4b51-bf67-6252d3d9fad8.html",
+          "date": "2018-11-22",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CGTN",
+          "title": "Italian fashion brand Dolce & Gabbana accused of insulting China, blames hackers",
+          "url": "https://www.youtube.com/watch?v=0sXkKFhXNCg",
+          "date": "2018-11-21",
+          "tier": "state_media",
+          "role": "report",
+          "format": "video"
+        },
+        {
+          "publisher": "South China Morning Post",
+          "title": "Dolce & Gabbana cancels Shanghai show after founder’s outburst",
+          "url": "https://www.youtube.com/watch?v=7e_J_rFu4Ao",
+          "date": "2018-11-22",
+          "role": "report",
+          "format": "video"
+        },
+        {
+          "publisher": "人民网（北京商报稿）",
+          "title": "杜嘉班纳\"辱华\"社交平台发酵 搞砸的不只一场\"秀\"",
+          "url": "http://media.people.com.cn/n1/2018/1122/c40606-30414559.html",
+          "date": "2018-11-22",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "澎湃新闻·澎湃号",
+          "title": "D&G辱华事件舆情复盘：一步错步步错",
+          "url": "https://www.thepaper.cn/newsDetail_forward_2706375",
+          "date": "2018-12-05",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取新华社上海 11 月 21 日电（当天最早可打开的官媒原文）；据澎湃号舆情复盘，共青团中央微博当天 14 时也点名批评并配图「自取其辱」，环球网微博称其「公然辱华」，但两条微博原帖未打开，未列为指称方。wording 出自新华社该稿原文；光明日报 11 月 24 日评论另称其「严重伤害了中国人民感情」。宣传片发布日期说法不一：澎湃号称 11 月 17 日，光明日报、北京商报称 18 日，trigger 按 17 日写。嘉班纳私信截图原帖（Instagram）未列入，内容据报道转述；原始宣传片品牌已删除，现存为个人上传合集，未能逐帧核对。「文化和旅游部下发通知取消大秀」只见北京商报（人民网转载）一家，品牌方称「改期」。外交部 22 日的回答未作指称，列入「回应与后续」。"
+    },
+    {
+      "id": "2018-02-mercedes-benz-dalai-lama",
+      "date": "2018-02-06",
+      "target": {
+        "zh": "梅赛德斯-奔驰 Instagram 广告帖（戴姆勒）",
+        "en": "Mercedes-Benz Instagram ad post (Daimler)"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "德国",
+        "en": "Germany"
+      },
+      "trigger": {
+        "zh": "2 月 5 日，梅赛德斯-奔驰在 Instagram 发布一款 C 级轿跑车的宣传图，配以达赖喇嘛语录「从不同角度审视境遇，你的视野会更开阔」。",
+        "en": "On Feb 5 Mercedes-Benz posted a promotional image of a C-Class coupe on Instagram with a Dalai Lama quote: 'Look at situations from all angles, and you will become more open.'"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "人民网评",
+            "en": "People's Daily Online commentary"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "光明日报评论",
+            "en": "Guangming Daily commentary"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "就是与中国人民为敌",
+      "consequences": {
+        "zh": "奔驰删除帖子，北京梅赛德斯-奔驰销售服务有限公司 2 月 6 日在微博发布致歉声明，称「深知此事对国人情感造成的伤害」；2 月 7 日戴姆勒董事长蔡澈与大中华区董事长唐仕凯联名致函中国驻德国大使史明德再次道歉，称无意质疑或挑战中国主权和领土完整。外交部发言人耿爽 2 月 7 日表示「知错就改是做人做事最基本的道理」。",
+        "en": "Mercedes-Benz deleted the post, and Beijing Mercedes-Benz Sales Service Co. apologised on Weibo on Feb 6, saying it understood the hurt the incident caused to Chinese people's feelings. On Feb 7 Daimler chairman Dieter Zetsche and Greater China chairman Hubertus Troska apologised again in a letter to Chinese Ambassador to Germany Shi Mingde, saying the company had no intention of questioning or challenging China's sovereignty and territorial integrity. MFA spokesperson Geng Shuang said on Feb 7 that correcting one's mistakes is the most basic principle of conduct."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "apology",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "Fortune（彭博社稿）",
+          "title": "Mercedes Benz Just Apologized to China for Quoting the Dalai Lama on Instagram",
+          "url": "https://fortune.com/2018/02/07/mercedes-benz-apology-china-dalai-lama-instagram/",
+          "date": "2018-02-07",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网",
+          "title": "人民网评：奔驰，你这样做就是与中国人民为敌！",
+          "url": "http://opinion.people.com.cn/GB/n1/2018/0206/c1003-29809438.html",
+          "date": "2018-02-06",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "光明日报",
+          "title": "奔驰广告挑战了中国核心利益",
+          "url": "https://epaper.gmw.cn/gmrb/html/2018-02/08/nw.D110000gmrb_20180208_2-02.htm",
+          "date": "2018-02-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网（环球网稿）",
+          "title": "新广告惊现“达赖”，奔驰迅速道歉：伤害国人情感",
+          "url": "http://auto.people.com.cn/n1/2018/0206/c1005-29809384.html",
+          "date": "2018-02-06",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "新华网",
+          "title": "外交部回应奔驰道歉事：知错就改是最基本道理",
+          "url": "https://www.xinhuanet.com/world/2018-02/07/c_1122383567.htm",
+          "date": "2018-02-07",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中国日报（新华社稿）",
+          "title": "Daimler apologizes to China for quoting Dalai Lama",
+          "url": "https://www.chinadaily.com.cn/a/201802/08/WS5a7b2a8aa3106e7dcc13b623.html",
+          "date": "2018-02-08",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "香港自由新闻（法新社稿）",
+          "title": "Mercedes-Benz owner Daimler issues second apology to China over Dalai Lama post - China media",
+          "url": "https://hongkongfp.com/2018/02/08/mercedes-benz-owner-daimler-issues-second-apology-china-dalai-lama-post-china-media/",
+          "date": "2018-02-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中央社",
+          "title": "引用達賴喇嘛名言 賓士發聲明向中國致歉",
+          "url": "https://www.cna.com.tw/news/acn/201802070194.aspx",
+          "date": "2018-02-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中央社",
+          "title": "賓士引達賴喇嘛名言 中共黨媒批與陸民為敵",
+          "url": "https://www.cna.com.tw/news/acn/201802070345.aspx",
+          "date": "2018-02-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网",
+          "title": "奔驰被骂“没骨气”！德媒引以为傲的批判实为两副面孔",
+          "url": "http://world.people.com.cn/n1/2018/0209/c1002-29816481.html",
+          "date": "2018-02-09",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（德国之声转载）",
+          "title": "德国之声｜德语媒体评奔驰道歉：低三下四、卑躬屈膝、出卖灵魂、厚颜无耻、欺软怕硬、引狼入室",
+          "url": "https://chinadigitaltimes.net/chinese/578415.html",
+          "date": "2018-02-12",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取人民网评发表日 2018-02-06（22:58，奔驰微博致歉当天），id 用 Instagram 发帖的 2 月。wording 出自人民网评原文「捧达赖的臭脚，就是与中国人民为敌」（标题为「奔驰，你这样做就是与中国人民为敌！」），同文末段另有「如果继续伤害中国人民感情」；光明日报 2 月 8 日评论原文为「这一严重伤害中国人民感情的广告方案」。外交部耿爽 2 月 7 日的表态只是回应道歉（「知错就改」），没有指称原话，所以放在「回应与后续」，accuser_tier 按官媒定为 state_media；这个分级请确认。缺口：Instagram 原帖已删除，没有找到可打开的存档，原始言行用的是 Fortune（彭博稿）的转述；奔驰微博致歉原帖未找到可打开链接，声明文字据中央社、Fortune 转引，人民网（环球网稿）页面中的声明是截图；外交部 2 月 7 日记者会实录未找到，据新华社报道；戴姆勒致史明德大使的信未公开全文，据新华社（中国日报英文稿）转述。戴姆勒大中华区董事长 Hubertus Troska 的中文名据人民网报道写作唐仕凯；新华社英文稿和法新社稿都拼作 Troika，梅赛德斯-奔驰集团官网董事会页面拼作 Troska，英文字段据集团官网用 Troska。"
+    },
+    {
+      "id": "2013-12-shinzo-abe-yasukuni",
+      "date": "2013-12-26",
+      "target": {
+        "zh": "安倍晋三（日本首相）",
+        "en": "Shinzo Abe (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "12 月 26 日以在任首相身份参拜供奉有甲级战犯的靖国神社，并发表题为《恒久和平之誓》的谈话，称完全无意伤害中韩人民的感情。",
+        "en": "On Dec 26, as sitting prime minister, he visited Yasukuni Shrine, which enshrines Class-A war criminals, and issued a statement titled 'Pledge for everlasting peace' saying he had no intention of hurting the feelings of the Chinese and Korean people."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人秦刚",
+            "en": "MFA spokesperson Qin Gang"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部长王毅",
+            "en": "Foreign Minister Wang Yi"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "粗暴践踏中国……人民感情",
+      "consequences": {
+        "zh": "外交部长王毅当天下午召见日本驻华大使木寺昌人，代表中国政府提出严正交涉和强烈抗议，称日方必须对严重政治后果承担全部责任。秦刚 12 月 30 日在例行记者会上称中国人民不欢迎安倍，要求他向中国政府和人民承认错误。",
+        "en": "Foreign Minister Wang Yi summoned Japanese Ambassador Masato Kitera that afternoon to lodge solemn representations and a strong protest, saying Japan must bear full responsibility for the serious political consequences. At a Dec 30 briefing Qin Gang said the Chinese people did not welcome Abe and that he needed to admit his mistakes to China's government and people."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "中国新闻网（CCTV新闻视频）",
+          "title": "日本首相安倍晋三参拜靖国神社",
+          "url": "https://www.chinanews.com.cn/shipin/2013/12-26/news352607.shtml",
+          "date": "2013-12-26",
+          "tier": "state_media",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "「世界と日本」数据库（首相官邸英文暂定译本）",
+          "title": "Statement by Prime Minister Abe: Pledge for everlasting peace",
+          "url": "https://worldjpn.net/documents/texts/exdpm/20131226.S1E.html",
+          "date": "2013-12-26",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "中国新闻网（CCTV新闻视频）",
+          "title": "中国外交部：就安倍参拜靖国神社发表谈话",
+          "url": "https://www.chinanews.com.cn/shipin/2013/12-26/news352608.shtml",
+          "date": "2013-12-26",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "video"
+        },
+        {
+          "publisher": "中国新闻网（央视视频）",
+          "title": "王毅召见日驻华大使：向日方提出严正交涉和强烈抗议",
+          "url": "https://www.chinanews.com.cn/shipin/2013/12-27/news352992.shtml",
+          "date": "2013-12-27",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "video"
+        },
+        {
+          "publisher": "外交部",
+          "title": "外交部发言人秦刚就日本首相安倍晋三参拜靖国神社发表谈话",
+          "url": "https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_676836/fyrygth_676844/201312/t20131226_7992889.shtml",
+          "date": "2013-12-26",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部",
+          "title": "王毅召见日本驻华大使就日本首相安倍晋三参拜靖国神社提出强烈抗议",
+          "url": "https://www.fmprc.gov.cn/web/wjbz_673089/zyhd_673091/201312/t20131226_7574043.shtml",
+          "date": "2013-12-26",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部（驻法国使馆转载）",
+          "title": "2013年12月26日外交部发言人秦刚主持例行记者会",
+          "url": "https://fr.china-embassy.gov.cn/fyrth/201312/t20131226_2602444.htm",
+          "date": "2013-12-26",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "Inquirer（美联社稿）",
+          "title": "China says Abe not welcome after war shrine visit",
+          "url": "https://newsinfo.inquirer.net/554881/china-says-abe-not-welcome-after-war-shrine-visit",
+          "date": "2013-12-30",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Japan PM Shinzo Abe visits Yasukuni WW2 shrine",
+          "url": "https://www.bbc.com/news/world-asia-25517205",
+          "date": "2013-12-26",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网（人民日报）",
+          "title": "日方必须对严重政治后果承担全部责任",
+          "url": "http://politics.people.com.cn/n/2013/1227/c1001-23953944.html",
+          "date": "2013-12-27",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera（综合通讯社）",
+          "title": "China attacks Japanese PM’s war shrine visit",
+          "url": "https://www.aljazeera.com/news/2013/12/26/china-attacks-japanese-pms-war-shrine-visit",
+          "date": "2013-12-26",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "自由欧洲电台（RFE/RL）",
+          "title": "China Protests Japan War Shrine Visit",
+          "url": "https://www.rferl.org/a/china-war-shrine-japan-abe/25213055.html",
+          "date": "2013-12-26",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取参拜与表态同日 2013-12-26：外交部发言人秦刚谈话（外交部网站 10:28 发布）为最早表态，外长王毅当天下午召见日本大使。wording 出自秦刚谈话原文「中国政府对日本领导人粗暴践踏中国和其他亚洲战争受害国人民感情……的行径表示强烈愤慨」，原句超过 15 字，故用省略号截取首尾，原文用的是「践踏……感情」而非「伤害……感情」，属同义表述。王毅召见原文的措辞是「对国际正义的公然挑衅，也是对人类良知的肆意践踏」，未提感情。原始言行用的是央视参拜新闻视频（经中新网）和安倍谈话的英文暂定译本（日本外务省、首相官邸页面本次无法打开，故用东京大学「世界と日本」数据库收录本）。12 月 30 日秦刚「中国人民不欢迎他」一说未找到外交部中文实录，据美联社转述。本事件无道歉、下架等后果，outcome_tags 填 none。"
+    },
+    {
       "id": "2013-10-jimmy-kimmel-kids-table",
       "date": "2013-11-11",
       "target": {
@@ -156,6 +759,296 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。2026-12-21 补全出处：找到外交部 2013 年 11 月 11 日记者会中文实录（驻纽约总领馆转载）与央视视频，wording 改为中文原话。原始片段 ABC 已撤下，现存为个人上传。基梅尔 10 月 28 日节目内道歉未找到官方视频。id 用节目播出月份，date 为外交部表态日。〔2026-12-21 用户批准〕"
+    },
+    {
+      "id": "2010-02-obama-dalai-lama",
+      "date": "2010-02-19",
+      "target": {
+        "zh": "巴拉克·奥巴马（美国总统）",
+        "en": "Barack Obama (President of the United States)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "美国东部时间 2010 年 2 月 18 日在白宫地图室与达赖喇嘛进行不公开会见，国务卿希拉里·克林顿同日也会见了达赖；白宫新闻秘书声明称总统强烈支持保护西藏独特的宗教、文化和语言特性及藏人人权。",
+        "en": "On Feb 18, 2010 (US Eastern time) he held a closed-door meeting with the Dalai Lama in the White House Map Room, and Secretary of State Hillary Clinton met him the same day; the White House press secretary said the president strongly supported preserving Tibet's unique religious, cultural and linguistic identity and the human rights of Tibetans."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人马朝旭",
+            "en": "MFA spokesperson Ma Zhaoxu"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "严重伤害中国人民的民族感情",
+      "consequences": {
+        "zh": "外交部副部长崔天凯召见美国驻华大使洪博培提出严正交涉。据美国驻华使馆发言人，洪博培对崔天凯表示，现在是两国向前看、达成合作精神的时候。",
+        "en": "Vice Foreign Minister Cui Tiankai summoned US Ambassador Jon Huntsman to lodge solemn representations. According to a US embassy spokeswoman, Huntsman told Cui it was time for the two countries to look forward and build a spirit of cooperation."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Associated Press",
+          "title": "Raw Video: Dalai Lama Arrives at White House",
+          "url": "https://www.youtube.com/watch?v=P5RMO-fjNLU",
+          "date": "2010-02-18",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "白宫（奥巴马政府存档）",
+          "title": "His Holiness the XIV Dalai Lama at the White House",
+          "url": "https://obamawhitehouse.archives.gov/blog/2010/02/18/his-holiness-xiv-dalai-lama-white-house",
+          "date": "2010-02-18",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部",
+          "title": "外交部发言人马朝旭就美国总统奥巴马会见达赖发表谈话",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/dhdw_673027/201002/t20100219_5431368.shtml",
+          "date": "2010-02-19",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部（英文版）",
+          "title": "Foreign Ministry Spokesperson Ma Zhaoxu's Statement on US President Obama's Meeting with Dalai",
+          "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/fyrbt/202405/t20240530_11348909.html",
+          "date": "2010-02-19",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "新浪新闻（潇湘晨报，据新华社等）",
+          "title": "无视中方反对，奥巴马见达赖",
+          "url": "http://news.sina.com.cn/o/2010-02-20/084117100999s.shtml",
+          "date": "2010-02-20",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音中文网",
+          "title": "中国称奥巴马会见达赖喇嘛损害中美关系",
+          "url": "https://www.voachinese.com/a/us-dalai-20100219-84769462/462026.html",
+          "date": "2010-02-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "China Voices 'Dissatisfaction' Over Dalai Lama Visit",
+          "url": "https://abcnews.go.com/International/china-voices-dissatisfaction-dalai-lama-visit/story?id=9885410",
+          "date": "2010-02-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "AP Archive",
+          "title": "President Barack Obama personally welcomes the Dalai Lama to the White House and laudes his goals fo",
+          "url": "https://www.youtube.com/watch?v=2DSqQIK3WfY",
+          "date": "2015-07-24",
+          "role": "report",
+          "format": "video"
+        },
+        {
+          "publisher": "CBS News（美联社稿）",
+          "title": "China Protests Obama, Dalai Lama Meeting",
+          "url": "https://www.cbsnews.com/news/china-protests-obama-dalai-lama-meeting",
+          "date": "2010-02-18",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Global News（法新社稿）",
+          "title": "China says Obama-Dalai talks 'seriously harm' ties with U.S.",
+          "url": "https://globalnews.ca/news/84838/china-says-obama-dalai-talks-seriously-harm-ties-with-u-s/",
+          "date": "2010-02-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "China anger at US over Dalai Lama",
+          "url": "https://www.aljazeera.com/news/2010/2/19/china-anger-at-us-over-dalai-lama",
+          "date": "2010-02-19",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。会见为美国东部时间 2 月 18 日，外交部发言人马朝旭谈话发布于北京时间 2 月 19 日（外交部官网 10:16），date 取 2 月 19 日，id 用会见月份。wording 照录外交部中文谈话原话（英文版作 seriously hurt the national feelings of the Chinese people）。该次是发言人书面谈话而非记者会答问，format 填 statement。会见不对媒体开放，原始言行用美联社当天上传的达赖抵达白宫原始视频和白宫新闻秘书声明；AP Archive 另一段为 2015 年上传的当天新闻素材。崔天凯召见洪博培的外交部单独新闻稿未打开，只据马朝旭谈话及 VOA、ABC 报道。中国政府网转载页已跳转失效，新华社原稿未找到，用新浪转载的潇湘晨报稿（据新华社）代替，未标官媒级别。"
+    },
+    {
+      "id": "2008-12-sarkozy-dalai-lama",
+      "date": "2008-12-07",
+      "target": {
+        "zh": "尼古拉·萨科齐（法国总统，时任欧盟轮值主席）",
+        "en": "Nicolas Sarkozy (President of France, then holding the EU's rotating presidency)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "trigger": {
+        "zh": "2008 年 12 月 6 日在波兰格但斯克出席瓦文萨获诺贝尔和平奖 25 周年纪念活动期间，会见达赖喇嘛约半小时；会前中方已以此为由推迟原定 12 月初在法国举行的中欧领导人会晤。",
+        "en": "On Dec 6, 2008, at celebrations in Gdansk, Poland, marking 25 years since Lech Walesa's Nobel Peace Prize, he met the Dalai Lama for about 30 minutes; China had already postponed the EU-China summit planned for early December in France over the planned meeting."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人刘建超",
+            "en": "MFA spokesperson Liu Jianchao"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部副部长何亚非",
+            "en": "Vice Foreign Minister He Yafei"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社评论",
+            "en": "Xinhua commentary"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "严重伤害了中国人民的民族感情",
+      "consequences": {
+        "zh": "外交部发言人秦刚在 11 月 27 日发布的答问中称，因法国领导人宣布将在中欧领导人会晤后会见达赖，会晤「已不具备应有的良好气氛」，中方不得不推迟第十一次中欧领导人会晤。会见次日（12 月 7 日）外交部副部长何亚非召见法国驻华大使苏和提出严正交涉，称「这一严重后果只能由法方来全部承担」；12 月 9 日刘建超称中法关系目前出现困难的责任「完全在法方」。萨科齐会见前在格但斯克的记者会上表示「不要把事情戏剧化」，法国外交部称希望与中国保持对话与战略伙伴关系。2009 年 4 月 1 日胡锦涛在伦敦会见萨科齐，称法方最近重申拒绝支持任何形式的「西藏独立」，中法关系得以恢复。",
+        "en": "In an answer published on Nov 27, MFA spokesperson Qin Gang said that because France's leader had announced he would meet the Dalai Lama after the EU-China summit, the summit 'no longer has the proper atmosphere', so China had to postpone the 11th EU-China summit. The day after the meeting (Dec 7) Vice Foreign Minister He Yafei summoned French Ambassador Hervé Ladsous to protest, saying France alone must bear the serious consequences; on Dec 9 Liu Jianchao said the responsibility for the current difficulties in China-France relations lay 'entirely with France'. Before the meeting Sarkozy told a press conference in Gdansk there was 'no need to dramatise things', and France's foreign ministry said it wanted to keep up dialogue and the strategic partnership with China. On April 1, 2009 Hu Jintao met Sarkozy in London and said France had recently reaffirmed that it refused to support any form of 'Tibetan independence', and that China-France relations had been restored."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "法国总统府（爱丽舍宫）",
+          "title": "Conférence de presse conjointe de M. Nicolas Sarkozy, Président de la République, et des Premier ministres des trois républiques baltes, de Pologne, de Bulgarie, d'Hongrie, de Roumanie, de Slovaquie et de République tchèque, sur les négociations au sein de l'Union européenne concernant le paquet énergie/climat, à Gdansk le 6 décembre 2008.",
+          "url": "https://www.elysee.fr/nicolas-sarkozy/2008/12/06/conference-de-presse-conjointe-de-m-nicolas-sarkozy-president-de-la-republique-et-des-premier-ministres-des-trois-republiques-baltes-de-pologne-de-bulgarie-dhongrie-de-roumanie-de-slovaquie-et-de-republique-tcheque-sur-les-negociations-au-sein",
+          "date": "2008-12-06",
+          "role": "trigger",
+          "format": "transcript"
+        },
+        {
+          "publisher": "外交部",
+          "title": "外交部发言人刘建超就法国领导人会见达赖答记者问",
+          "url": "https://www.mfa.gov.cn/gjhdq_676201/gj_676203/oz_678770/1206_679134/fyrygth_679142/200812/t20081208_9338885.shtml",
+          "date": "2008-12-07",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "搜狐（新华网稿）",
+          "title": "外交部副部长强烈抗议法国总统萨科奇会见达赖",
+          "url": "http://news.sohu.com/20081207/n261066296.shtml",
+          "date": "2008-12-07",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部（驻米兰总领事馆转载）",
+          "title": "2008年12月9日外交部发言人刘建超举行例行记者会",
+          "url": "https://milano.china-consulate.gov.cn/chn/fyrth/200812/t20081211_3847155.htm",
+          "date": "2008-12-11",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "外交部（驻波兰大使馆转载）",
+          "title": "外交部发言人秦刚就推迟举行第十一次中欧领导人会晤答记者问",
+          "url": "https://pl.china-embassy.gov.cn/fyrth/200811/t20081127_2162243.htm",
+          "date": "2008-11-27",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "France blasts China's 'psychodrama'",
+          "url": "https://www.aljazeera.com/news/2008/12/8/france-blasts-chinas-psychodrama",
+          "date": "2008-12-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪新闻（综合新华社、中国日报报道）",
+          "title": "萨科齐执意会见达赖 必然要付出沉重代价",
+          "url": "https://news.sina.com.cn/o/2008-12-09/125014852915s.shtml",
+          "date": "2008-12-09",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "国家主席胡锦涛会见法国总统萨科齐",
+          "url": "https://www.mfa.gov.cn/ziliao_674904/zt_674979/ywzt_675099/2009zt_675493/hjtzxdecfhesg_675513/200904/t20090402_7957543.shtml",
+          "date": "2009-04-02",
+          "tier": "official",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "达赖喇嘛办公室网站（转载路透社）",
+          "title": "Sarkozy Defies China With Dalai Lama Talks",
+          "url": "https://www.dalailama.com/news/2008/sarkozy-defies-china-with-dalai-lama-talks",
+          "date": "2008-12-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "央视网",
+          "title": "聚焦中法关系：能否取得进展取决于法方的抉择",
+          "url": "http://news.cctv.com/china/20081206/109749.shtml",
+          "date": "2008-12-06",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Dalai Lama talks risk EU trade",
+          "url": "https://www.aljazeera.com/news/2008/12/6/dalai-lama-talks-risk-eu-trade",
+          "date": "2008-12-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Foreign Policy",
+          "title": "Who's hurt Chinese feelings the most?",
+          "url": "https://foreignpolicy.com/2008/12/11/whos-hurt-chinese-feelings-the-most/",
+          "date": "2008-12-11",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取外交部发言人刘建超答记者问日期 2008-12-07（外交部官网与常驻联合国代表团、驻波兰使馆转载页一致），同日何亚非召见法国大使时也用了同一说法；据路透转述，新华社评论 12 月 6 日已称会见「伤害中国人民的感情」，但未找到新华社中文原文，故取更权威的外交部表态之日。wording 照录刘建超答问原话。原始言行未找到会见本身的视频，用爱丽舍宫存档的萨科齐会见前当天格但斯克记者会实录（其中谈及将会见达赖）。中欧峰会是「推迟」而非取消，outcome_tags 用 cancelled 是最接近的选项。秦刚答问的发布日期：驻波兰使馆页面与央视网均为 11 月 27 日，部分报道称 11 月 26 日宣布，后果里按页面日期写。路透原稿只找到达赖喇嘛办公室网站的转载（页内电头误写为 9 月 7 日）。网民抵制法货一说未打开可信出处，未写入。"
     },
     {
       "id": "2008-05-sharon-stone",
@@ -323,6 +1216,835 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。2026-12-21 补全出处：采访日期据《纽约时报》、美联社为 5 月 22 日，中文媒体所说 24 日应为播出日。常被引用的「人类公敌（public enemy of all mankind）」只见西方媒体转述，未找到新华社原文；中文报道里「公敌」一说出自香港艺人肥妈，故 wording 改为新华社评论中文原话，date 改为该评论日期。原始采访视频为个人上传的有线电视片段。外交部秦刚 5 月 29 日的回答只是注意到道歉，列入「回应与后续」。〔2026-12-21 用户批准〕"
+    },
+    {
+      "id": "2008-04-jack-cafferty",
+      "date": "2008-04-15",
+      "target": {
+        "zh": "杰克·卡弗蒂（CNN 评论员）",
+        "en": "Jack Cafferty (CNN commentator)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "4 月 9 日（北京奥运火炬旧金山传递当天）在 CNN《战情室》节目谈中美关系时，称美国在进口中国「带铅漆的垃圾」，并说「他们基本上还是过去 50 年来那帮暴徒和恶棍（goons and thugs）」。",
+        "en": "On April 9, the day of the Beijing Olympic torch relay in San Francisco, he said on CNN's The Situation Room that the US kept importing Chinese 'junk with the lead paint on them' and that 'they're basically the same bunch of goons and thugs they've been for the last 50 years'."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人姜瑜",
+            "en": "MFA spokesperson Jiang Yu"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "恶毒攻击中国人民的言论",
+      "consequences": {
+        "zh": "卡弗蒂 4 月 14 日在节目中澄清，称所指是中国政府，不是中国人民或华裔美国人；CNN 15 日发表声明，称卡弗蒂和 CNN 都无意冒犯中国人民，向受影响者道歉，但同时称其言论针对中国政府。外交部新闻司司长刘建超 16 日召见 CNN 驻京负责人交涉，姜瑜 17 日称该声明不是真诚道歉，要求 CNN 立即收回言论、向全体中国人民真诚道歉；中国记协 19 日也要求 CNN 和卡弗蒂正式道歉。5 月 15 日外交部发言人秦刚称，CNN 总裁吉姆·沃尔顿致函中国驻美大使周文重，代表 CNN 向中国人民道歉。",
+        "en": "Cafferty clarified on air on April 14 that he meant the Chinese government, not Chinese people or Chinese Americans; on April 15 CNN said neither Cafferty nor CNN intended to offend the Chinese people and apologised to those affected, while saying his remarks were aimed at the Chinese government. On April 16 MFA information department head Liu Jianchao summoned CNN's Beijing bureau chief, and on April 17 Jiang Yu said the statement was not a sincere apology and demanded that CNN retract the remarks and sincerely apologise to all Chinese people; the All-China Journalists Association made a similar demand on April 19. On May 15 MFA spokesperson Qin Gang said CNN president Jim Walton had written to Chinese ambassador Zhou Wenzhong apologising to the Chinese people on CNN's behalf."
+      },
+      "topic_tags": [
+        "other"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "YouTube（个人上传）",
+          "title": "Jack Cafferty CNN insulted Chinese people by racism words.",
+          "url": "https://www.youtube.com/watch?v=2j2bvOq3fLA",
+          "date": "2008-04-10",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "YouTube（tvnewswatch 上传）",
+          "title": "Jack Cafferty - Goons & Thugs",
+          "url": "https://www.youtube.com/watch?v=qPAVBaQzp3w",
+          "date": "2008-04-16",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "外交部（驻韩国使馆转载）",
+          "title": "2008年4月15日外交部发言人姜瑜举行例行记者会",
+          "url": "http://kr.china-embassy.gov.cn/chn/fyrth/200804/t20080415_1106967.htm",
+          "date": "2008-04-15",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "外交部（驻大阪总领馆转载）",
+          "title": "2008年4月17日外交部发言人姜瑜举行例行记者会",
+          "url": "http://osaka.china-consulate.gov.cn/fyrth/200804/t20080417_4429837.htm",
+          "date": "2008-04-17",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新浪（人民网—人民日报稿）",
+          "title": "外交部：中方再次严正要求CNN严肃对待辱华事件",
+          "url": "https://news.sina.cn/sa/2008-04-18/detail-ikftssap3018436.d.html",
+          "date": "2008-04-18",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "中国记协负责人接受采访 要求CNN向中国人民正式道歉",
+          "url": "https://paper.people.com.cn/rmrbtest/html/2008-04/20/content_12998.htm",
+          "date": "2008-04-20",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "凤凰网（中国新闻网稿）",
+          "title": "CNN就其主持人发表攻击中国人言论辩解(图)",
+          "url": "https://news.ifeng.com/mainland/200804/0416_17_494415.shtml",
+          "date": "2008-04-16",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Fox News（美联社稿）",
+          "title": "CNN Apologizes After Commentator Calls China a 'Bunch of Goons and Thugs'",
+          "url": "https://www.foxnews.com/story/cnn-apologizes-after-commentator-calls-china-a-bunch-of-goons-and-thugs",
+          "date": "2008-04-16",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2008年4月24日外交部发言人姜瑜举行例行记者会",
+          "url": "https://www.fmprc.gov.cn/wjdt_674879/fyrbt_674889/200804/t20080424_7803755.shtml",
+          "date": "2008-04-24",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中国驻美国大使馆（新华社稿）",
+          "title": "CNN president apologizes for Jack Cafferty's remarks on China (05/15/08)",
+          "url": "https://us.china-embassy.gov.cn/eng/zt/zgxz/200805/t20080515_4915630.htm",
+          "date": "2008-05-15",
+          "tier": "official",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News（美联社稿）",
+          "title": "China Demands Apology From CNN",
+          "url": "https://www.cbsnews.com/news/china-demands-apology-from-cnn",
+          "date": "2008-04-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Mail & Guardian（Sapa-美联社稿）",
+          "title": "China snubs CNN apology over remarks",
+          "url": "https://mg.co.za/article/2008-04-17-china-snubs-cnn-apology-over-remarks",
+          "date": "2008-04-17",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取外交部发言人姜瑜 4 月 15 日记者会首次表态（中文实录见驻韩国使馆转载页），wording 照录该实录答词「恶毒攻击中国人民的言论」；17 日记者会再次要求道歉，并称其言论是「对中国人民的侮辱」。id 用节目播出月份（4 月 9 日，据美联社）。原始节目片段未找到 CNN 官方视频或 CNN 官网实录，现存为两段个人上传：2j2bvOq3fLA 于 4 月 10 日上传，标题带指控性措辞，照录；qPAVBaQzp3w 说明栏附原话英文全文。卡弗蒂 4 月 14 日的澄清和 CNN 15 日声明都只见美联社、中新网转述，未找到 CNN 原文。CNN 总裁 5 月致周文重的道歉信只见新华社转述秦刚的说法（驻美使馆英文页），未找到信件原件，也未找到外交部 5 月 15 日记者会实录；未从 CNN 一方核实其是否承认这封信属于正式道歉。中国记协要求道歉、外交部 16 日召见 CNN 负责人均据人民日报与外交部实录。topic_tags 暂用 other（言论涉及中国产品与政府，不属于现有专题）。"
+    },
+    {
+      "id": "2008-03-bjork",
+      "date": "2008-03-07",
+      "target": {
+        "zh": "比约克（冰岛歌手）",
+        "en": "Björk (Icelandic singer)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "冰岛",
+        "en": "Iceland"
+      },
+      "trigger": {
+        "zh": "3 月 2 日在上海演唱会返场演唱《Declare Independence》（宣布独立）时，在歌曲结尾高喊「Tibet! Tibet!」（西藏）。",
+        "en": "At her Shanghai concert on March 2, she shouted 'Tibet! Tibet!' at the end of her encore song 'Declare Independence'."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "文化部新闻发言人",
+            "en": "Ministry of Culture spokesperson"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "伤害了中国人民的感情",
+      "consequences": {
+        "zh": "文化部称这首歌未经审批，将在调查核实后依法处理，并对外国来华演出团组进一步严格把关。文化部副部长周和平 3 月中旬称这是个案，不影响邀请外国艺术家来华演出（路透）。7 月文化部发布通知，重申外国演出者不得违反中国法律、损害民族团结，美联社将其与此事联系起来。比约克在接受采访时否认此行是为政治宣传，称中方把此事炒作了。",
+        "en": "The Ministry of Culture said the song had not been approved, that it would deal with the matter according to law after investigation, and that it would tighten scrutiny of foreign performers. Vice Minister of Culture Zhou Heping said in mid-March it was an isolated case that would not affect invitations to foreign artists (Reuters). In July the ministry issued a notice reiterating that foreign performers must not break Chinese law or harm ethnic unity, which AP linked to the incident. In an interview Björk denied that she went to China for political propaganda and said the Chinese side had sensationalised it."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "YouTube（个人上传）",
+          "title": "bjork shanghai sing tibet independance",
+          "url": "https://www.youtube.com/watch?v=ZEUFCK1qBMI",
+          "date": "2008-03-03",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "YouTube（个人上传）",
+          "title": "Bjork - Declare Independnce for Tibet - Shanghai",
+          "url": "https://www.youtube.com/watch?v=DLKM06AzSfI",
+          "date": "2008-03-04",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "新浪（中国新闻网稿）",
+          "title": "文化部称将依法处理比约克",
+          "url": "https://news.sina.cn/j_uc.d.html?docid=cczmvun3635313",
+          "date": "2008-03-07",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Fox News（美联社稿）",
+          "title": "China Cracks Down on Foreign Performers After Bjork 'Tibet' Outburst",
+          "url": "https://www.foxnews.com/story/china-cracks-down-on-foreign-performers-after-bjork-tibet-outburst",
+          "date": "2008-03-07",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Star（路透社稿）",
+          "title": "Bjork's Tibet outburst an isolated case, China says",
+          "url": "https://www.thestar.com.my/news/world/2008/03/13/bjorks-tibet-outburst-an-isolated-case-china-says",
+          "date": "2008-03-13",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News（美联社稿）",
+          "title": "China Warns Foreign Performers About Law",
+          "url": "https://www.cbsnews.com/news/china-warns-foreign-performers-about-law",
+          "date": "2008-07-17",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "The Lipster（Wayback Machine 存档）",
+          "title": "WORLD EXCLUSIVE: Bjork's first interview about China, censorship and \"Tibet, Tibet\"",
+          "url": "https://web.archive.org/web/20080509134130/http://www.thelipster.com/articles/3061153",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Bjork makes 'free Tibet' gesture",
+          "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/7276891.stm",
+          "date": "2008-03-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Bjork's Shanghai surprise: a cry of 'Tibet!'",
+          "url": "https://www.theguardian.com/world/2008/mar/04/china.musicnews",
+          "date": "2008-03-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Fox News（美联社稿）",
+          "title": "Bjork Ends China Concert With 'Tibet! Tibet!' After Song 'Declare Independence'",
+          "url": "https://www.foxnews.com/story/bjork-ends-china-concert-with-tibet-tibet-after-song-declare-independence",
+          "date": "2008-03-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代",
+          "title": "Bjork Backs Tibetan Independence During Shanghai Concert",
+          "url": "https://chinadigitaltimes.net/2008/03/bjork-backs-tibetan-independence-during-shanghai-concert/",
+          "date": "2008-03-03",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Bjork's call for Tibetan independence draws China's ire",
+          "url": "https://taipeitimes.com/News/lang/archives/2008/03/17/2003405992",
+          "date": "2008-03-17",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。演唱会日期据台北时报、维基百科为 3 月 2 日（周日），美联社、BBC 只写「周日」。date 取文化部表态日：中新网稿（新浪转载页）显示「03-07 20:40」，页面上没有年份，年份据图片路径与上下文定为 2008；美联社同日（美国东部时间 3 月 7 日）报道了这份声明。表态有可能 3 月 6 日已经挂上文化部网站，没找到原件。wording 照录中新网稿所引文化部发言人原话「伤害了中国人民的感情」。文化部网站声明原文没找到。原始现场视频为两段个人上传（3 月 3 日、4 日上传）。比约克的回应只找到小型网站 The Lipster 的专访存档，页面没有发布日期；NME 报道已失效。有报道称文化部人士表示若再犯可能不再允许她来华演出，还有说法称她此后被终身禁止在华演出，这两种说法都没找到可信媒体原文，没有写入。outcome_tags 填 none：没有道歉、没有点名禁演，只有收紧外国演出审批的表态。"
+    },
+    {
+      "id": "2007-09-merkel-dalai-lama",
+      "date": "2007-09-25",
+      "target": {
+        "zh": "安格拉·默克尔（德国总理）",
+        "en": "Angela Merkel (Chancellor of Germany)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "德国",
+        "en": "Germany"
+      },
+      "trigger": {
+        "zh": "2007 年 9 月 23 日在柏林总理府会见达赖喇嘛约一小时，是首位以在任总理身份会见达赖喇嘛的德国总理；会前外交部已要求德方官方人士不与达赖接触。",
+        "en": "On Sept 23, 2007 she received the Dalai Lama at the Chancellery in Berlin for about an hour, the first serving German chancellor to meet him; beforehand China's foreign ministry had asked that German officials have no contact with him."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人姜瑜",
+            "en": "MFA spokesperson Jiang Yu"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "严重伤害了中国人民的感情",
+      "consequences": {
+        "zh": "会见前，中方以「技术原因」取消了原定在慕尼黑与德国司法部官员的会谈。9 月 25 日姜瑜称会见「严重损害了中德关系」，要求德方采取措施消除消极影响。10 月 13 日德国外交部称原定 12 月举行的年度中德人权对话已被取消，中方未说明原因，《明镜》周刊报道称这是对默克尔会见达赖的报复。2008 年 1 月 22 日杨洁篪在柏林会见德国外长施泰因迈尔，中方称德方已表示承认西藏是中国领土的一部分、不支持谋求西藏独立的任何努力，施泰因迈尔称两国外长互致信函后关系摆脱了困难。",
+        "en": "Before the meeting China called off talks with German justice ministry officials in Munich, citing 'technical reasons'. On Sept 25 Jiang Yu said the meeting had 'seriously damaged China-Germany relations' and asked Germany to take steps to undo its negative effects. On Oct 13 Germany's foreign ministry said the annual German-Chinese human rights dialogue planned for December had been cancelled; China gave no reason, and Der Spiegel reported it was retaliation for the meeting. On Jan 22, 2008 Yang Jiechi met German Foreign Minister Steinmeier in Berlin; China said Germany had stated it recognised Tibet as part of China and did not support any effort towards Tibetan independence, and Steinmeier said relations had overcome their difficulties after the two ministers exchanged letters."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "AP Archive",
+          "title": "German Chancellor meets Dalai Lama",
+          "url": "https://www.youtube.com/watch?v=AyeYtcq-TxI",
+          "date": "2015-07-30",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2007年9月25日外交部发言人姜瑜举行例行记者会",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_676788/fyrygth_676796/200709/t20070925_7989456.shtml",
+          "date": "2007-09-25",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "凤凰网（中国新闻网稿）",
+          "title": "外交部就中日关系、六方会谈等答记者问(实录)",
+          "url": "https://news.ifeng.com/mainland/200709/0925_17_238305.shtml",
+          "date": "2007-09-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2007年9月18日外交部发言人姜瑜举行例行记者会",
+          "url": "https://www.mfa.gov.cn/gjhdq_676201/gj_676203/yz_676205/1206_676404/fyrygth_676412/200709/t20070918_9290442.shtml",
+          "date": "2007-09-18",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "China Digital Times（转载路透社）",
+          "title": "Germany Says China Cancels Human Rights Meeting – Erik Kirschbaum",
+          "url": "https://chinadigitaltimes.net/2007/10/germany-says-china-cancels-human-rights-meeting-erik-kirschbaum/",
+          "date": "2007-10-14",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "杨洁篪会见德国外长施泰因迈尔",
+          "url": "https://www.mfa.gov.cn/ziliao_674904/zt_674979/ywzt_675099/2008zt_675545/yjcyl_675563/200801/t20080122_9286123.shtml",
+          "date": "2008-01-22",
+          "tier": "official",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Berlin, Beijing held 'secret' talks",
+          "url": "https://www.taipeitimes.com/News/world/archives/2008/01/22/2003398313",
+          "date": "2008-01-22",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Irish Examiner（PA 稿）",
+          "title": "China expresses anger as Merkel meets Dalai Lama",
+          "url": "https://www.irishexaminer.com/world/arid-30329326.html",
+          "date": "2007-09-25",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Irish Times",
+          "title": "Merkel's meeting with Dalai Lama angers Beijing",
+          "url": "https://www.irishtimes.com/news/merkel-s-meeting-with-dalai-lama-angers-beijing-1.965050",
+          "date": "2007-09-24",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times（法新社稿）",
+          "title": "China protests as Germany's Merkel meets Dalai Lama",
+          "url": "https://www.taipeitimes.com/News/front/archives/2007/09/24/2003380141",
+          "date": "2007-09-24",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音（VOA）",
+          "title": "Merkel, Dalai Lama Meet in Berlin Over China's Objection",
+          "url": "https://www.voanews.com/a/a-13-2007-09-23-voa22-66787337/565533.html",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取外交部发言人姜瑜 2007 年 9 月 25 日例行记者会（外交部官网实录与中新网实录一致），wording 照录该答问原话；id 用会见月份（9 月 23 日会见）。9 月 18 日记者会实录是会前要求德方不与达赖接触的表态，没有「伤害感情」字样，作为背景列入指称组。原始言行用 AP Archive 2015 年上传的 2007 年 9 月 23 日新闻素材（频道上传日期非事发日期）；德国政府当天的发言人声明原件未找到。慕尼黑会谈被取消的性质各报道说法不一（Irish Times 写与司法部长的会谈，法新社写专利权会谈，VOA 写与司法部高级官员的会谈），后果里只写「与德国司法部官员的会谈」。人权对话被取消与会见的关联只见《明镜》报道（经路透转述），中方未说明原因。VOA 页面显示的日期是网站迁移日期（2009-10-27），故未填 date。中国日报英文报道链接已失效，未收录。"
+    },
+    {
+      "id": "2006-08-koizumi-yasukuni",
+      "date": "2006-08-15",
+      "target": {
+        "zh": "小泉纯一郎（日本首相）",
+        "en": "Junichiro Koizumi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "8 月 15 日日本战败纪念日参拜靖国神社，是他任首相以来第六次、也是最后一次参拜，也是 1985 年中曾根康弘之后首位在 8 月 15 日参拜的首相。",
+        "en": "On Aug 15, the anniversary of Japan's surrender, he visited Yasukuni Shrine, his sixth and last visit as prime minister and the first Aug 15 visit by a prime minister since Yasuhiro Nakasone in 1985."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中华人民共和国外交部声明",
+            "en": "Statement of the Ministry of Foreign Affairs of the PRC"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部长李肇星",
+            "en": "Foreign Minister Li Zhaoxing"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《人民日报》署名文章（国纪平）",
+            "en": "People's Daily signed article (Guo Jiping)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "在历史问题上伤害中国人民感情",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "The Japan Times",
+          "title": "Defiant Koizumi visits Yasukuni",
+          "url": "https://www.japantimes.co.jp/news/2006/08/16/national/politics-diplomacy/defiant-koizumi-visits-yasukuni/",
+          "date": "2006-08-16",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "中华人民共和国外交部声明",
+          "url": "https://www.mfa.gov.cn/ziliao_674904/1179_674909/200608/t20060815_7947044.shtml",
+          "date": "2006-08-15",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部",
+          "title": "外交部长李肇星就日本首相小泉纯一郎参拜靖国神社向日方提出强烈抗议",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_676836/xgxw_676842/200608/t20060815_9301348.shtml",
+          "date": "2006-08-15",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部（西班牙文版）",
+          "title": "Declaración del Ministerio de Relaciones Exteriores de la República Popular China",
+          "url": "https://www.mfa.gov.cn/esp/zxxx/200608/t20060815_736565.html",
+          "date": "2006-08-15",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "中国新闻网（人民网稿）",
+          "title": "人民日报文章：从参拜靖国神社看错误的历史观",
+          "url": "https://www.chinanews.com/other/news/2006/08-15/773911.shtml",
+          "date": "2006-08-15",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国新闻网稿）",
+          "title": "中国外交部发表声明强烈抗议小泉再参拜靖国神社",
+          "url": "http://news.sina.com.cn/o/2006-08-15/07229750813s.shtml",
+          "date": "2006-08-15",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（南京晨报稿）",
+          "title": "我外交部：小泉践踏人类良知",
+          "url": "http://news.sina.com.cn/c/2006-08-16/08179762630s.shtml",
+          "date": "2006-08-16",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Koizumi war shrine visit angers critics",
+          "url": "https://www.aljazeera.com/news/2006/8/15/koizumi-war-shrine-visit-angers-critics",
+          "date": "2006-08-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（国际先驱导报稿）",
+          "title": "小泉参拜靖国神社留下政治后遗症",
+          "url": "https://news.sina.com.cn/o/2006-08-21/10459806232s.shtml",
+          "date": "2006-08-21",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取参拜当天 8 月 15 日，外交部声明与李肇星召见日本驻华大使宫本雄二均在当天。wording 出自外交部声明原文「小泉首相不断在历史问题上伤害中国人民感情」，节录 14 字；声明首段另称参拜「严重伤害日本军国主义侵略战争受害国人民感情」。外交部声明与李肇星交涉的中文原文均在外交部官网打开核对。原始言行未找到来源清楚的参拜现场视频，用《日本时报》报道代替。无道歉、下架等后果，故省略 consequences。与 2001 年 8 月 13 日首次参拜分别成条；小泉 2002—2005 年的另外四次参拜未在本条处理。"
+    },
+    {
+      "id": "2004-11-nike-chamber-of-fear",
+      "date": "2004-12-03",
+      "target": {
+        "zh": "耐克「恐惧斗室」电视广告（勒布朗·詹姆斯主演）",
+        "en": "Nike 'Chamber of Fear' TV commercial (starring LeBron James)"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "2004 年 11 月在央视体育频道和地方电视台播出的耐克篮球鞋动画广告中，勒布朗·詹姆斯逐层闯关，击败长袍老者、形似「飞天」的女子和两条龙等形象。",
+        "en": "In a Nike basketball-shoe animated commercial aired on CCTV's sports channel and local stations in November 2004, LeBron James fights his way up a tower, defeating figures including a robed old master, women resembling 'flying apsaras' and two dragons."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国家广电总局",
+            "en": "State Administration of Radio, Film and Television (SARFT)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "亵渎民族风俗习惯",
+      "consequences": {
+        "zh": "国家广电总局 12 月 3 日发出《关于立即停止播放「恐惧斗室」广告片的通知》，要求各级播出机构立即停播。耐克 11 月 30 日曾发声明为广告辩护，12 月 8 日发表书面致歉，称无意表达对中国文化的任何不尊重，并表示将撤下该广告在华所有其他形式的投放，但表示不会停止全球播放；詹姆斯称广告从未有意伤害任何人或任何文化。",
+        "en": "On Dec 3 SARFT issued a notice ordering all broadcasters to stop airing the commercial immediately. Nike had defended the ad in a Nov 30 statement; on Dec 8 it issued a written apology saying it meant no disrespect to Chinese culture and said all other formats of the campaign in China would be withdrawn, while saying it would not stop airing it worldwide. James said the ad was never intended to hurt anybody or any culture."
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "ban",
+        "apology",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "YouTube（个人上传的广告片）",
+          "title": "Nike LeBron James【恐懼鬥室】廣告",
+          "url": "https://www.youtube.com/watch?v=wEBVLnS2ia8",
+          "date": "2009-03-14",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "涉嫌侮辱国人 广电总局责令停播\"恐惧斗室\"广告",
+          "url": "https://www.chinanews.com.cn/news/2004/2004-12-06/26/513549.shtml",
+          "date": "2004-12-06",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国新闻网（华商晨报稿）",
+          "title": "某广告涉嫌侮辱国人 “中国形象”被击败？(图)",
+          "url": "https://www.chinanews.com.cn/news/2004/2004-11-30/26/511373.shtml",
+          "date": "2004-11-30",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国新闻网（耐克声明全文）",
+          "title": "“恐惧斗室”广告引发争议 耐克公司发媒体声明",
+          "url": "https://www.chinanews.com.cn/news/2004/2004-11-30/26/511378.shtml",
+          "date": "2004-11-30",
+          "tier": "state_media",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "中国新闻网（京华时报稿，含耐克致歉声明）",
+          "title": "耐克为涉嫌辱中国民俗广告致歉 但不会全球停播",
+          "url": "https://www.chinanews.com.cn/news/2004/2004-12-09/26/514714.shtml",
+          "date": "2004-12-09",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "搜狐体育",
+          "title": "耐克广告有辱华倾向 詹姆斯：无意伤害中国球迷",
+          "url": "https://m.sohu.com/n/223403308/",
+          "date": "2004-12-09",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Nike apologises for Chinese advert",
+          "url": "https://www.aljazeera.com/news/2004/12/09/nike-apologises-for-chinese-advert/",
+          "date": "2004-12-09",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "ESPN（美联社稿）",
+          "title": "China: Ad insults national dignity",
+          "url": "https://www.espn.in/nba/news/story?id=1939582",
+          "date": "2004-12-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Washington Times（美联社稿）",
+          "title": "China outlaws LeBron James ad",
+          "url": "https://www.washingtontimes.com/news/2004/dec/6/20041206-093134-3590r/",
+          "date": "2004-12-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代",
+          "title": "China Bans Nike Commercial as Insult to National Dignity",
+          "url": "https://chinadigitaltimes.net/2004/12/china-bans-nike-commercial-as-insult-to-national-dignity/",
+          "date": "2004-12-06",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取国家广电总局发出停播通知之日（12 月 3 日，据中新网、京华时报所载时间表）；id 用广告在华播出的月份（中文报道称 11 月下旬在央视体育频道播出）。wording 出自广电总局通知所引《广播电视广告播放管理暂行办法》第七条原文，通知全文据中新网 12 月 6 日转述，未找到广电总局官网原件。通知本身未用「辱华」「伤害感情」字样，但中新网标题称其「涉嫌侮辱国人」，美联社报道称政府认定广告 insults national dignity，属于「导致明确后果且报道把原因归于上述指称」。原始广告片为个人上传（2009 年），官方渠道未见留存。曾检索到的 China Daily 英文报道链接均已失效，未列入。"
+    },
+    {
+      "id": "2001-08-koizumi-yasukuni",
+      "date": "2001-08-13",
+      "target": {
+        "zh": "小泉纯一郎（日本首相）",
+        "en": "Junichiro Koizumi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "8 月 13 日下午参拜供奉有二战甲级战犯的靖国神社，较此前宣布的 8 月 15 日战败纪念日提前两天；参拜前由内阁官房长官福田康夫宣读其谈话，对战争给亚洲邻国造成的苦难表示反省。这是他任首相后首次参拜。",
+        "en": "On the afternoon of Aug 13 he visited Yasukuni Shrine, which enshrines Class-A war criminals of WWII, two days earlier than the Aug 15 surrender anniversary he had announced; before the visit Chief Cabinet Secretary Yasuo Fukuda read out his statement expressing remorse for the suffering the war caused Asian neighbours. It was his first visit as prime minister."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人章启月",
+            "en": "MFA spokesperson Zhang Qiyue"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部副部长王毅",
+            "en": "Vice Foreign Minister Wang Yi"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "全国人大外事委员会负责人",
+            "en": "Official of the NPC Foreign Affairs Committee"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《人民日报》评论员文章",
+            "en": "People's Daily commentator article"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "伤害了中国人民……的感情",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "The Japan Times（日本外国新闻中心译文）",
+          "title": "Text of Koizumi's Yasukuni statement",
+          "url": "https://www.japantimes.co.jp/news/2001/08/15/national/text-of-koizumis-yasukuni-statement/",
+          "date": "2001-08-15",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "新浪网（中国新闻网稿）",
+          "title": "外交部就日本首相参拜靖国神社表示强烈反对",
+          "url": "https://news.sina.com.cn/c/2001-08-13/328101.html",
+          "date": "2001-08-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国日报网站稿）",
+          "title": "外交部：小泉参拜靖国神社损害了中日关系的政治基础",
+          "url": "https://news.sina.com.cn/w/2001-08-13/328142.html",
+          "date": "2001-08-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（新华网稿）",
+          "title": "就日首相参拜靖国神社 中国外交部提出严正交涉",
+          "url": "https://news.sina.com.cn/c/2001-08-13/328279.html",
+          "date": "2001-08-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国新闻网稿）",
+          "title": "中国人大外委会严正谴责日首相参拜靖国神社",
+          "url": "https://news.sina.com.cn/c/2001-08-14/328950.html",
+          "date": "2001-08-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "新浪网（中国新闻网稿）",
+          "title": "人民日报评小泉参拜靖国神社：挑衅正义的举动",
+          "url": "https://news.sina.com.cn/c/2001-08-14/328402.html",
+          "date": "2001-08-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（新华网稿）",
+          "title": "错误的举动--评日本首相小泉参拜靖国神社",
+          "url": "https://news.sina.com.cn/w/2001-08-14/328346.html",
+          "date": "2001-08-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国日报网站稿）",
+          "title": "日本首相今天下午参拜象征军国主义的靖国神社(附图)",
+          "url": "https://news.sina.com.cn/w/2001-08-13/328061.html",
+          "date": "2001-08-13",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国新闻网稿）",
+          "title": "亚太各国和地区纷纷谴责日本首相参拜靖国神社",
+          "url": "https://news.sina.com.cn/w/2001-08-14/328369.html",
+          "date": "2001-08-14",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音",
+          "title": "Koizumi Visits Controversial War Shrine - 2001-08-13",
+          "url": "https://www.voanews.com/a/a-13-a-2001-08-13-15-koizumi-66411167/549668.html",
+          "date": "2001-08-13",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "纽约时报（凯尼恩学院课程网页存档）",
+          "title": "Japan's Premier Pleases Few With Visit to War Shrine",
+          "url": "https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Reln275/Yasukuni-Koizumi.htm",
+          "date": "2001-08-14",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。date 取参拜当天 8 月 13 日：外交部发言人当天下午答记者问、副部长王毅当天约见日本驻华大使阿南惟茂交涉，均为当日最早且最权威的表态。wording 出自外交部发言人答问原句「伤害了中国人民和亚洲广大受害国人民的感情」，全句 20 字超出 15 字上限，故用省略号节录；王毅交涉辞同句。未在外交部官网找到 2001 年答问的原始实录，指称原文据新浪转载的中国新闻网、中国日报网站、新华网当日稿件；中国日报网站稿称章启月「在一份声明中」作此表述，中新网稿为问答体，两者文字一致。原始言行未找到参拜现场视频，用《日本时报》刊登的小泉谈话译文代替；日本首相官邸与外务省的原始页面未能打开。全国人大外委会谈话用的是「伤害了……亚洲各国人民的感情」，《人民日报》评论员文章称「极大地伤害了中国人民的感情」。没有道歉、下架等后果，故省略 consequences。小泉 2006 年 8 月 15 日的参拜另成一条。"
     }
   ]
 }
