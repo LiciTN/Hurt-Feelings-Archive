@@ -187,7 +187,13 @@
 
   /* ---------- about / footer ---------- */
   details.about{margin-top:50px;border-top:2px solid var(--ink);padding-top:14px;font-size:15px}
-  details.about summary{cursor:pointer;font-family:var(--hand);font-size:22px;color:var(--ink)}
+  details.about summary{cursor:pointer;font-family:var(--hand);font-size:22px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  details.about summary::-webkit-details-marker{display:none}
+  .fold{flex:none;font-family:var(--hand);font-size:17px;line-height:1.5;color:var(--ink);border:2px solid var(--ink);background:#fff;border-radius:var(--wob-s);padding:1px 14px;cursor:pointer;transform:rotate(1.5deg);box-shadow:2px 2px 0 var(--ink);white-space:nowrap;transition:transform .15s,background .15s}
+  summary:hover .fold,.fold:hover{background:var(--yellow);transform:rotate(-1deg)}
+  summary:focus-visible{outline:2px dashed var(--red);outline-offset:4px}
+  details.about:not([open]) .fold .c,details.about[open] summary .fold .o{display:none}
+  .fold-b{display:block;margin:6px 0 0 auto}
   footer{margin-top:22px;color:var(--muted);font-family:var(--hand);font-size:17px;display:flex;flex-wrap:wrap;gap:4px 20px}
   footer a{text-underline-offset:3px}
   .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px) rotate(-1deg);background:#fff;color:var(--ink);font-family:var(--hand);font-size:19px;padding:4px 18px;border:2px solid var(--ink);border-radius:var(--wob-a);box-shadow:3px 3px 0 var(--yellow);opacity:0;transition:all .2s;pointer-events:none;z-index:60}
@@ -239,8 +245,9 @@
   </div>
 
   <details class="about" id="aboutBox">
-    <summary data-i18n="about_h"></summary>
+    <summary><span data-i18n="about_h"></span><span class="fold" aria-hidden="true"><span class="o" data-i18n="expand"></span><span class="c" data-i18n="collapse"></span></span></summary>
     <div id="about"></div>
+    <button class="fold fold-b" id="aboutClose" type="button" data-i18n="collapse"></button>
   </details>
   <footer id="footer"></footer>
 </div>
@@ -286,6 +293,7 @@ const I18N = {
 <li>每一笔都附原始出处，<span class="hl">有据可查</span>。至于到底伤没伤着，本站<span class="r">不予置评</span>。<a href="#aboutBox" id="aboutLink">收录标准与方法 ↓</a></li>
 </ul>`,
     about_h: "关于本站与收录标准",
+    expand: "展开看看 ▾", collapse: "收起 ▴",
     about: `<p>本站记录境外公众人物（含政界人物）与文艺作品（电影、剧集、音乐、游戏、书籍、广告等）被指称“辱华”或“伤害中国人民感情”的事件，只记录指称本身，不评判被指称一方是否确有冒犯，也不代表任何立场。</p>
 <p><b>收录范围。</b>中国大陆以外的公众人物（政界人物、外交官、演艺人员、运动员、企业高管、学者等）与文艺/文化作品，港澳台也收录。须有可核查的出处显示有人用“辱华”“伤害中国人民（的）感情”“伤害中华民族感情”“hurt the feelings of the Chinese people”“insult China”或同义说法指称该对象；或出现下架、禁映、封杀、被迫道歉等明确后果，且报道把原因归于这类指称。以国家、政府、议会、国际组织名义作出且未点名具体人物的行为，与人物或作品无关的纯商业行为，普通个人，以及未成年人，不收录。</p>
 <p><b>分级。</b>每条案例按最高一级的指称来源标注：<b>官方</b>（外交部、国家网信办、广电总局、文旅部、驻外使领馆等正式表态）；<b>官媒</b>（中央级党媒与其官方账号）；<b>网民</b>（仅见于社交媒体或自媒体）。</p>
@@ -332,6 +340,7 @@ const I18N = {
 <li>Every entry comes with its <span class="hl">original sources</span>. Whether anyone was actually hurt, <span class="r">we leave to you</span>. <a href="#aboutBox" id="aboutLink">Criteria and method ↓</a></li>
 </ul>`,
     about_h: "About this site and inclusion criteria",
+    expand: "Show ▾", collapse: "Hide ▴",
     about: `<p>This site records incidents in which foreign public figures (politicians included) and cultural works (films, TV, music, games, books, advertising, etc.) were accused of “insulting China” or “hurting the feelings of the Chinese people.” It records the accusation itself and takes no position on whether the accused party in fact gave offense.</p>
 <p><b>Scope.</b> Public figures (politicians, diplomats, entertainers, athletes, executives, academics and others) and cultural works from outside mainland China, including Hong Kong, Macau and Taiwan. A verifiable source must show someone accusing the subject of “insulting China,” “hurting the feelings of the Chinese people” or equivalent wording, or a clear consequence (removal, ban, blacklisting, forced apology) that reporting attributes to such an accusation. Acts by states, governments, legislatures or international bodies not attributed to a named person, purely commercial matters unrelated to a person or work, private individuals and minors are excluded.</p>
 <p><b>Levels.</b> Each case is labeled by the highest-level accuser: <b>Official</b> (formal statements by the Foreign Ministry, the Cyberspace Administration, the broadcasting and culture regulators, embassies and consulates); <b>State media</b> (central Party media and their official accounts); <b>Online</b> (social media or self-media only).</p>
@@ -537,6 +546,11 @@ function handleHash(){
 }
 
 /* ---------- events ---------- */
+$("aboutClose").addEventListener("click", () => {
+  const box = $("aboutBox");
+  box.open = false;
+  box.scrollIntoView({behavior: "smooth", block: "start"});
+});
 $("langBtn").addEventListener("click", () => {
   lang = lang === "zh" ? "en" : "zh";
   try { localStorage.setItem("hfa-lang", lang); } catch(e){}
