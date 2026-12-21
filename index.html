@@ -196,7 +196,6 @@
   .fold .arr{display:inline-block;font-style:normal;transition:rotate .35s cubic-bezier(.34,1.56,.64,1)}
   details.about[open]:not(.closing) summary .arr{rotate:180deg}
   .about-body{overflow:hidden;padding-bottom:6px}
-  .fold-b{display:block;margin:6px 4px 0 auto}
   footer{margin-top:22px;color:var(--muted);font-family:var(--hand);font-size:17px;display:flex;flex-wrap:wrap;gap:4px 20px}
   footer a{text-underline-offset:3px}
   .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px) rotate(-1deg);background:#fff;color:var(--ink);font-family:var(--hand);font-size:19px;padding:4px 18px;border:2px solid var(--ink);border-radius:var(--wob-a);box-shadow:3px 3px 0 var(--yellow);opacity:0;transition:all .2s;pointer-events:none;z-index:60}
@@ -299,7 +298,6 @@
     <summary><span data-i18n="about_h"></span><span class="fold" aria-hidden="true"><span class="o" data-i18n="expand"></span><span class="c" data-i18n="collapse"></span> <i class="arr">▾</i></span></summary>
     <div class="about-body">
       <div id="about"></div>
-      <button class="fold fold-b" id="aboutClose" type="button"><span data-i18n="collapse"></span> ▴</button>
     </div>
   </details>
   <footer id="footer"></footer>
@@ -658,7 +656,6 @@ $("aboutBox").querySelector("summary").addEventListener("click", e => {
   const box = $("aboutBox");
   setAbout(!box.open || box.classList.contains("closing"), false);
 });
-$("aboutClose").addEventListener("click", () => setAbout(false, true));
 $("langBtn").addEventListener("click", () => {
   lang = lang === "zh" ? "en" : "zh";
   try { localStorage.setItem("hfa-lang", lang); } catch(e){}
