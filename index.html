@@ -98,14 +98,8 @@
   .hrow .n{font-family:var(--hand);font-size:18px;color:var(--ink);text-align:right;min-width:2ch}
   .hrow:hover .fill{background:repeating-linear-gradient(-55deg,var(--ink) 0 2px,transparent 2px 4px)}
   .hrow.on .lab{color:var(--red);font-weight:700}
-  /* a list that scrolls inside its box, edges fading where more is hidden (classes set by updateFade) */
-  .fadescroll{--ft:0px;--fb:0px;position:relative;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;
-    -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%);
-            mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%)}
-  .fadescroll::-webkit-scrollbar{display:none}
-  .fadescroll.fade-top{--ft:44px}
-  .fadescroll.fade-bottom{--fb:44px}
-  .hscroll{max-height:260px;padding:3px 8px 3px 2px;margin:0 -8px 0 -2px}
+  .hscroll{position:relative;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;max-height:200px;padding:3px 8px 3px 2px;margin:0 -8px 0 -2px}
+  .hscroll::-webkit-scrollbar{display:none}
   .fill.t-official{border-color:var(--official);background:repeating-linear-gradient(-55deg,var(--official) 0 2px,transparent 2px 5px)}
   .fill.t-state_media{border-color:var(--state_media);background:repeating-linear-gradient(-55deg,var(--state_media) 0 2px,transparent 2px 5px)}
   .fill.t-online{border-color:var(--online);background:repeating-linear-gradient(-55deg,var(--online) 0 2px,transparent 2px 5px)}
@@ -494,26 +488,20 @@ function renderOverview(){
   CASES.forEach(c => (c.topic_tags||[]).forEach(k => topicMap[k] = (topicMap[k]||0) + 1));
   const topicRows = Object.entries(topicMap).sort((a,b) => b[1]-a[1]).map(([k,n]) => [k, L.topics[k]||k, n]);
   // every topic is listed; the list scrolls inside the card instead of stretching it
-  $("chTopic").innerHTML = `<h3>${esc(L.by_topic)}</h3><div class="hscroll fadescroll">` + hbars(topicRows, "fTopic", curTopic) + `</div>`;
-  const hs = $("chTopic").querySelector(".hscroll");
-  hs.addEventListener("scroll", () => updateFade(hs), {passive:true});
+  $("chTopic").innerHTML = `<h3>${esc(L.by_topic)}</h3><div class="hscroll">` + hbars(topicRows, "fTopic", curTopic) + `</div>`;
   fitTopicCard();
-  const on = hs.querySelector(".hrow.on");
+  const hs = $("chTopic").querySelector(".hscroll"), on = hs.querySelector(".hrow.on");
   if (on) hs.scrollTop = on.offsetTop - hs.clientHeight / 2 + on.offsetHeight / 2;
-  updateFade(hs);
 }
 
-// side by side, the topic card is as tall as the year card; stacked (narrow screens), it keeps the CSS height
+// the topic list shows exactly five rows; the rest scroll
 function fitTopicCard(){
   const hs = document.querySelector("#chTopic .hscroll");
   if (!hs) return;
-  hs.style.maxHeight = "";
-  const yc = $("chYear"), tc = $("chTopic");
-  if (yc.offsetTop === tc.offsetTop){
-    const room = yc.offsetHeight - (tc.offsetHeight - hs.offsetHeight);
-    if (room > 120) hs.style.maxHeight = room + "px";
-  }
-  updateFade(hs);
+  const rows = hs.querySelectorAll(".hrow");
+  if (rows.length <= 5){ hs.style.maxHeight = "none"; return; }
+  const pad = parseFloat(getComputedStyle(hs).paddingTop) + parseFloat(getComputedStyle(hs).paddingBottom);
+  hs.style.maxHeight = (rows[4].offsetTop + rows[4].offsetHeight - rows[0].offsetTop + pad) + "px";
 }
 
 /* ---------- list ---------- */
