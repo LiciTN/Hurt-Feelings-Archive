@@ -5,6 +5,234 @@
   },
   "cases": [
     {
+      "id": "2021-05-john-cena",
+      "date": "2021-05-25",
+      "target": {
+        "zh": "约翰·塞纳（演员、摔角手）",
+        "en": "John Cena (actor and wrestler)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "5 月 8 日台湾 TVBS 播出的《速度与激情 9》宣传片段中，他用中文说「台湾是第一个国家，看到玩命关头9」。",
+        "en": "In a Fast & Furious 9 promotional clip aired by Taiwan's TVBS on May 8, he said in Mandarin that 'Taiwan is the first country' to see the film."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "微博网民",
+            "en": "Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "台湾是中国的一部分",
+      "consequences": {
+        "zh": "其言论在微博引发争议后，他于 5 月 25 日在微博发布中文道歉视频，称「我有一个错误」「我爱更尊重中国和中国人」，但没有提及台湾。不少网民仍不接受，要求他用中文说「台湾是中国的一部分」。美国参议员汤姆·科顿称这一道歉「可悲」；5 月 26 日外交部发言人赵立坚被问及时称这些批评「毫无道理」。",
+        "en": "After the remark drew controversy on Weibo, he posted a Mandarin apology video on Weibo on May 25, saying he had made a mistake and that he loves and respects China and the Chinese people, without mentioning Taiwan. Many users still rejected it and demanded he say in Chinese that 'Taiwan is part of China'. US Senator Tom Cotton called the apology 'pathetic'; asked about this on May 26, MFA spokesperson Zhao Lijian said such criticism was 'groundless'."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "TVBS NEWS（YouTube 官方频道）",
+          "title": "唐老大有弟弟!約翰希南首加入\"玩命關頭\"秀中文宣傳｜TVBS新聞",
+          "url": "https://www.youtube.com/watch?v=aCA7rqz_q5M",
+          "date": "2021-05-08",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "TVBS新聞網",
+          "title": "唐老大有弟弟！　約翰希南首加入「玩命關頭」秀中文宣傳",
+          "url": "https://news.tvbs.com.tw/entertainment/1505975",
+          "date": "2021-05-08",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "凤凰网（环球网稿）",
+          "title": "《速度与激情9》主演称台湾是“国家”，深夜致歉：我尊重中国和中国人",
+          "url": "https://news.ifeng.com/c/86WKdgjRfZo",
+          "date": "2021-05-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "香港自由新闻（HKFP）",
+          "title": "Video: Fast and Furious star John Cena apologises to Chinese fans for referring to Taiwan as a country",
+          "url": "https://hongkongfp.com/2021/05/25/fast-and-furious-actor-john-cena-apologises-to-chinese-fans-for-referring-to-taiwan-as-a-country/",
+          "date": "2021-05-25",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2021年5月26日外交部发言人赵立坚主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202105/t20210526_9171273.shtml",
+          "date": "2021-05-26",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "外交部就日本核污染水、美国弗洛伊德事件等答问",
+          "url": "https://www.chinanews.com/gn/2021/05-26/9486120.shtml",
+          "date": "2021-05-26",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CBC（路透社稿）",
+          "title": "Fast & Furious star John Cena apologizes for calling Taiwan a country",
+          "url": "https://www.cbc.ca/lite/story/1.6040638",
+          "date": "2021-05-26",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "Actor John Cena apologizes to Chinese audience after calling Taiwan a country",
+          "url": "https://www.nbcnews.com/news/world/actor-john-cena-apologizes-after-taiwan-comment-n1268526",
+          "date": "2021-05-26",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按调整后的收录标准收录：未找到官方或官媒用「辱华」「伤害中国人民感情」指称塞纳，但网民成规模施压、本人被迫道歉的事实清楚。accuser_tier 定为 online：环球网 5 月 25 日报道只说其言论「在微博上引发争议」，并转引网民评论，未以自身口吻批评；外交部 5 月 26 日赵立坚只回应了美国参议员科顿对道歉的批评，没有指称塞纳，列入后续。wording 出自环球网转引的网民评论「请你用中文说‘台湾是中国的一部分’否则我们不接受」，原句超 15 字，截取其中引语；路透、NBC 也报道了同一条高赞评论。date 取道歉与环球网报道之日 5 月 25 日；网民最初发难的具体日期未找到。缺口：塞纳微博道歉视频原帖（weibo.com/3477696732/Kh0DJbh7C，见 NBC 报道内嵌）需登录，无法打开核实，未列入出处，道歉内容据环球网、HKFP、路透转述；环球网原页未找到，用凤凰网转载页；未找到可信媒体报道里网民原帖的数量或规模数据。"
+    },
+    {
+      "id": "2020-04-bright-vachirawit",
+      "date": "2020-04-12",
+      "target": {
+        "zh": "Bright（Vachirawit Chivaaree，泰国演员）",
+        "en": "Vachirawit 'Bright' Chivaaree (Thai actor)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "泰国",
+        "en": "Thailand"
+      },
+      "trigger": {
+        "zh": "4 月初在推特上给一组把香港列为「国家」的照片点赞（维基百科等称为转发），又被翻出 2017 年在女友 Instagram 照片下留言「像中国女孩一样漂亮」、女友回复「台湾女孩」；女友同期转发一条称武汉病毒实验室存有大量物种的推文。",
+        "en": "In early April he liked a set of photos on Twitter that listed Hong Kong as a 'country' (some reports say he reposted it); users also dug up his 2017 comment on his girlfriend's Instagram photo, 'So pretty, just like a Chinese girl', to which she replied 'Taiwanese girl'; around the same time his girlfriend retweeted a post claiming a Wuhan virus lab held large numbers of animal species."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国网民",
+            "en": "Chinese internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "辱华",
+      "consequences": {
+        "zh": "Bright 删除推文并道歉，称转发「欠考虑」。中国网民发起抵制他主演的泰剧《2gether》，相关微博话题阅读量逾 46 亿，字幕组停止制作字幕，他的微博粉丝从 60 余万降至 43 万。中泰网民在推特上爆发论战，泰国、香港、台湾网民由此形成「奶茶联盟」；4 月 14 日晚中国驻泰国使馆在脸书发表声明，称一个中国原则不容置疑，网络上的个别杂音「只能反映其偏见与无知」，未点名任何人。6 月 21 日，Bright 在马来西亚籍艺人邱培聪的视频中出镜，用中文说「我对不起中国」。",
+        "en": "Bright deleted the post and apologised, calling it 'thoughtless'. Chinese users called for a boycott of his Thai drama 2gether: related Weibo hashtags passed 4.6 billion views, a fan subtitle group stopped subtitling the show, and his Weibo followers fell from over 600,000 to 430,000. A Twitter row between Chinese and Thai users followed, out of which Thai, Hong Kong and Taiwanese users formed the 'Milk Tea Alliance'; on the night of Apr 14 the Chinese Embassy in Thailand said on Facebook that the One China principle was irrefutable and that recent online noises 'only reflect bias and ignorance', without naming anyone. On Jun 21 Bright appeared in a video by Malaysian performer Wave and said in Chinese 'I'm sorry, China'."
+      },
+      "topic_tags": [
+        "hong_kong",
+        "taiwan",
+        "covid"
+      ],
+      "outcome_tags": [
+        "apology",
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "Mothership",
+          "title": "Chinese boycott Thai 'boys love' drama after lead actor's girlfriend's retweet sparked fury",
+          "url": "https://mothership.sg/2020/04/china-boycott-thai-drama-2gether/",
+          "date": "2020-04-13",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代",
+          "title": "【网络民议】“他们居然不爱自己的国王 也不爱自己的政府”",
+          "url": "https://chinadigitaltimes.net/chinese/641510.html",
+          "date": "2020-04-13",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台",
+          "title": "中泰推特大战引爆网络 小粉红惜败泰拳？",
+          "url": "https://www.rfa.org/mandarin/yataibaodao/meiti/wy-04142020100557.html",
+          "date": "2020-04-14",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报英文版",
+          "title": "Chinese netizens boycott Thai boys' love drama '2gether: The Series' due to inappropriate comment about COVID-19 by leading actor's girlfriend",
+          "url": "https://www.globaltimes.cn/content/1185359.shtml",
+          "date": "2020-04-12",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "镜周刊",
+          "title": "「泰中網路戰」大逆轉　男星被拉出來向中國道歉了",
+          "url": "https://www.mirrormedia.mg/story/amp/20200622edi014",
+          "date": "2020-06-22",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "风传媒（中央社稿）",
+          "title": "中國駐泰使館提一中原則，泰國網友嗆爆：不要再說什麼都是你們的，香港、台灣是一個國家",
+          "url": "https://www.storm.mg/lifestyle/2521772",
+          "date": "2020-04-15",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报英文版",
+          "title": "Taiwan water army incites argument between Chinese mainland and Thailand netizens",
+          "url": "https://globaltimes.cn/content/1185646.shtml",
+          "date": "2020-04-15",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "路透社（经 Yahoo 转载）",
+          "title": "Young Thais join 'Milk Tea Alliance' in online backlash that angers Beijing",
+          "url": "https://www.yahoo.com/news/young-thais-join-milk-tea-134439866.html",
+          "date": "2020-04-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Mothership",
+          "title": "Thais promptly reject 'both countries are a family' statement by Chinese embassy in Thailand",
+          "url": "https://mothership.sg/2020/04/chinese-embassy-bangkok-thailand-china-one-family/",
+          "date": "2020-04-16",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按「官方或官方默许下的民族主义动员」标准收录（2026-12-21 用户确定）。说明：一、各出处对 Bright 本人做了什么说法不一：《环球时报》英文版和 Mothership 称他给一组把香港列为「国家」的照片点赞，维基百科引路透称他转发了该图，中国数字时代和自由亚洲电台则称他给女友那条涉武汉的推文点赞；原帖均已删除，未找到原始出处，原始言行用 Mothership 报道代替。二、wording「辱华」出自中国数字时代（「泰国男星Bright及女友Weetaya意外‘辱华’」）与自由亚洲电台对网民指称的转述，未找到网民原帖；《环球时报》英文版只说「inappropriate comment」，镜周刊称他被指「羞辱華人」。三、中国驻泰使馆 4 月 14 日晚（Mothership 称 15 日晚）的声明针对网络论战，未点名 Bright，也没有用「伤害感情」「辱华」一类说法，所以没有把使馆列为指称方，级别定为 online。四、4 月道歉原文未找到，「thoughtless」据《环球时报》英文版与 Mothership 转述；6 月 21 日道歉视频未找到原片，据镜周刊转述。date 取《环球时报》英文版首次报道网民抵制的 4 月 12 日。其女友 Weeraya（Nnevvy）是模特，只作背景，未单独成条。"
+    },
+    {
       "id": "2019-10-daryl-morey",
       "date": "2019-10-09",
       "target": {
@@ -166,6 +394,106 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。推文发布于美国时间 10 月 4 日（中央社 2020 年报道），id 用该月。官方层面（驻休斯敦总领馆 10 月 6 日声明、外交部耿爽 10 月 8 日答问）只用了「错误言论」「强烈不满」「了解中国民意」等说法，没有「伤害中国人民感情」「辱华」这类套语；最早以官媒自身口吻使用该套语的是新华社 10 月 9 日体育时评（同时点名莫雷与萧华），故 date 取 2019-10-09，wording 出自该文「……伤害中国人民感情的事情」；央视体育频道发言人 2020-10-16 重申「任何企图伤害中国人民感情的言行都要付出代价」（原句超 15 字，未作 wording）。accuser_tier 据此定为 state_media，总领馆与外交部表态列为指称出处但未计入 accusers；如认为官方谴责本身即构成指称，可改为 official。另：人民日报客户端 10 月 7 日报道引阿里巴巴公关负责人称其言论「严重伤害了中国人民的感情」，指称方是企业，列入后续。缺口：原推文已删除，未找到可靠存档，原始言行用 CNBC 报道代替；新华社时评用新浪（新华网账号）转载页，未找到新华网原页；外交部实录用中国日报网转载的英文版，未找到外交部官网中文实录，中文问答据中新网；人民日报「对中国人民的冒犯」评论只见中央社转述，未找到原文，未采用；央视 2019 年 10 月 6 日、8 日两份声明未找到央视原文，据环球时报、Sixth Tone 转述。"
+    },
+    {
+      "id": "2019-10-south-park-band-in-china",
+      "date": "2019-10-04",
+      "target": {
+        "zh": "《南方公园》「Band in China」一集（Comedy Central）",
+        "en": "South Park episode 'Band in China' (Comedy Central)"
+      },
+      "target_type": "tv",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "10 月 2 日播出的第 23 季第 2 集讽刺好莱坞为进入中国市场迎合审查，剧中涉及小熊维尼、劳改营等内容。",
+        "en": "Season 23, episode 2, aired Oct 2, satirised Hollywood for bending to Chinese censorship to reach the Chinese market, with references to Winnie the Pooh and labour camps."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国网络审查部门（据泄露的审查指令）",
+            "en": "Chinese internet censors (per a leaked directive)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "Delete the episode \"Band in China\"",
+      "consequences": {
+        "zh": "据中国数字时代披露的 10 月 4 日审查指令，各网站须删除该集、关闭相关评论区，并把「南方公园」列为搜索禁词。《好莱坞报道》10 月 7 日报道，微博上已搜不到该剧，优酷上相关片段与剧集链接全部失效，百度贴吧相关贴吧打不开，显示的提示据其英译为「According to the relevant law and regulation, this section is temporarily not open」（中文原文未找到）。制作人特雷·帕克与马特·斯通 10 月 7 日发表讽刺性「道歉」声明。",
+        "en": "According to an Oct 4 censorship directive published by China Digital Times, all websites were told to delete the episode, close related comment boards and add 'South Park' to the banned search keyword list. The Hollywood Reporter reported on Oct 7 that the show had vanished from Weibo, that links to its clips and episodes on Youku were dead, and that its Baidu Tieba forums showed the notice 'According to the relevant law and regulation, this section is temporarily not open.' Creators Trey Parker and Matt Stone issued a mock 'apology' on Oct 7."
+      },
+      "topic_tags": [
+        "leader",
+        "other"
+      ],
+      "outcome_tags": [
+        "ban",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "South Park Studios（Comedy Central）",
+          "title": "Episode 2302 “Band in China” Press Release",
+          "url": "https://southpark.cc.com/news/to6dqi/episode-2302-band-in-china-press-release",
+          "date": "2019-09-30",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "China Digital Times",
+          "title": "Minitrue: Delete \"South Park\" Episode \"Band in China\"",
+          "url": "https://chinadigitaltimes.net/2019/10/minitrue-delete-south-park-episode-band-in-china/",
+          "date": "2019-10-08",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Hollywood Reporter",
+          "title": "'South Park' Banned From Chinese Internet After Critical Episode",
+          "url": "https://www.hollywoodreporter.com/news/general-news/south-park-banned-chinese-internet-critical-episode-1245783/",
+          "date": "2019-10-07",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（《南方公园》声明中译）",
+          "title": "【搞个大新闻】南方公园正式向中国道歉",
+          "url": "https://chinadigitaltimes.net/chinese/619374.html",
+          "date": "2019-10-07",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "\"South Park\" creators offer fake apology to China after reported ban",
+          "url": "https://www.cbsnews.com/news/south-park-band-in-china-fake-apology-nba-controversy-2019-10-08/",
+          "date": "2019-10-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "South Park creators offer mock ‘apology’ to China over episode",
+          "url": "https://www.aljazeera.com/features/2019/10/9/south-park-creators-offer-mock-apology-to-china-over-episode",
+          "date": "2019-10-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代",
+          "title": "CDS档案 | “辱华节目”全球连晒（连载一）：不可言说之辱——“维尼”那些事儿",
+          "url": "https://chinadigitaltimes.net/chinese/619613.html",
+          "date": "2019-10-10",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按调整后的收录标准收录：未找到中国官方、官媒或可信媒体报道的网民用「辱华」「伤害中国人民感情」指称该集；收录依据是全网删除、禁搜这一审查后果。date 取审查指令日期 10 月 4 日，id 用播出月份。accuser_tier 定为 official，依据是中国数字时代披露的泄露审查指令，加上《好莱坞报道》证实多平台同步删除、贴吧提示依据「相关法律法规」暂不开放（据英译）；但指令只来自泄露文件，签发机构不明，中国政府也没有公开表态，如认为泄露文件不足以定级，需要人工判断。wording 照录中国数字时代对指令的英译，未找到中文原文。中国数字时代把该剧列入「辱华节目」档案是该网站的反讽说法，不是指称方原话，只作相关报道。缺口：制作人道歉原帖在 South Park 官方推特（twitter.com/SouthPark/status/1181273539799736320，见 CBS、《好莱坞报道》内嵌），无法打开核实，未列入出处，声明内容据《好莱坞报道》与中国数字时代中译；剧集本身的官方视频页已失效（404），原始言行用官方新闻稿代替。"
     },
     {
       "id": "2018-11-dolce-gabbana",
@@ -454,6 +782,274 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取人民网评发表日 2018-02-06（22:58，奔驰微博致歉当天），id 用 Instagram 发帖的 2 月。wording 出自人民网评原文「捧达赖的臭脚，就是与中国人民为敌」（标题为「奔驰，你这样做就是与中国人民为敌！」），同文末段另有「如果继续伤害中国人民感情」；光明日报 2 月 8 日评论原文为「这一严重伤害中国人民感情的广告方案」。外交部耿爽 2 月 7 日的表态只是回应道歉（「知错就改」），没有指称原话，所以放在「回应与后续」，accuser_tier 按官媒定为 state_media；这个分级请确认。缺口：Instagram 原帖已删除，没有找到可打开的存档，原始言行用的是 Fortune（彭博稿）的转述；奔驰微博致歉原帖未找到可打开链接，声明文字据中央社、Fortune 转引，人民网（环球网稿）页面中的声明是截图；外交部 2 月 7 日记者会实录未找到，据新华社报道；戴姆勒致史明德大使的信未公开全文，据新华社（中国日报英文稿）转述。戴姆勒大中华区董事长 Hubertus Troska 的中文名据人民网报道写作唐仕凯；新华社英文稿和法新社稿都拼作 Troika，梅赛德斯-奔驰集团官网董事会页面拼作 Troska，英文字段据集团官网用 Troska。"
+    },
+    {
+      "id": "2017-02-gigi-hadid",
+      "date": "2017-11-17",
+      "target": {
+        "zh": "吉吉·哈迪德（模特）",
+        "en": "Gigi Hadid (model)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "2017 年 2 月一段 Instagram 视频中，她手拿佛像形状的饼干眯眼做表情，被指模仿亚洲人的面部特征；8 月她宣布参加首次在上海举办的维多利亚的秘密大秀后，此事被重新翻出。",
+        "en": "In an Instagram video from February 2017 she squinted while holding a Buddha-shaped cookie, which critics said mocked Asian facial features; the clip resurfaced after she announced in August that she would walk the first Victoria's Secret show in Shanghai."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "环球网报道",
+            "en": "Huanqiu.com report"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "《环球时报》评论",
+            "en": "Global Times commentary"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国网民",
+            "en": "Chinese internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "非常公开的人种歧视",
+      "consequences": {
+        "zh": "9 月初她先在私信中称视频截图被断章取义，随后在微博发中英文道歉，称「绝非想要冒犯任何人」，对中国人民怀有极大的尊重与爱。11 月 17 日（美国时间 16 日）她在推特宣布不参加 11 月 20 日的上海维密大秀，没有说明原因，维密拒绝置评。《环球时报》11 月 20 日评论称她和凯蒂·佩里被拒签是自己造成的，但也说不清楚拒签是否出于上述原因；据美联社，外交部发言人称不清楚情况。拒签一说没有得到官方证实。",
+        "en": "In early September she first said in a private message that the clip had been taken out of context, then posted a bilingual apology on Weibo saying it was never her intent to offend anyone and that she had great respect and love for the people of China. On November 17 (November 16 US time) she said on Twitter she would not attend the Nov 20 Victoria's Secret show in Shanghai, giving no reason; Victoria's Secret declined to comment. A Global Times commentary on November 20 said her and Katy Perry's visa denials were 'of their own making' while saying it was unknown whether the denials were for those reasons; according to AP, the foreign ministry spokesman said he was unsure. The visa denial was never officially confirmed."
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "apology",
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "The Daily Beast",
+          "title": "Gigi Hadid Mimics Asian Eyes on Instagram, Sparks Racism Accusations",
+          "url": "https://www.thedailybeast.com/gigi-hadid-mimics-asian-eyes-on-instagram-sparks-racism-accusations/",
+          "date": "2017-02-07",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪军事（环球网稿）",
+          "title": "美国超模Gigi宣布不参加上海维秘秀 中国网友鼓掌：太好了！",
+          "url": "http://mil.news.sina.com.cn/2017-11-17/doc-ifynwxum2805591.shtml",
+          "date": "2017-11-17",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网英文版（环球时报稿）",
+          "title": "Victoria's Secret models' visa denial is of their own making",
+          "url": "https://en.people.cn/n3/2017/1120/c90000-9294494.html",
+          "date": "2017-11-20",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "BuzzFeed News",
+          "title": "Chinese People Are Flooding Gigi Hadid's Instagram Telling Her She Is Not Welcome In China",
+          "url": "https://www.buzzfeednews.com/article/kassycho/apologize-to-asia",
+          "date": "2017-08-30",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪新闻（娱事圈）",
+          "title": "超模吉吉辱华，被宋祖德骂得公开道歉：把你屁股踢烂",
+          "url": "https://k.sina.cn/article_1603384397_5f91b44d001001goy.html",
+          "date": "2017-09-02",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "IBTimes UK",
+          "title": "'Respect to my Asian fans': Gigi Hadid responds to Chinese fans' backlash over racist video",
+          "url": "https://www.ibtimes.co.uk/respect-my-asian-fans-gigi-hadid-responds-chinese-fans-backlash-over-racist-video-1637536",
+          "date": "2017-09-01",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Refinery29",
+          "title": "Gigi Hadid Is Trying Really Hard To Apologize To Fans In China",
+          "url": "https://www.refinery29.com/2017/09/171156/gigi-hadid-weibo-apology-victorias-secret",
+          "date": "2017-09-06",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音（美联社稿）",
+          "title": "Model Gigi Hadid Pulls Out of Victoria's Secret China Show",
+          "url": "https://www.voanews.com/a/model-gigi-hadid-pulls-out-of-victorias-secret-china-show/4120093.html",
+          "date": "2017-11-17",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "FashionUnited（法新社稿）",
+          "title": "Victoria's Secret gala hits snag in China as model pulls out",
+          "url": "https://fashionunited.com/news/fashion/victoria-s-secret-gala-hits-snag-in-china-as-model-pulls-out/2017111718368",
+          "date": "2017-11-17",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "KSL（美联社稿）",
+          "title": "Victoria's Secret China show struts on despite controversy",
+          "url": "https://www.ksl.com/article/46201910/victorias-secret-china-show-struts-on-despite-controversy",
+          "date": "2017-11-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Victoria's Secret 2019 canceled - Global Times",
+          "url": "https://www.globaltimes.cn/content/1159856.shtml",
+          "date": "2019-07-31",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按「官方或官方默许下的民族主义动员」标准收录（2026-12-21 用户确定）。官媒的说法是「种族歧视」，不是「辱华」原词。1）她退出上海秀没有说明原因，拒签只见《环球时报》说法，该评论自己也说不清楚拒签原因，外交部称不清楚，因果关系没有核实。2）视频由谁发布说法不一：法新社、BuzzFeed 称是妹妹贝拉发的视频，Daily Beast 称是她本人的 Instagram 快拍；视频已删除，没找到原片段，原始言行用 Daily Beast 当时的报道代替。3）微博道歉原帖与推特退出声明的原帖链接没有打开核实，内容据法新社、美联社、Refinery29 等转述；道歉日期法新社写 9 月 1 日，BuzzFeed 写 9 月 8 日，这里写「9 月初」。date 取环球网 11 月 17 日报道（目前找到的最早官媒表态），wording 照录该报道记者原话「非常公开的人种歧视」；网民指称始于 2017 年 2 月，id 用视频发布月份。outcome_tags 里的 cancelled 指她未参加上海秀，原因未证实。"
+    },
+    {
+      "id": "2016-06-lady-gaga",
+      "date": "2016-06-27",
+      "target": {
+        "zh": "Lady Gaga（歌手）",
+        "en": "Lady Gaga (singer)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "6 月 26 日在印第安纳波利斯举行的美国市长会议年会上，于全体会议前与达赖喇嘛对谈，谈话在脸书上直播。",
+        "en": "On June 26, before a plenary session of the US Conference of Mayors annual meeting in Indianapolis, she held a conversation with the Dalai Lama that was streamed live on Facebook."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人洪磊",
+            "en": "MFA spokesperson Hong Lei"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《环球时报》评论",
+            "en": "Global Times commentary"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国网民",
+            "en": "Chinese internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "without taking the Chinese public's feelings into consideration",
+      "consequences": {
+        "zh": "中国网民在网上表达愤怒，许多人谴责她。据香港《苹果日报》援引匿名消息（经《卫报》转译），中宣部下达「重要指示」，禁止在内地上传、传播她的歌曲，并把她列入「敌对境外势力」名单；中国官方从未证实。中国数字时代报道，6 月 28 日 QQ 音乐、网易云音乐上仍可下载《Poker Face》《Bad Romance》。另据报道，外交部记者会官方实录中有关此事的问答被删去。",
+        "en": "Chinese internet users expressed outrage online, with many denouncing her. Hong Kong's Apple Daily, citing an anonymous source (as translated by The Guardian), reported that the Communist Party propaganda department issued an 'important instruction' banning the upload and distribution of her songs in mainland China and adding her to a list of 'hostile foreign forces'; Chinese authorities never confirmed this. China Digital Times reported that on June 28 'Poker Face' and 'Bad Romance' could still be downloaded on QQ Music and NetEase Cloud Music. The exchange about her was also reported to have been left out of the official transcript of the foreign ministry briefing."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "达赖喇嘛办公室官网",
+          "title": "Interviewed by Lady Gaga Before Addressing the US Conference of Mayors",
+          "url": "https://www.dalailama.com/news/2016/interviewed-by-lady-gaga-before-addressing-the-us-conference-of-mayors",
+          "date": "2016-06-27",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "WTOP News",
+          "title": "Dalai Lama, Lady Gaga talk of kindness at mayors conference",
+          "url": "https://wtop.com/government/2016/06/dalai-lama-lady-gaga-talk-of-kindness-at-mayors-conference/",
+          "date": "2016-06-26",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News（美联社稿）",
+          "title": "China warns public after Lady Gaga meets Dalai Lama",
+          "url": "https://www.cbsnews.com/news/china-warns-public-after-lady-gaga-meets-dalai-lama/",
+          "date": "2016-06-27",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报英文版",
+          "title": "Lady Gaga’s meet with Dalai Lama angers mainland fans",
+          "url": "https://www.globaltimes.cn/content/991213.shtml",
+          "date": "2016-06-29",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音",
+          "title": "Chinese Fans Renounce Lady Gaga for Meeting Dalai Lama",
+          "url": "https://www.voanews.com/a/chinese-fans-renounce-lady-gaga-for-meeting-dalai-lama/3395077.html",
+          "date": "2016-06-28",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "China Digital Times",
+          "title": "Lady Gaga “Banned” in China After Dalai Lama Meeting",
+          "url": "https://chinadigitaltimes.net/2016/06/lady-gaga-banned-china-dalai-lama-meeting/",
+          "date": "2016-06-28",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Gulf News（卫报稿）",
+          "title": "China 'bans Lady Gaga' after Dalai Lama meeting",
+          "url": "https://gulfnews.com/entertainment/hollywood/china-bans-lady-gaga-after-dalai-lama-meeting-1.1853844",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "Lady Gaga Banned From China Following Dalai Lama Meeting: Report",
+          "url": "https://www.nbcnews.com/news/asian-america/lady-gaga-banned-china-following-dalai-lama-meeting-report-n601051",
+          "date": "2016-06-29",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按调整后的标准收录：官方、官媒与网民把此次会面当作冒犯中国来批评，另有未经证实的封杀报道。date 取外交部发言人洪磊 6 月 27 日（周一）记者会答问之日，这是最早的官方表态。洪磊是在被问及这次会面时作答的，但回答只针对达赖（「希望国际社会充分认清其真面目和本质」，据美联社英文转述），没有点名 Lady Gaga；据 NBC News，法新社记者问会不会引发与中国的「bad romance」时，他反问「Who?」。中国数字时代和《卫报》（Gulf News 转载）称官方实录删去了有关问答，未找到外交部中文实录。wording 照录《环球时报》英文版 6 月 29 日评论原文，未找到其中文版。封杀一说只有《苹果日报》援引的匿名消息，官方从未证实，outcome_tags 的 ban 据此标注；当时 QQ 音乐、网易云仍可收听。《卫报》原文链接未能打开，改用 Gulf News 转载页，该页显示的日期为 2018-09-15（疑为网站迁移日期），故未填 date。对谈的脸书直播原视频未找到可确认的链接，原始言行用达赖喇嘛办公室官网与 WTOP 报道代替。香港自由新闻报道因网站限流未能打开。"
     },
     {
       "id": "2013-12-shinzo-abe-yasukuni",
@@ -891,6 +1487,144 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。会见为美国东部时间 2 月 18 日，外交部发言人马朝旭谈话发布于北京时间 2 月 19 日（外交部官网 10:16），date 取 2 月 19 日，id 用会见月份。wording 照录外交部中文谈话原话（英文版作 seriously hurt the national feelings of the Chinese people）。该次是发言人书面谈话而非记者会答问，format 填 statement。会见不对媒体开放，原始言行用美联社当天上传的达赖抵达白宫原始视频和白宫新闻秘书声明；AP Archive 另一段为 2015 年上传的当天新闻素材。崔天凯召见洪博培的外交部单独新闻稿未打开，只据马朝旭谈话及 VOA、ABC 报道。中国政府网转载页已跳转失效，新华社原稿未找到，用新浪转载的潇湘晨报稿（据新华社）代替，未标官媒级别。"
+    },
+    {
+      "id": "2009-07-the-10-conditions-of-love",
+      "date": "2009-08-02",
+      "target": {
+        "zh": "纪录片《爱的十个条件》（杰夫·丹尼尔斯导演，墨尔本国际电影节）",
+        "en": "The 10 Conditions of Love (documentary dir. Jeff Daniels, Melbourne International Film Festival)"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "澳大利亚",
+        "en": "Australia"
+      },
+      "trigger": {
+        "zh": "2009 年墨尔本国际电影节放映讲述世维会主席热比娅·卡德尔的纪录片《爱的十个条件》，并邀请热比娅作为电影节嘉宾出席，8 月 8 日该片在墨尔本市政厅放映。",
+        "en": "The 2009 Melbourne International Film Festival programmed The 10 Conditions of Love, a documentary about World Uyghur Congress leader Rebiya Kadeer, and invited her as a festival guest; the film screened at Melbourne Town Hall on Aug 8."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国驻墨尔本总领馆",
+            "en": "Chinese Consulate-General in Melbourne"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社报道（引述澳大利亚首都地区和平统一促进会副会长陈蔚东）",
+            "en": "Xinhua report (quoting Chen Weidong, vice-president of the ACT council for the peaceful reunification of China)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "已经伤害到中国人民的感情",
+      "consequences": {
+        "zh": "电影节总监理查德·穆尔称驻墨尔本总领馆官员致电要求撤片，被拒绝。贾樟柯、赵亮等撤回影片以示抗议，据新华社报道最终共有 7 部华语影片退出，香港和台北驻澳贸易办事处撤回赞助；电影节订票网站遭黑客以虚假订单刷满，被迫关闭网上订票。台湾新闻局对其资助的《渺渺》被撤出表示遗憾。影片仍按计划放映。",
+        "en": "Festival director Richard Moore said a Melbourne consulate official phoned to demand the film be dropped, which he refused. Jia Zhangke, Zhao Liang and others withdrew their films in protest; Xinhua later reported that seven Chinese-language films pulled out and the Hong Kong and Taipei trade offices withdrew sponsorship. Hackers flooded the festival's booking site with fake purchases, forcing online sales to close. Taiwan's Government Information Office voiced regret that Miao Miao, which it had subsidised, was withdrawn. The film screened as planned."
+      },
+      "topic_tags": [
+        "xinjiang"
+      ],
+      "outcome_tags": [
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "墨尔本国际电影节（节目档案）",
+          "title": "10 CONDITIONS OF LOVE, THE",
+          "url": "https://miff.com.au/festival-archive/films/13491/10-conditions-of-love-the",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "央视网（新华网稿）",
+          "title": "台湾短片退出墨尔本电影节",
+          "url": "http://news.cctv.com/china/20090803/104304.shtml",
+          "date": "2009-08-03",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音（VOA）",
+          "title": "China Demands Australian Film Festival Dump Uighur Documentary",
+          "url": "https://www.voanews.com/a/a-13-2009-07-16-voa13-68701237/409246.html",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国驻加拿大使馆（新华社稿）",
+          "title": "墨尔本电影节放热比娅纪录片 贾樟柯宣布退出",
+          "url": "http://ca.china-embassy.gov.cn/zgxw/200907/t20090723_4738054.htm",
+          "date": "2009-07-23",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "TIME",
+          "title": "Chinese Directors Protest Film on Uighur's Kadeer",
+          "url": "https://time.com/archive/6947450/chinese-directors-protest-film-on-uighurs-kadeer/",
+          "date": "2009-07-24",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Phys.org（法新社稿）",
+          "title": "China hackers crash Aussie film festival website",
+          "url": "https://phys.org/news/2009-08-china-hackers-aussie-festival-website.amp",
+          "date": "2009-08-01",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "台北时报",
+          "title": "GIO angered by removal of film",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2009/08/05/2003450384",
+          "date": "2009-08-05",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台（RFA）",
+          "title": "China's Opposition 'Boosts' Rebiya Movie",
+          "url": "https://www.rfa.org/english/news/china/rebiyamovie-07242009155929.html",
+          "date": "2009-07-24",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Row strains Australia-China ties",
+          "url": "https://www.aljazeera.com/news/2009/7/24/row-strains-australia-china-ties",
+          "date": "2009-07-24",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "SBS",
+          "title": "One Condition of Political Interference",
+          "url": "https://www.sbs.com.au/whats-on/article/one-condition-of-political-interference/zbmi1h0xh",
+          "date": "2009-07-27",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "央视网（环球时报稿）",
+          "title": "澳电影节播热比娅影片 反分裂者与疆独分子冲突",
+          "url": "http://news.cctv.com/china/20090809/102953.shtml",
+          "date": "2009-08-09",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按「官方或官方默许下的民族主义动员」标准收录（2026-12-21 用户确定）。驻墨尔本总领馆要求撤片属官方施压；wording 出自新华社电讯引述的和统会副会长陈蔚东，官方表态本身的理由是热比娅被指为「民族分裂分子」。原疑点（已按新标准处理）：已打开的官方表态（驻墨尔本总领馆要求撤片、驻澳使馆官员反对放映、外交部秦刚 7 月 16 日称反对为热比娅提供舞台）都没有「伤害中国人民感情」「辱华」一类说法，理由是热比娅被指为「民族分裂分子」；唯一的「伤害到中国人民的感情」出自新华社 8 月 2 日电（央视网 8 月 3 日转载）引述的澳大利亚首都地区和平统一促进会副会长陈蔚东，他不是官方或官媒，且说的是电影节「邀请热比娅来访的做法」，不是影片本身。撤片等后果在报道中被归因于抗议放映热比娅纪录片、邀请她访澳，而不是「伤害感情」这一指称。其他说明：date 取含 wording 的新华社电讯日期 2009-08-02（央视网转载页日期为 8 月 3 日），id 月份用总领馆致电施压、导演撤片的 7 月。秦刚 7 月 16 日记者会实录的使馆转载页已失效，未找到可打开的原文，故未列出处。总领馆施压只有电影节总监的转述（VOA、RFA），总领馆方面没有书面声明。撤片数量各报道不一（3、4、6、7 部），consequences 用新华社 8 月 2 日的 7 部。VOA 页面显示的日期是 2009-11-02，与网址中的 2009-07-16 不符，故没填日期。影片本身没有找到来源清楚的官方预告片，原始言行只放了电影节节目档案页。"
     },
     {
       "id": "2008-12-sarkozy-dalai-lama",
@@ -1890,6 +2624,132 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取国家广电总局发出停播通知之日（12 月 3 日，据中新网、京华时报所载时间表）；id 用广告在华播出的月份（中文报道称 11 月下旬在央视体育频道播出）。wording 出自广电总局通知所引《广播电视广告播放管理暂行办法》第七条原文，通知全文据中新网 12 月 6 日转述，未找到广电总局官网原件。通知本身未用「辱华」「伤害感情」字样，但中新网标题称其「涉嫌侮辱国人」，美联社报道称政府认定广告 insults national dignity，属于「导致明确后果且报道把原因归于上述指称」。原始广告片为个人上传（2009 年），官方渠道未见留存。曾检索到的 China Daily 英文报道链接均已失效，未列入。"
+    },
+    {
+      "id": "2003-12-toyota-prado-ad",
+      "date": "2003-12",
+      "target": {
+        "zh": "丰田「霸道」平面广告（及同期「陆地巡洋舰」广告）",
+        "en": "Toyota Prado ('Badao') print ad (and a concurrent Land Cruiser ad)"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "《汽车之友》2003 年第 12 期刊登的丰田「霸道」广告中，路旁一只石狮抬起右爪向车行礼、另一只俯首，广告语为「霸道，你不得不尊敬」；同期「陆地巡洋舰」广告中该车用铁链拖拽一辆形似国产「东风」的卡车。",
+        "en": "A Toyota Prado ('Badao') ad in the December 2003 issue of Auto Fan magazine showed one roadside stone lion raising its right paw in salute to the car and another bowing, with the slogan 'Badao, you have to respect it'; a concurrent Land Cruiser ad showed the SUV towing a truck resembling a Chinese-made Dongfeng."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "人民网英文版",
+            "en": "People's Daily Online (English)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "网民与读者",
+            "en": "Internet users and readers"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "这是明显的辱华广告",
+      "consequences": {
+        "zh": "《汽车之友》杂志社 12 月初在网站发表致歉信并停登该广告；广告制作方盛世长城致歉并停止投放；丰田 12 月 4 日发表对中国消费者的公开致歉信，称两则广告「均属纯粹的商品广告，毫无他意」并已停止投放，据报还将在全国 30 家媒体刊登致歉信。北京市工商局指示西城区工商局收集材料调查，报道中未见结论。",
+        "en": "Auto Fan posted an apology on its website in early December and stopped running the ad; the agency Saatchi & Saatchi apologised and stopped placing it; on Dec 4 Toyota issued an open apology to Chinese consumers, saying the two ads were 'purely commercial' with 'no other meaning' and had been withdrawn, and reportedly planned to run the apology in 30 media outlets. The Beijing industry and commerce bureau had its Xicheng branch collect materials for an investigation; no outcome was reported."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "apology",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "新浪科技（北京娱乐信报稿，含《汽车之友》致歉信全文）",
+          "title": "石狮向霸道敬礼 “丰田霸道”广告风波始末",
+          "url": "https://tech.sina.com.cn/me/media/gc/2003-12-03/1153263254.shtml",
+          "date": "2003-12-03",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪汽车（人民网转载新华社稿）",
+          "title": "新华网：石狮向霸道敬礼 丰田霸道广告惹众怒",
+          "url": "http://auto.sina.com.cn/news/2003-12-04/51860.shtml",
+          "date": "2003-12-04",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网英文版",
+          "title": "Toyota car ads belittle dignity of the Chinese nation",
+          "url": "http://en.people.cn/200312/06/eng20031206_129822.shtml",
+          "date": "2003-12-06",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪汽车（丰田致歉信全文）",
+          "title": "丰田公司就霸道广告问题对中国消费者公开致歉",
+          "url": "http://auto.sina.com.cn/news/2003-12-04/51874.shtml",
+          "date": "2003-12-04",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "搜狐汽车",
+          "title": "工商局调查丰田“问题广告” 丰田已致歉",
+          "url": "https://auto.sohu.com/2003/12/04/76/article216457620.shtml",
+          "date": "2003-12-04",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "央视国际",
+          "title": "丰田新车广告引风波　是否违规需工商部门认定",
+          "url": "http://www.cctv.com/advertisement/20031205/101046.shtml",
+          "date": "2003-12-05",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民网英文版",
+          "title": "Toyota apologizes to Chinese consumers for improper ads",
+          "url": "https://en.people.cn/200312/05/eng20031205_129766.shtml",
+          "date": "2003-12-05",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "搜狐传媒",
+          "title": "丰田认错致歉声不断 “霸道”广告出自国人之手",
+          "url": "http://media.news.sohu.com/2003/12/05/90/news216499093.shtml",
+          "date": "2003-12-05",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Toyota apologizes to Chinese",
+          "url": "https://www.upi.com/Odd_News/2003/12/05/Toyota-apologizes-to-Chinese/62491070646897/",
+          "date": "2003-12-05",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-21",
+      "review_note": "历史回填。按「官方或官方默许下的民族主义动员」标准收录（2026-12-21 用户确定）。级别定为官媒：人民网英文版 12 月 6 日以自身口吻用标题「Toyota car ads belittle dignity of the Chinese nation」，新华社 12 月 3 日专电称广告「被认为……伤害了广大读者的民族感情」。原疑点（已按新标准处理）：指称原话主要来自网民（北京娱乐信报 12 月 3 日引述网友「这是明显的辱华广告！」），新华社 12 月 3 日专电只写广告「被认为贬低了民族产业和伤害了广大读者的民族感情」，故暂定 online；但人民网英文版 12 月 6 日以自身口吻用了标题 Toyota car ads belittle dignity of the Chinese nation，UPI 也称人民日报指其侮辱中国人，若把该标题视为官媒表态，应改为 state_media。网民指称最早出现的具体日期查不到（《汽车之友》致歉信落款 12 月 2 日，新华社稿称 1 日，最早的报道为 12 月 3 日），故 date 只写到月，id 用该期杂志的月份。wording 出自北京娱乐信报（新浪转载）引述的网友原话。原始广告图片未找到来源清楚的在线原件，缺「原始言行」出处，报道配图见新浪页面。曾检索到的 China Daily 英文报道链接已失效，未列入。工商部门调查结果未找到报道。"
     },
     {
       "id": "2001-08-koizumi-yasukuni",
