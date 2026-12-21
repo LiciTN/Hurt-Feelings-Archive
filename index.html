@@ -46,7 +46,6 @@
   .masthead{padding:40px 0 0}
   h1{font-family:var(--hand);font-size:clamp(38px,6.6vw,72px);line-height:1.1;margin:0;font-weight:400;color:var(--ink);letter-spacing:.01em}
   .squiggle{display:block;width:min(320px,70%);height:18px;margin:4px 0 14px}
-  .sub{color:var(--muted);margin:0;max-width:40em;font-size:16px}
   .intro{margin:24px 0 0;max-width:46em;border:2px solid var(--ink);border-radius:var(--wob-b);padding:12px 22px 14px;background:#fff;transform:rotate(-.3deg);font-family:var(--hand);font-size:19px;line-height:1.6;color:var(--ink)}
   .intro h2{font-family:var(--hand);font-weight:400;font-size:25px;margin:0 0 4px;color:var(--ink)}
   .intro ul{margin:0;padding-left:1.25em}
@@ -229,7 +228,6 @@
   /* page load */
   .masthead h1{animation:rise .6s cubic-bezier(.2,.8,.2,1) backwards}
   .squiggle path{stroke-dasharray:1;animation:draw .9s .3s ease-out backwards}
-  .masthead .sub{animation:rise .6s .12s cubic-bezier(.2,.8,.2,1) backwards}
   .intro{animation:rise .6s .22s cubic-bezier(.2,.8,.2,1) backwards}
   .stat{animation:pop .45s cubic-bezier(.2,.8,.2,1) backwards}
   .stat:nth-child(1){animation-delay:.32s} .stat:nth-child(2){animation-delay:.38s} .stat:nth-child(3){animation-delay:.44s} .stat:nth-child(4){animation-delay:.5s} .stat:nth-child(5){animation-delay:.56s}
@@ -262,7 +260,6 @@
   <header class="masthead">
     <h1 data-i18n="title"></h1>
     <svg class="squiggle" viewBox="0 0 320 18" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 11 C 40 3, 70 16, 110 9 S 180 4, 220 10 S 290 14, 317 6" fill="none" stroke="#e5383b" stroke-width="3.5" stroke-linecap="round"/></svg>
-    <p class="sub" data-i18n="subtitle"></p>
     <div class="intro" id="intro"></div>
     <div class="stats" id="stats"></div>
   </header>
@@ -312,7 +309,6 @@ const I18N = {
     kicker: "Hurt Feelings Archive",
     coffee: "☕ 请站长喝杯咖啡，抚慰受伤的感情", coffee_s: "☕ 抚慰站长", coffee_tip: "本站全靠站长自掏腰包维持。请杯咖啡，支持继续记账。",
     title: "「伤害中国人民感情」档案",
-    subtitle: "记录被中国官方、官媒或网民指称“辱华”“伤害中国人民感情”的境外公众人物（含政界人物）与文艺作品",
     search: "搜索人物、作品、国家、事由……",
     all_tiers: "全部指称来源", all_types: "全部类型", all_topics: "全部议题", all_years: "全部年份",
     tier_official: "官方", tier_state_media: "官媒", tier_online: "网民",
@@ -359,7 +355,6 @@ const I18N = {
     kicker: "「伤害中国人民感情」档案",
     coffee: "☕ Soothe my feelings with a coffee", coffee_s: "☕ Buy me a coffee", coffee_tip: "This archive runs on one person’s pocket money. A coffee keeps the ledger going.",
     title: "Hurt Feelings Archive",
-    subtitle: "Foreign public figures (politicians included) and cultural works accused by Chinese officials, state media or netizens of “insulting China” or “hurting the feelings of the Chinese people”",
     search: "Search people, works, countries, triggers…",
     all_tiers: "All accuser levels", all_types: "All types", all_topics: "All topics", all_years: "All years",
     tier_official: "Official", tier_state_media: "State media", tier_online: "Online",
