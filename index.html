@@ -98,6 +98,14 @@
   .hrow .n{font-family:var(--hand);font-size:18px;color:var(--ink);text-align:right;min-width:2ch}
   .hrow:hover .fill{background:repeating-linear-gradient(-55deg,var(--ink) 0 2px,transparent 2px 4px)}
   .hrow.on .lab{color:var(--red);font-weight:700}
+  /* a list that scrolls inside its box, edges fading where more is hidden (classes set by updateFade) */
+  .fadescroll{--ft:0px;--fb:0px;position:relative;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%);
+            mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%)}
+  .fadescroll::-webkit-scrollbar{display:none}
+  .fadescroll.fade-top{--ft:44px}
+  .fadescroll.fade-bottom{--fb:44px}
+  .hscroll{max-height:260px;padding:3px 8px 3px 2px;margin:0 -8px 0 -2px}
   .fill.t-official{border-color:var(--official);background:repeating-linear-gradient(-55deg,var(--official) 0 2px,transparent 2px 5px)}
   .fill.t-state_media{border-color:var(--state_media);background:repeating-linear-gradient(-55deg,var(--state_media) 0 2px,transparent 2px 5px)}
   .fill.t-online{border-color:var(--online);background:repeating-linear-gradient(-55deg,var(--online) 0 2px,transparent 2px 5px)}
@@ -357,7 +365,7 @@ const I18N = {
 <p><b>数据与纠错。</b>全部数据公开在 <a href="${REPO}/blob/main/data/cases.json" target="_blank" rel="noopener">data/cases.json</a>。发现错误或出处失效，请在 <a href="${REPO}/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，最好附上出处链接。</p>`,
     footer_repo: "GitHub 仓库", footer_issue: "报告错误",
     types: {politician:"政界人物", person:"其他公众人物", film:"电影", tv:"剧集/节目", music:"音乐", game:"游戏", book:"书籍/出版", ad:"广告/营销", art:"美术/展览", sport:"体育", other:"其他"},
-    topics: {taiwan:"台湾", hong_kong:"香港", tibet:"西藏/达赖喇嘛", xinjiang:"新疆", map:"地图/领土", stereotype:"刻板印象/外貌", leader:"领导人", history:"历史", covid:"新冠", sovereignty:"主权/国名", religion:"宗教", other:"其他"},
+    topics: {taiwan:"台湾", hong_kong:"香港", tibet:"西藏/达赖喇嘛", xinjiang:"新疆", map:"地图/领土", stereotype:"刻板印象/外貌", leader:"领导人", history:"历史", covid:"新冠", sovereignty:"主权/国名", religion:"宗教", human_rights:"人权/异见人士", regime:"批评政权/审查"},
   },
   en: {
     kicker: "「伤害中国人民感情」档案",
@@ -403,7 +411,7 @@ const I18N = {
 <p><b>Data and corrections.</b> All data is public in <a href="${REPO}/blob/main/data/cases.json" target="_blank" rel="noopener">data/cases.json</a>. To report an error or a dead link, open an Issue in the <a href="${REPO}/issues" target="_blank" rel="noopener">GitHub repository</a>, ideally with a source link.</p>`,
     footer_repo: "GitHub repository", footer_issue: "Report an error",
     types: {politician:"Politician", person:"Other public figure", film:"Film", tv:"TV/show", music:"Music", game:"Game", book:"Book/publishing", ad:"Advertising", art:"Art/exhibition", sport:"Sport", other:"Other"},
-    topics: {taiwan:"Taiwan", hong_kong:"Hong Kong", tibet:"Tibet/Dalai Lama", xinjiang:"Xinjiang", map:"Maps/territory", stereotype:"Stereotypes/appearance", leader:"Leaders", history:"History", covid:"COVID-19", sovereignty:"Sovereignty/naming", religion:"Religion", other:"Other"},
+    topics: {taiwan:"Taiwan", hong_kong:"Hong Kong", tibet:"Tibet/Dalai Lama", xinjiang:"Xinjiang", map:"Maps/territory", stereotype:"Stereotypes/appearance", leader:"Leaders", history:"History", covid:"COVID-19", sovereignty:"Sovereignty/naming", religion:"Religion", human_rights:"Human rights/dissidents", regime:"Criticizing the regime/censorship"},
   }
 };
 const TIERS = ["official","state_media","online"];
@@ -484,8 +492,28 @@ function renderOverview(){
     hbars(TIERS.map(k => [k, L["tier_"+k], CASES.filter(c => c.accuser_tier === k).length]), "fTier", curTier, k => "t-"+k);
   const topicMap = {};
   CASES.forEach(c => (c.topic_tags||[]).forEach(k => topicMap[k] = (topicMap[k]||0) + 1));
-  const topicRows = Object.entries(topicMap).sort((a,b) => b[1]-a[1]).slice(0, 8).map(([k,n]) => [k, L.topics[k]||k, n]);
-  $("chTopic").innerHTML = `<h3>${esc(L.by_topic)}</h3>` + hbars(topicRows, "fTopic", curTopic);
+  const topicRows = Object.entries(topicMap).sort((a,b) => b[1]-a[1]).map(([k,n]) => [k, L.topics[k]||k, n]);
+  // every topic is listed; the list scrolls inside the card instead of stretching it
+  $("chTopic").innerHTML = `<h3>${esc(L.by_topic)}</h3><div class="hscroll fadescroll">` + hbars(topicRows, "fTopic", curTopic) + `</div>`;
+  const hs = $("chTopic").querySelector(".hscroll");
+  hs.addEventListener("scroll", () => updateFade(hs), {passive:true});
+  fitTopicCard();
+  const on = hs.querySelector(".hrow.on");
+  if (on) hs.scrollTop = on.offsetTop - hs.clientHeight / 2 + on.offsetHeight / 2;
+  updateFade(hs);
+}
+
+// side by side, the topic card is as tall as the year card; stacked (narrow screens), it keeps the CSS height
+function fitTopicCard(){
+  const hs = document.querySelector("#chTopic .hscroll");
+  if (!hs) return;
+  hs.style.maxHeight = "";
+  const yc = $("chYear"), tc = $("chTopic");
+  if (yc.offsetTop === tc.offsetTop){
+    const room = yc.offsetHeight - (tc.offsetHeight - hs.offsetHeight);
+    if (room > 120) hs.style.maxHeight = room + "px";
+  }
+  updateFade(hs);
 }
 
 /* ---------- list ---------- */
@@ -568,20 +596,19 @@ function render(){
   [...$("list").querySelectorAll(".year-h, .case")].slice(0, 10).forEach((el, i) => el.style.animationDelay = (i * 60) + "ms");
   $("yearNav").innerHTML = `<span class="yl">${esc(L.years_label)}</span><div class="ys">` + groups.map(g => `<a href="#y${esc(g.y)}" data-y="${esc(g.y)}">${esc(g.y)}</a>`).join("") + `</div>`;
   const ys = $("yearNav").querySelector(".ys");
-  ys.addEventListener("scroll", updateYearFade, {passive:true});
-  updateYearFade();
+  ys.addEventListener("scroll", () => updateFade(ys), {passive:true});
+  updateFade(ys);
   watchYears();
 }
 
-// fade the top/bottom edge of the year list only where more years are hidden
-function updateYearFade(){
-  const ys = document.querySelector("#yearNav .ys");
-  if (!ys) return;
-  ys.classList.toggle("fade-top", ys.scrollTop > 2);
-  ys.classList.toggle("fade-bottom", ys.scrollTop + ys.clientHeight < ys.scrollHeight - 2);
+// fade the top/bottom edge of a scrolling list only where more of it is hidden
+function updateFade(el){
+  if (!el) return;
+  el.classList.toggle("fade-top", el.scrollTop > 2);
+  el.classList.toggle("fade-bottom", el.scrollTop + el.clientHeight < el.scrollHeight - 2);
 }
 
-window.addEventListener("resize", updateYearFade, {passive:true});
+window.addEventListener("resize", () => { updateFade(document.querySelector("#yearNav .ys")); fitTopicCard(); }, {passive:true});
 
 function setActiveYear(y){
   const ys = document.querySelector("#yearNav .ys");
