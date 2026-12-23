@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "schema_version": 1
   },
   "cases": [
@@ -7303,6 +7303,276 @@
       "review_note": "历史回填。date 取美联社 1996 年 11 月 26 日报道：电影局外事处官员孔敏对该片表示「Of course we oppose this」，这是能找到确切日期的最早官方表态；id 月份同此，因开拍的具体月份未能核实。wording 照录美联社 1996 年 11 月 26 日报道所引孔敏原话。《南华早报》2023 年回顾文章另引一名未具名电影局官员称该片「intended to glorify the Dalai Lama, so it is an interference in China's internal affairs」，未注明日期和姓名，未用作 wording。外交部发言人沈国放 12 月 12 日否认施压，但称「We only hope the Disney group will be able to better cooperate with China in relevant areas」（据 CNN 报道，路透供稿），列为指称方。缺口：未找到任何中文官方原文（已逐日检索《人民日报》1996 年 11–12 月、1997 年 10–12 月、1998 年 10 月版面，均无相关报道）；1997 年 11 月广电部致美国电影协会函仅据《南华早报》回顾转述，该函同时涉及《西藏七年》（另在审核中）；艾斯纳 1998 年向朱镕基道歉据《南华早报》与 World of Reel 转述（后者转引《朱镕基讲话实录》英文版），原书页面未能打开；斯科塞斯等人被禁入境只见于 The National、Phayul 等报道，未见官方确认。纽约时报、彭博 1996 年原报道打不开。"
     },
     {
+      "id": "1995-09-al-gore-bill-clinton-dalai-lama",
+      "date": "1995-09-14",
+      "target": {
+        "zh": "阿尔·戈尔（美国副总统）、比尔·克林顿（美国总统）",
+        "en": "Al Gore (Vice President of the United States) and Bill Clinton (President of the United States)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "9 月 13 日戈尔在白宫西翼办公室会见达赖喇嘛，克林顿到场与达赖进行白宫所称的「顺便见面」。",
+        "en": "On Sept 13 Gore met the Dalai Lama in his West Wing office at the White House, and Clinton joined in what was billed as a 'drop-by'."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部副部长李肇星",
+            "en": "Vice Foreign Minister Li Zhaoxing"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人陈健",
+            "en": "MFA spokesperson Chen Jian"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "伤害中国人民感情",
+      "consequences": {
+        "zh": "9 月 14 日外交部副部长李肇星召见美国驻华使馆临时代办，就戈尔会见达赖及克林顿与达赖「顺便见面」提出强烈抗议，称是对中国内政的严重干涉；9 月 21 日人民日报发表评论《美国又在制造麻烦》，称这是美国政府制造的又一起公然干涉中国内政的严重政治事件。",
+        "en": "On Sept 14 Vice Foreign Minister Li Zhaoxing summoned the US chargé d'affaires in Beijing to lodge a strong protest over Gore's meeting and Clinton's 'drop-by' with the Dalai Lama, calling them serious interference in China's internal affairs; on Sept 21 the People's Daily ran a commentary, 'The US is making trouble again', calling it another serious political incident of open interference created by the US government."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Christian Science Monitor",
+          "title": "Tibet's 'God-King' Tours US In Stoic Quest for Self-Rule",
+          "url": "https://www.csmonitor.com/1995/0913/13031.html",
+          "date": "1995-09-13",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "美国国家档案馆（Gore 副总统档案查档目录）",
+          "title": "Inventory for FOIA 2017-0031-F: Records on the Dalai Lama and U.S. Policies regarding China's Policies with Tibet",
+          "url": "https://www.archives.gov/files/research/vice-presidential-records/pdfs/2017-0031-f-finding-aid.pdf",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（新华社电，第4版）",
+          "title": "外交部发言人举行记者招待会强烈抗议美领导人会见达赖希望美国政府言而有信阻止国会通过反华决议",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/09/1995-09-15.htm#1042480",
+          "date": "1995-09-15",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版，古平）",
+          "title": "美国又在制造麻烦",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/09/1995-09-21.htm#1043055",
+          "date": "1995-09-21",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "University Daily Kansan（美联社稿）",
+          "title": "China says U.S. is causing tension",
+          "url": "https://digital.lib.ku.edu/islandora/object/ku-udk%3A54483/datastream/OCR/download",
+          "date": "1995-09-22",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-23",
+      "review_note": "历史回填。date 取中方首次正式表态之日 1995-09-14：据新华社北京 9 月 14 日电（刊 9 月 15 日人民日报第 4 版），外交部副部长李肇星当天召见美国驻华使馆临时代办（中文报道作「郝扶东」，英文名未核实，故英文未写人名）提出强烈抗议，发言人陈健当天下午在记者会上通报。wording 照录自该抗议原文「不要再制造伤害中国人民感情、损害两国关系的事件」。会见日期：Gore 副总统档案查档目录的文件夹清单写 1995 年 9 月 13 日 13:30–13:50 西翼办公室，同一文件概述处则写 9 月 14 日，人民日报 9 月 21 日评论写 9 月 13 日，取 13 日。CSM 9 月 13 日报道为会前预告（称克林顿预计只会「顺道」出席戈尔的非正式会见），CSM 页面 WebFetch 返回 403，系用 curl 打开核对；查档目录 PDF 经 WebFetch 下载后用 pdftotext 读取。美联社稿（堪萨斯大学校报 1995-09-22 第 7A 版 OCR）称人民日报指责克林顿「制造严重政治事件」，与人民日报 9 月 21 日评论一致。指称方点名的是戈尔与克林顿二人，故合为一案；被抗议的同时也包括达赖本人「分裂」活动，达赖不作为本案对象。无道歉、下架等后果，outcome_tags 填 none。纽约时报、洛杉矶时报、UPI 当时报道未检索到。"
+    },
+    {
+      "id": "1995-08-yoshinobu-shimamura",
+      "date": "1995-08-10",
+      "target": {
+        "zh": "岛村宜伸（日本文部大臣）",
+        "en": "Yoshinobu Shimamura (Education Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "在村山改组内阁就任文部大臣后的记者会上被问及太平洋战争是否为侵略战争时，称战争是相互侵略，并称日本无须为过去的战争道歉。",
+        "en": "At a press conference after being named education minister in Murayama's reshuffled cabinet, asked whether the Pacific War was a war of aggression, he said war is mutual aggression and that Japan need not apologize for the past war."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人陈健",
+            "en": "MFA spokesperson Chen Jian"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "严重伤害了中国人民……的感情",
+      "consequences": {
+        "zh": "8 月 10 日岛村在文部省召开记者会，称对侵略行为和殖民统治表示深刻反省是理所当然的，同时对谈话「受到误解感到遗憾」；首相村山富市称岛村已收回谈话。",
+        "en": "On Aug 10 Shimamura held a press conference at the Education Ministry, saying deep remorse for Japan's aggression and colonial rule was only natural while expressing regret that his remarks had been 'misunderstood'; Prime Minister Tomiichi Murayama said Shimamura had withdrawn the remarks."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "首尔新闻（서울신문）",
+          "title": "일 전·현 각료/잇단 「침략 미화」 망언",
+          "url": "https://www.seoul.co.kr/news/1995/08/10/19950810012001",
+          "date": "1995-08-10",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（新华社电，第1版）",
+          "title": "外交部发言人答记者问对日本新任文部大臣岛村掩饰当年日本侵略罪行拒绝反省表示愤慨",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/08/1995-08-11.htm#1038337",
+          "date": "1995-08-11",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Moscow Times",
+          "title": "Cabinet Minister Triggers Japanese War-Blame Row",
+          "url": "https://www.themoscowtimes.com/archive/cabinet-minister-triggers-japanese-war-blame-row",
+          "date": "1995-08-11",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版）",
+          "title": "上任伊始放厥词　遭到批评仍辩解　岛村被迫承认日本侵略史",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/08/1995-08-11.htm#1038385",
+          "date": "1995-08-11",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-23",
+      "review_note": "历史回填。date 取外交部发言人陈健答记者问之日 1995-08-10（新华社北京 8 月 10 日电，刊于 8 月 11 日人民日报第 1 版，经 rmrb.zhouenlai.info 镜像打开原文）。wording 节录自陈健原话「严重伤害了中国人民和亚洲各受害国人民的感情」，原句超 15 字，用省略号截取；同段还称其「缺乏历史常识」「掩饰日本的侵略罪行，拒绝反省」。莫斯科时报英文转述为 lack \"elementary historical knowledge\"，与人民日报原文「缺乏历史常识」一致。原始言行：人民日报与首尔新闻均称谈话发表于 8 月 9 日，莫斯科时报则写「周二」（即 8 月 8 日），存在一天出入，trigger 未写具体日期；「无须道歉」一说见首尔新闻（韩文），人民日报只写其拒绝承认那场战争是侵略战争。日本媒体原始报道未找到。8 月 10 日记者会属澄清/收回，未见明确为原谈话道歉，故 outcome_tags 填 none、细节写在 consequences。英文维基岛村词条信息框所列文部大臣任期（1994–1995 年 1 月）与当时报道不符，未采用。人民日报两篇文章同在一个日版页面，用页内锚点区分。"
+    },
+    {
+      "id": "1995-07-harry-wu-bbc-laogai-documentaries",
+      "date": "1995-07-08",
+      "target": {
+        "zh": "吴弘达（美籍人权活动人士，劳改基金会创办人）",
+        "en": "Harry Wu (U.S. human rights activist, founder of the Laogai Research Foundation)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "1994 年与 BBC 记者以假身份进入新疆、四川等地偷拍，素材被 BBC 制成两部关于劳改产品出口和死刑犯器官移植的电视纪录片；1995 年 6 月 19 日再次入境时在边境被扣。",
+        "en": "In 1994 he and a BBC reporter entered Xinjiang, Sichuan and other areas under false identities and filmed covertly; the BBC made the footage into two TV documentaries on exports of prison-labor goods and organ transplants from executed prisoners. He was detained at the border when trying to re-enter China on June 19, 1995."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua News Agency"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "武汉市中级人民法院",
+            "en": "Wuhan Intermediate People's Court"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "对中国人民犯下了不可饶恕的罪行",
+      "consequences": {
+        "zh": "7 月 8 日被武汉市公安机关以「非法获取我国家秘密、从事刑事犯罪活动」逮捕；7 月下旬新华社发布其「认罪」录像，称两部 BBC 纪录片系其与 BBC 记者造假；8 月 24 日被武汉市中级人民法院以窃取、刺探、非法提供国家秘密罪和冒充国家工作人员招摇撞骗罪判处有期徒刑 15 年并驱逐出境，当晚被驱逐。返美后他称当时的认罪是对看守撒谎。",
+        "en": "On July 8 Wuhan police formally arrested him for 'illegally obtaining state secrets and engaging in criminal activities'; in late July Xinhua released a videotaped 'confession' saying he and a BBC reporter had faked the two documentaries; on Aug 24 the Wuhan Intermediate People's Court sentenced him to 15 years in prison and expulsion for stealing and illegally providing state secrets and impersonating a state official, and he was expelled that night. Back in the U.S., he said he had lied to his jailers."
+      },
+      "topic_tags": [
+        "human_rights"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（1946–2003 数据库镜像）",
+          "title": "非法获取我国家秘密　从事刑事犯罪活动吴弘达被依法逮捕",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/07/1995-07-09.htm",
+          "date": "1995-07-09",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Deseret News（美联社稿）",
+          "title": "AMERICAN ADMITS FAKING PENAL STORIES, CHINA SAYS",
+          "url": "https://www.deseret.com/1995/7/27/19184395/american-admits-faking-penal-stories-china-says/",
+          "date": "1995-07-27",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003 数据库镜像）",
+          "title": "吴弘达的现在、过去和自白",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/08/1995-08-25.htm",
+          "date": "1995-08-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Spokesman-Review（纽约时报稿）",
+          "title": "Wu Says He Will Continue Work: Activist Says He Lied, Told Jailers He'd Halt Fight For Human Rights",
+          "url": "https://www.spokesman.com/stories/1995/aug/26/wu-says-he-will-continue-work-activist-says-he",
+          "date": "1995-08-26",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-23",
+      "review_note": "历史回填。date 取新华社武汉 7 月 8 日电宣布正式逮捕之日（人民日报 7 月 9 日第 2 版），这是在人民日报中找到的最早点名表态；该稿只称其「多次化名潜入」「刺探、收买情报」，未提 BBC。点名 BBC 纪录片的指控：一是 7 月下旬新华社发布的「认罪」录像，据美联社 7 月 27 日稿转述（称吴弘达与 BBC 制片人「冒充学者、夫妻或病人亲属」偷拍），未找到新华社原文，人民日报 7 月下旬未见相关报道；二是人民日报 8 月 25 日第 4 版新华社记者刘思扬、彭树杰长文《吴弘达的现在、过去和自白》，称「英国一家广播公司多次播出吴弘达等人编造的两部电视片」，摘录其「认罪书」中「参与制作所谓‘死囚器官’反华电视片」等语。wording 出自该文「对中国人民犯下了不可饶恕的罪行」，恰 15 字。同日第 1 版另有一审判决和驱逐出境两条新华社稿。镜像页 WebFetch 打开时乱码，正文经 curl 下载、GB18030 解码核对。outcome_tags 填 apology，指被迫写「认罪书」并在录像中「认罪」（吴弘达返美后称是对看守撒谎）；判刑、驱逐在现有标签中没有对应项，写在 consequences。原始言行（BBC 纪录片本身）未找到可打开的页面。基督教科学箴言报 1995-08-09 BBC 外事编辑 John Simpson 评论（谈新华社录像）WebFetch 返回 403，仅经 curl 读到，按规则未列入。topic_tags 只打 human_rights（劳改、死刑犯器官）。"
+    },
+    {
       "id": "1995-06-lee-teng-hui-cornell",
       "date": "1995-06-16",
       "target": {
@@ -7450,6 +7720,461 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取 6 月 16 日国务院台办发言人谈话：这是访美后官方首次点名指其「鼓吹国家分裂，宣扬“两个中国”」并宣布第二次汪辜会谈不能如期举行，wording 照录该谈话原句（据《人民日报》6 月 17 日刊新华社北京 6 月 16 日电）。id 月份按访美及演讲所在的 6 月。5 月 23 日外交部声明主要针对美国政府批准访问，但也指其「度假外交」「过境外交」制造「两个中国」，故一并列为指称出处；声明中「无视十二亿中国人民的民族感情」指美国政府，未用作 wording。最权威的点名批判是 7 月 24–27 日《人民日报》评论员与新华社评论员联名的「四评李登辉在康奈尔大学的演讲」（已打开一评、四评原文；一评称其「必将身败名裂，沦为中华民族的千古罪人」，四评标题「李登辉是破坏两岸关系的罪人」）。《人民日报》原文据 rmrb.zhouenlai.info 的人民日报数据库镜像（非人民网官方页面），未找到人民网官方公开页；外交部官网无 1995 年实录。中时戚嘉林文称四评自 6 月 23 日起刊出，与《人民日报》版面日期（7 月 24–27 日）不符，以版面为准。召回大使、导弹演习主要针对美国政府和台湾当局，consequences 照报道记述；outcome 只标 cancelled（汪辜会谈）。未找到纽约时报、美联社当时报道的可打开页面（华盛顿邮报 1995-06-17 报道页面打不开）。"
+    },
+    {
+      "id": "1995-05-dalai-lama-panchen-recognition",
+      "date": "1995-05-17",
+      "target": {
+        "zh": "达赖喇嘛（第十四世，藏传佛教领袖）",
+        "en": "The Dalai Lama (14th, Tibetan Buddhist leader)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "流亡藏人（印度达兰萨拉）",
+        "en": "Tibetan exile (Dharamsala, India)"
+      },
+      "trigger": {
+        "zh": "1995 年 5 月 14 日在印度宣布西藏一名六岁男童根敦确吉尼玛为第十世班禅喇嘛的转世灵童。",
+        "en": "On May 14, 1995, in India, he announced that a six-year-old Tibetan boy, Gedhun Choekyi Nyima, was the reincarnation of the 10th Panchen Lama."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国务院宗教事务局发言人",
+            "en": "Spokesperson of the State Council's Religious Affairs Bureau"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua News Agency"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "这样做完全是非法的、无效的",
+      "consequences": {
+        "zh": "发言人称此举暴露「达赖集团」利用班禅转世继续从事分裂活动的政治图谋，并称当局的寻访工作仍将继续。据人权观察，中国当局在认定三天后的 5 月 17 日令男童及其父母失踪，并拘押主持寻访的扎什伦布寺住持恰扎仁波切，其后另选坚赞诺布为班禅；达赖喇嘛本人未受另外的惩罚。",
+        "en": "The spokesperson said the move exposed the 'Dalai clique's' political scheme of using the Panchen Lama's reincarnation to continue separatist activities, and said the official search would go on. According to Human Rights Watch, Chinese authorities forcibly disappeared the boy and his parents on May 17, three days after the recognition, detained Jadrel Rinpoche, the abbot who led the search, and later had another child, Gyaltsen Norbu, named Panchen Lama; the Dalai Lama himself faced no further penalty."
+      },
+      "topic_tags": [
+        "tibet",
+        "religion"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（1946–2003 数据库镜像）",
+          "title": "国务院宗教事务局发言人答新华社记者问时说达赖认定班禅灵童是非法无效的",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/05/1995-05-18.htm",
+          "date": "1995-05-18",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "The Spokesman-Review（美联社稿）",
+          "title": "Chinese Leaders Dispute 'Reincarnation' Of Lama Dalai Lama Says 6-Year Old Has Spirit Of Panchen Lama",
+          "url": "https://www.spokesman.com/stories/1995/may/21/chinese-leaders-dispute-reincarnation-of-lama",
+          "date": "1995-05-21",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Human Rights Watch",
+          "title": "China/Tibet: Panchen Lama Forcibly Disappeared for 30 Years",
+          "url": "https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years",
+          "date": "2025-05-15",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-23",
+      "review_note": "历史回填。date 取国务院宗教事务局发言人答新华社记者问之日 1995-05-17（新华社北京 5 月 17 日电），人民日报 5 月 18 日第 1 版刊发；镜像页 WebFetch 打开时中文乱码，正文经 curl 下载、GB18030 解码核对。wording 照录原文「这样做完全是非法的、无效的」；原文另称其「利用班禅转世，继续从事分裂活动」「把自己置于同中央政府相对抗的位置」。原始言行（达赖喇嘛 5 月 14 日声明原文）未找到可打开的页面，由人民日报及美联社报道转述代替。美联社稿（Spokesman-Review 转载）引新华社所载活佛称其「破坏西藏的稳定和团结」。男童失踪、住持被拘出自人权观察 2025 年回顾，属对男童等他人的后果，不是对达赖本人的惩罚，故 outcome_tags 填 none。基督教科学箴言报 1995-05-22 报道（Sheila Tefft）引中方发言人称达赖「从事分裂祖国的活动」，但 WebFetch 返回 403，仅经 curl 读到，按规则未列入 sources。国务院 5 月 24 日声明、李瑞环表态等见于检索摘要，未打开原文，未收。"
+    },
+    {
+      "id": "1994-09-hsu-li-teh-hiroshima",
+      "date": "1994-09-16",
+      "target": {
+        "zh": "徐立德（台湾「行政院副院长」）",
+        "en": "Hsu Li-teh (Vice Premier of Taiwan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "在李登辉出席广岛亚运会的计划受阻后，以「2002 年亚运会申办委员会主任」身份获日本政府准许入境，出席 1994 年 10 月广岛亚运会。",
+        "en": "After Lee Teng-hui's plan to attend the Hiroshima Asian Games was blocked, he was allowed by the Japanese government to enter Japan as chairman of Taiwan's 2002 Asian Games bid committee and attended the October 1994 Games."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人",
+            "en": "MFA spokesperson"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部副部长田曾佩",
+            "en": "Vice Foreign Minister Tian Zengpei"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "副总理兼外长钱其琛",
+            "en": "Vice Premier and Foreign Minister Qian Qichen"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国奥委会",
+            "en": "Chinese Olympic Committee"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社评论员",
+            "en": "Xinhua commentator"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "精心策划的一场政治阴谋",
+      "consequences": {
+        "zh": "外交部副部长田曾佩 9 月 16 日、22 日两次约见日本驻华大使国广道彦交涉；中国政府 9 月 27 日宣布取消国务委员李铁映出席亚运会开幕式的访日计划；中国奥委会声明称日本政府配合台湾当局的做法「严重伤害了中国人民的感情」。徐立德仍进入广岛，人民日报称其「处处碰壁」。",
+        "en": "Vice Foreign Minister Tian Zengpei summoned Japanese Ambassador Michihiko Kunihiro on Sept 16 and 22; on Sept 27 China cancelled State Councillor Li Tieying's planned trip to the opening ceremony; the Chinese Olympic Committee said Japan's cooperation with Taiwan 'seriously hurt the feelings of the Chinese people'. Hsu still went to Hiroshima, where People's Daily said he 'ran into walls everywhere'."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "UPI",
+          "title": "Asian Games village opened",
+          "url": "https://www.upi.com/Archives/1994/09/18/Asian-Games-village-opened/2768779860800/",
+          "date": "1994-09-18",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "日本政府的历史责任",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-16.htm",
+          "date": "1994-09-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "徐立德的“广岛之行”所为何来？",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-20.htm",
+          "date": "1994-09-20",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "就日本政府允许徐立德赴日活动事中国再次向日方提出严正交涉",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-23.htm",
+          "date": "1994-09-23",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "就艾哈迈德明确表示“拒绝邀请徐立德”一事徐寅生向记者发表谈话",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-24.htm",
+          "date": "1994-09-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像",
+          "title": "中日两国外长举行会谈钱其琛指出，中国不能接受日本对徐立德访日事件的做法和解释",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-27.htm",
+          "date": "1994-09-27",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "就日政府同意台湾政要赴日一事外交部发言人发表谈话",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-28.htm",
+          "date": "1994-09-28",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "中国奥委会声明",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-28.htm",
+          "date": "1994-09-28",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "日本政府允许台湾政要赴日中国政府取消李铁映访日计划",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/09/1994-09-28.htm",
+          "date": "1994-09-28",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "China cancels official's visit to Asian Games",
+          "url": "https://www.upi.com/Archives/1994/09/27/China-cancels-officials-visit-to-Asian-Games/9773780638400/",
+          "date": "1994-09-27",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "新华社发表评论员文章高奏凯歌还",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/10/1994-10-17.htm",
+          "date": "1994-10-17",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-23",
+      "review_note": "历史回填。date 取找到的最早点名指称 1994-09-16：当天人民日报第 4 版新华社评论员文章《日本政府的历史责任》点名称李登辉、徐立德挤进亚运会是「严重的政治阴谋」，据 9 月 23 日新华社稿，田曾佩亦于 9 月 16 日首次约见日本大使交涉。wording 出自外交部发言人 9 月 27 日谈话原句「这是台湾当局在体育领域精心策划的一场政治阴谋」节录。「严重伤害了中国人民的感情」出自中国奥委会 9 月 27 日声明，对象是「日本政府配合台湾当局」的做法，而非直接指徐立德本人，故未作 wording。中方主要施压对象是日本政府；取消李铁映访日属中方对日外交措施，不是对徐立德的惩罚，outcome_tags 填 none。徐立德头衔各出处不一：UPI 9 月 27 日稿误作 Vice President，UPI 9 月 18 日稿作 Vice-Premier，人民日报作「行政院副院长」。徐立德实际进入广岛据人民日报 10 月 17 日新华社评论员文章，出席开幕式的具体日期与活动细节未找到西方媒体报道核实（SCMP「Mainland protests fail to halt Games visit」检索到但打不开，未收）。李登辉本人受阻未能出席广岛亚运会可另立一案（亚奥理事会主席 9 月 12 日撤销邀请）。人民日报页面经 curl 下载、GB18030 解码阅读。"
+    },
+    {
+      "id": "1994-08-shin-sakurai",
+      "date": "1994-08-13",
+      "target": {
+        "zh": "樱井新（日本环境厅长官）",
+        "en": "Shin Sakurai (Director-General of Japan's Environment Agency)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "8 月 12 日内阁会议后对记者称日本当年「并不是以侵略为目的」进行战争，并称亚洲各国因战争获得独立、教育得到普及，当晚宣布收回发言。",
+        "en": "On Aug 12, after a cabinet meeting, he told reporters Japan had not fought the war 'with the aim of aggression' and that Asian countries gained independence and wider education as a result; he retracted the remarks that night."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人",
+            "en": "MFA spokesperson"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "副总理兼外长钱其琛",
+            "en": "Vice Premier and Foreign Minister Qian Qichen"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社、人民日报",
+            "en": "Xinhua and People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "公然发表歪曲历史事实的言论",
+      "consequences": {
+        "zh": "据人民日报，中国外交部官员约见日本驻华使馆临时代办提出批评；首相村山富市称其发言「不适当」并予严厉告诫，社会党要求其辞职；樱井 8 月 14 日辞职，由宫下创平接任。8 月 16 日钱其琛会见日本自民党访华团时称类似樱井的谈话会起破坏作用。",
+        "en": "According to People's Daily, a Chinese MFA official summoned Japan's chargé d'affaires to criticize the remarks; Prime Minister Tomiichi Murayama called them 'inappropriate' and admonished him, and the Socialist Party demanded his resignation; Sakurai resigned on Aug 14 and was replaced by Sohei Miyashita. On Aug 16 Qian Qichen told a visiting LDP delegation that remarks like Sakurai's would have a destructive effect."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "日本环境厅长官歪曲侵略战争史实村山首相批评樱井发言“不适当”",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/08/1994-08-14.htm",
+          "date": "1994-08-14",
+          "tier": "state_media",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "外交部发言人答记者问对樱井发表歪曲历史言论感到遗憾对美朝会谈取得积极成果表示欢迎",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/08/1994-08-14.htm",
+          "date": "1994-08-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像",
+          "title": "樱井新丢官记",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/08/1994-08-15.htm",
+          "date": "1994-08-15",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像",
+          "title": "歪曲史实引起内外舆论强烈谴责樱井辞职宫下继任日环境厅长官",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/08/1994-08-15.htm",
+          "date": "1994-08-15",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Japanese minister resigns over remarks",
+          "url": "https://www.upi.com/Archives/1994/08/14/Japanese-minister-resigns-over-remarks/4837776836800/",
+          "date": "1994-08-14",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "钱其琛会见日本自民党访华团",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/08/1994-08-17.htm",
+          "date": "1994-08-17",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "China's president urges Japan to learn from history",
+          "url": "https://www.upi.com/Archives/1994/08/17/Chinas-president-urges-Japan-to-learn-from-history/6235777096000/",
+          "date": "1994-08-17",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Deseret News",
+          "title": "JAPAN DEEPLY DIVIDED OVER MILITARISM OF PAST",
+          "url": "https://www.deseret.com/1994/8/15/19125273/japan-deeply-divided-over-militarism-of-past/",
+          "date": "1994-08-15",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-23",
+      "review_note": "历史回填。date 取外交部发言人答记者问日 1994-08-13（新华社北京 8 月 13 日电，人民日报 8 月 14 日第 1 版）；该答问未直呼其名，以「日本环境厅长官」指称，标题点名樱井。wording 出自原句「我们对时隔不久再次出现日本内阁成员公然发表歪曲历史事实的言论感到遗憾」节录。原始言行未找到日文原始记录，用人民日报转载的新华社东京电与 UPI 报道代替；两者对发言日期（8 月 12 日，周五）、内容、当晚撤回、8 月 14 日辞职一致。「外交部官员约见日本驻华使馆临时代办」仅见人民日报 8 月 15 日记者张国成特写，未见外交部原文。钱其琛 8 月 16 日表态见人民日报 8 月 17 日第 4 版新华社稿，UPI 8 月 17 日稿亦转述其「周二」警告。樱井撤回发言但所见出处未写其道歉，辞职在现有标签中无对应项，outcome_tags 填 none、辞职写在 consequences。人民日报 8 月 15 日页面经 curl 下载、GB18030 解码阅读（WebFetch 打开 8 月 14 日页面时为乱码）。与 1994-05-shigeto-nagano 同类。"
+    },
+    {
+      "id": "1994-06-lee-teng-hui-shiba-dialogue",
+      "date": "1994-06-14",
+      "target": {
+        "zh": "李登辉（台湾地区领导人）",
+        "en": "Lee Teng-hui (leader of Taiwan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "1994 年春与日本作家司马辽太郎对谈，谈及「生为台湾人的悲哀」、称国民党为「外来政权」并以摩西自况，对谈 5 月在日本《周刊朝日》刊出，台湾《自立晚报》随后连载中译。",
+        "en": "In spring 1994 he held a dialogue with Japanese author Ryotaro Shiba, speaking of 'the sorrow of being born Taiwanese', calling the KMT a 'foreign regime' and likening himself to Moses; it was published in Japan's Shukan Asahi in May and serialized in Chinese by Taiwan's Independence Evening Post."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua News Agency"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "人民日报（刊发李家泉署名评论）",
+            "en": "People's Daily (signed commentary by Li Jiaquan)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "看不出他作为中国人的感情",
+      "topic_tags": [
+        "taiwan",
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "新头壳 Newtalk",
+          "title": "阿輝伯的一生》系列2：李登輝的心裡話 身為台灣人的悲哀？",
+          "url": "https://newtalk.tw/news/view/2020-07-30/443608",
+          "date": "2020-07-30",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "李登辉连续发表分裂祖国言论引起海峡两岸中国人严重关注",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/06/1994-06-15.htm",
+          "date": "1994-06-15",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像",
+          "title": "中国人的感情在哪里？——评李登辉与司马辽太郎对话",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/06/1994-06-16.htm",
+          "date": "1994-06-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（1946–2003）数据库镜像（新华社稿）",
+          "title": "港澳和海外新闻媒介纷纷发表文章抨击李登辉分裂祖国言行",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1994/06/1994-06-29.htm",
+          "date": "1994-06-29",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-23",
+      "review_note": "历史回填。date 取找到的最早点名指称：新华社 1994-06-14 北京电综述（人民日报 6 月 15 日第 4 版），称李登辉「连续发表分裂祖国言论」，点名批评其同日本作家对话谈「生为台湾人的悲哀」、「外来政权」、「奇怪的梦呓」及以摩西自诩等。wording 出自人民日报 6 月 16 日第 4 版李家泉署名评论《中国人的感情在哪里？》原句「这里似乎已经看不出他作为中国人的感情了」节录；该文还称两岸中国人感情「绝不是少数人激动的和情绪化的言词所能扭曲和分化得了的」。6 月 29 日新华社稿转述香港《文汇报》等社论抨击。对谈日期出处不一：人民日报 6 月 29 日新华社稿称「今年３月」，Newtalk 称司马辽太郎 4 月 29 日来访，另有台媒称 3 月 30 日，故 trigger 只写「1994 年春」；刊载于《周刊朝日》5 月号期（Newtalk 写作「朝日週刊」），原刊未在网上找到，具体期号未核实。未找到外交部、国台办就此点名的正式表态，也未找到当时西方通讯社报道，accuser_tier 取 state_media。无下架等后果，outcome_tags 填 none。人民日报页面经 curl 下载、GB18030 解码阅读；页面 HTML 标题仅为日期，title 填版面文章标题。"
     },
     {
       "id": "1994-05-shigeto-nagano",
