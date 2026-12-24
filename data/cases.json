@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "schema_version": 1
   },
   "cases": [
@@ -170,6 +170,30 @@
           "publisher": "Reuters（Yahoo News 转载）",
           "title": "Factbox-Foreign films blocked or censored in China",
           "url": "https://www.yahoo.com/news/world/articles/factbox-foreign-films-blocked-censored-073631362.html",
+          "date": "2026-12-21",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Deadline",
+          "title": "‘Twilight’ Films Set For China Release; ‘Dune 3’ Tickets Still On Sale",
+          "url": "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
+          "date": "2026-12-24",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Deadline",
+          "title": "'Dune: Part Three' China Dust-Up: Denis Villeneuve Not Traveling, Beijing Premiere Canceled",
+          "url": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
+          "date": "2026-12-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Wealth of Geeks（经 Yahoo Entertainment 转载）",
+          "title": "'Why Is the CCP Afraid of Movie Costumes?' U.S. House Panel Defends 'Dune' Designer After China Pulls Previews",
+          "url": "https://yahoo.com/entertainment/movies/articles/why-ccp-afraid-movie-costumes-233041332.html",
           "date": "2026-12-21",
           "role": "report",
           "format": "article"
@@ -7197,6 +7221,217 @@
       "review_note": "历史回填。〔2026-12-21 补全出处〕找到官方表态：广播电影电视部 1997 年 9 月 29 日的通知（10 月 31 日公开）称三部影片「viciously attack China and hurt Chinese people's feelings」，据《好莱坞报道》英译，未找到中文原文；id 与 date 据此改为 1997-10。对个人的入境禁令从未官方公布，只是「据报道」；拉萨签证黑名单早在影片上映前（1996 年 12 月）就有报道。外交部 1997 年记者会实录网上已无存档。该事件早于 2008 年。〔2026-12-21 用户批准〕"
     },
     {
+      "id": "1997-03-the-coming-conflict-with-china",
+      "date": "1997-03-12",
+      "target": {
+        "zh": "书籍《即将到来的美中冲突》及作者理查德·伯恩斯坦、罗斯·芒罗",
+        "en": "The Coming Conflict with China (book) and its authors Richard Bernstein and Ross H. Munro"
+      },
+      "target_type": "book",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "《时代》周刊前驻北京首席记者伯恩斯坦与多伦多《环球邮报》前驻北京首席记者芒罗合著的《即将到来的美中冲突》1997 年 2 月由克瑙夫出版集团在美国出版，书中称北京谋求亚洲主导地位、美中对抗将主导 21 世纪初，并主张美国对华采取更强硬政策。",
+        "en": "The Coming Conflict with China, co-written by Richard Bernstein, former Beijing bureau chief of Time, and Ross H. Munro, former Beijing correspondent of the Toronto Globe and Mail, was published in the US by Knopf in February 1997. It argued that Beijing sought dominance in Asia and that US-China rivalry would dominate the early 21st century, and urged a tougher US policy toward China."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社（黎戎署名评论）",
+            "en": "Xinhua News Agency (commentary signed Li Rong)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "人民日报（糜振玉、古平署名文章）",
+            "en": "People's Daily (articles signed Mi Zhenyu and Gu Ping)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "极尽其丑化、妖魔化中国之能事",
+      "topic_tags": [
+        "regime",
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Publishers Weekly",
+          "title": "The Coming Conflict with China by Richard Bernstein",
+          "url": "https://publishersweekly.com/9780679454632",
+          "date": "1997-02-02",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社北京 3 月 12 日电，第 6 版",
+          "title": "危言耸听——评《即将到来的美中冲突》",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/03/1997-03-13.htm#1123095",
+          "date": "1997-03-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社纽约 3 月 19 日电，第 6 版",
+          "title": "美国学者批驳《冲突》一书指出“中国威胁论”是危言耸听",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/03/1997-03-21.htm#1126519",
+          "date": "1997-03-21",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 6 版，糜振玉",
+          "title": "笨拙的谎言——评《即将到来的美中冲突》",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/04/1997-04-18.htm#1128786",
+          "date": "1997-04-18",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 6 版，古平",
+          "title": "危言耸听的拙劣之作——评《即将到来的美中冲突》",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/04/1997-04-23.htm#1129542",
+          "date": "1997-04-23",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The New York Review of Books（Jonathan Mirsky）",
+          "title": "Peking, Hong Kong, & the US | Jonathan Mirsky | The New York Review of Books",
+          "url": "https://www.nybooks.com/articles/1997/04/24/peking-hong-kong-the-us/",
+          "date": "1997-04-24",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-24",
+      "review_note": "历史回填。date 取新华社评论电讯日期 1997-03-12（新华社北京 3 月 12 日电，刊 3 月 13 日人民日报第 6 版，署名黎戎）；人民日报镜像页均经 curl 下载、GB18030 解码核对正文。该评论点名伯恩斯坦和芒罗，称二人「蓄意以怨报德，挖空心思地收集各种反华材料」「戴着一种莫名其妙的偏见和种族歧视的有色眼镜观察问题」，wording 照录其「极尽其丑化、妖魔化中国之能事」。《纽约书评》1997-04-24 期（Mirsky）独立转述新华社批评该书作者「viewing things with prejudice and racial discrimination」，与人民日报所载一致。人民日报 4 月 18 日刊糜振玉文章，称书中序言题记引用了他「从未讲过的话」，要求作者拿出证据，否则即「子虚乌有的捏造」。出版日期：Publishers Weekly 书评（1997-02-02）标注「(Feb.)」，古平文称「今年２月，美国出版」，具体日期未核实；Publishers Weekly 页面标题经 curl 读取。检索摘要中有台湾《光华》/Taiwan Review 文章称北京官员表示二人若来华将被拒发签证，但该页面 WebFetch 返回 403、curl 只读到空壳，未能核实，未列入后果和 sources；未发现下架、禁售等惩罚性后果，outcome_tags 填 none。新华社英文原稿未找到，外交部发言人表态未检索到。topic_tags 的 regime 对应评论称作者「诅咒」「诋毁」中国社会主义制度，stereotype 对应「种族歧视」「妖魔化」的定性；该书主题（「中国威胁论」/地缘对抗）没有对应标签。"
+    },
+    {
+      "id": "1997-02-dalai-lama-taiwan-visit",
+      "date": "1997-02-28",
+      "target": {
+        "zh": "达赖喇嘛（第十四世，藏传佛教领袖）",
+        "en": "The Dalai Lama (14th, Tibetan Buddhist leader)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "流亡藏人（印度达兰萨拉）",
+        "en": "Tibetan exile (Dharamsala, India)"
+      },
+      "trigger": {
+        "zh": "应台湾方面邀请，达赖喇嘛 1997 年 3 月 22 日抵达高雄，首次访问台湾，3 月 27 日在台北会见李登辉。",
+        "en": "At Taiwan's invitation, the Dalai Lama arrived in Kaohsiung on March 22, 1997, on his first visit to Taiwan, and met Lee Teng-hui in Taipei on March 27."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中共中央台办、国务院台办发言人",
+            "en": "Spokesperson of the CPC Central Committee Taiwan Work Office and the State Council Taiwan Affairs Office"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人崔天凯",
+            "en": "MFA spokesperson Cui Tiankai"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社、人民日报（报道藏学界、台湾研究会座谈）",
+            "en": "Xinhua and People's Daily (reports on seminars of Tibetology and Taiwan-studies scholars)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "长期从事分裂祖国的活动",
+      "topic_tags": [
+        "tibet",
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Office of the President, Republic of China (Taiwan)",
+          "title": "Press Release from the Office of the President",
+          "url": "https://english.president.gov.tw/NEWS/1030",
+          "date": "1997-03-27",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社北京 2 月 28 日电，第 4 版",
+          "title": "中台办国台办发言人就达赖将访台发表谈话决不允许任何分裂祖国图谋得逞",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/03/1997-03-01.htm#1113561",
+          "date": "1997-03-01",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社北京 3 月 21 日电，第 2 版",
+          "title": "部分在京藏学界人士举行座谈谴责达赖喇嘛访台分裂祖国活动",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/03/1997-03-22.htm#1126641",
+          "date": "1997-03-22",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 3 版",
+          "title": "全国台湾研究会邀请部分在京学者专家座谈谴责台湾当局策划达赖访台",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/03/1997-03-25.htm#1126910",
+          "date": "1997-03-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 3 版",
+          "title": "西藏社会科学界专家指出——达赖集团与台湾当局分裂祖国阴谋决不会得逞",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/04/1997-04-03.htm#1123805",
+          "date": "1997-04-03",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Associated Press（经 Deseret News 转载）",
+          "title": "Dalai Lama hailed on first visit to Taiwan",
+          "url": "https://www.deseret.com/1997/3/23/19302012/dalai-lama-hailed-on-first-visit-to-taiwan/",
+          "date": "1997-03-23",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Irish Times（Conor O'Clery）",
+          "title": "Dalai Lama appeals for compromise with Chinese communists",
+          "url": "https://www.irishtimes.com/news/dalai-lama-appeals-for-compromise-with-chinese-communists-1.56657",
+          "date": "1997-03-28",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-24",
+      "review_note": "历史回填。date 取中方首次正式表态之日 1997-02-28：中台办、国台办发言人当天就达赖将访台发表谈话（新华社北京 2 月 28 日电，刊 3 月 1 日人民日报第 4 版），称「达赖集团长期从事分裂祖国的活动」，台湾当局与其「相互勾结利用，公开同流合污」；wording 照录该谈话。访台期间 3 月 22 日至 27 日；人民日报镜像页均经 curl 下载、GB18030 解码核对。新华社 3 月 21 日电称藏学界人士座谈认为此举「必将引起中国各族人民的严重关注和坚决反对」，美联社 3 月 23 日稿转述人民日报所引藏学专家称台湾当局与达赖「colluding and using each other」，与人民日报原文一致。外交部发言人崔天凯在例行记者会上称达赖「长期在世界各地从事分裂祖国的活动」，仅见《爱尔兰时报》3 月 28 日报道转述（英文），具体记者会日期和中文原话未找到，外交部 1997 年 3 月记者会实录未检索到。各方指称点名的是达赖与「台湾当局」，未点名李登辉，故李登辉不列为本案对象。会见日期出自台湾「总统府」英文新闻稿（1997-03-27）。抵达日期出自美联社稿。无下架、取消等惩罚性后果，outcome_tags 填 none。另：与本案同期的 1997 年 4 月 23 日至 25 日新华社连发三篇评论员文章批评达赖，未直接提及访台，未收入。"
+    },
+    {
       "id": "1996-11-kundun",
       "date": "1996-11-26",
       "target": {
@@ -7301,6 +7536,207 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取美联社 1996 年 11 月 26 日报道：电影局外事处官员孔敏对该片表示「Of course we oppose this」，这是能找到确切日期的最早官方表态；id 月份同此，因开拍的具体月份未能核实。wording 照录美联社 1996 年 11 月 26 日报道所引孔敏原话。《南华早报》2023 年回顾文章另引一名未具名电影局官员称该片「intended to glorify the Dalai Lama, so it is an interference in China's internal affairs」，未注明日期和姓名，未用作 wording。外交部发言人沈国放 12 月 12 日否认施压，但称「We only hope the Disney group will be able to better cooperate with China in relevant areas」（据 CNN 报道，路透供稿），列为指称方。缺口：未找到任何中文官方原文（已逐日检索《人民日报》1996 年 11–12 月、1997 年 10–12 月、1998 年 10 月版面，均无相关报道）；1997 年 11 月广电部致美国电影协会函仅据《南华早报》回顾转述，该函同时涉及《西藏七年》（另在审核中）；艾斯纳 1998 年向朱镕基道歉据《南华早报》与 World of Reel 转述（后者转引《朱镕基讲话实录》英文版），原书页面未能打开；斯科塞斯等人被禁入境只见于 The National、Phayul 等报道，未见官方确认。纽约时报、彭博 1996 年原报道打不开。"
+    },
+    {
+      "id": "1996-08-yukihiko-ikeda",
+      "date": "1996-08-29",
+      "target": {
+        "zh": "池田行彦（日本外务大臣）",
+        "en": "Yukihiko Ikeda (Japanese Foreign Minister)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "池田行彦 1996 年 8 月 28 日至 29 日访问香港期间重申日本对钓鱼岛（尖阁诸岛）的主权；据新华社，他通过发言人称「钓鱼岛是日本领土中的独立的一部分」，并回避香港民间索偿团体的请愿。",
+        "en": "During his Aug 28–29, 1996 visit to Hong Kong, Yukihiko Ikeda reasserted Japan's sovereignty over the Diaoyu (Senkaku) Islands; according to Xinhua, he said through a spokesman that the islands were an integral part of Japanese territory, and he avoided petitions from Hong Kong war-reparation groups."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人沈国放",
+            "en": "Foreign Ministry spokesman Shen Guofang"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社 / 《人民日报》",
+            "en": "Xinhua / People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "池田行彦荒谬言论",
+      "consequences": {
+        "zh": "池田访港期间多个香港团体在机场、日本领事馆、政府总部等处示威抗议；据《香港虎报》，此后香港有人筹组船队赴钓鱼岛拆除日本右翼所建灯塔，北京 257 人联名致信江泽民要求派兵。未见针对池田本人的处罚性后果。",
+        "en": "Hong Kong groups protested at the airport, the Japanese consulate and the Central Government Offices during Ikeda's visit; according to the Hong Kong Standard, Hong Kong activists subsequently organised a voyage to the islands to tear down a lighthouse built by Japanese right-wingers, and 257 people in Beijing signed a letter to Jiang Zemin demanding troops be sent. No punitive consequence against Ikeda personally was found."
+      },
+      "topic_tags": [
+        "map",
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "《香港虎报》（经香港中文大学 News Watch 汇编转载，Marylois Chan）",
+          "title": "News Watch",
+          "url": "https://humanum.arts.cuhk.edu.hk//NanjingMassacre/nmnwe96.html",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "美联社（经香港中文大学 News Watch 汇编转载）",
+          "title": "News Watch",
+          "url": "https://humanum.arts.cuhk.edu.hk//NanjingMassacre/nmnwe96.html",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第2版），据新华社香港 8 月 30 日电",
+          "title": "香港各界抗议池田行彦荒谬言论钓鱼岛自古就是中国领土",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/08/1996-08-31.htm#1075923",
+          "date": "1996-08-31",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第3版），新华社马尼拉 8 月 30 日电",
+          "title": "菲律宾报纸发表文章谴责日本企图强占钓鱼岛",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/08/1996-08-31.htm#1075801",
+          "date": "1996-08-31",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第1版，本报评论员）",
+          "title": "日本别干蠢事",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/08/1996-08-30.htm#1075665",
+          "date": "1996-08-30",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-24",
+      "review_note": "历史回填。外交部发言人沈国放称池田言论「irresponsible」一说，见美联社北京电（称周四即 8 月 29 日记者会），《香港虎报》亦称中方形容其言论「most irresponsible」，两篇均经香港中文大学 News Watch 汇编页转载，未找到外交部当日记者会中文实录，也未在《人民日报》8 月 30 日至 9 月 3 日版面找到该发言人表态；date 据美联社取 8 月 29 日。《人民日报》8 月 31 日新华社电点名池田并称「荒谬言论」，同文称香港社团抗议日本政府「蓄意伤害中国人民感情的错误行径」（指日本政府）。8 月 30 日本报评论员文章《日本别干蠢事》称「日本外相公然宣称」钓鱼岛「是日本的固有领土」，未点名，所指言论是否即本次访港言论未核实。topic_tags 取 map（钓鱼岛）与 history（官媒定性指向军国主义复活）。"
+    },
+    {
+      "id": "1996-08-bob-costas",
+      "date": "1996-08-21",
+      "target": {
+        "zh": "鲍勃·科斯塔斯（NBC 体育主播，亚特兰大奥运会开幕式解说）",
+        "en": "Bob Costas (NBC sportscaster, Atlanta Olympics opening ceremony commentary)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "1996 年 7 月 19 日亚特兰大奥运会开幕式转播中，中国代表团入场时科斯塔斯称：「每个经济强国，包括美国，都想打入那个巨大的潜在市场，但当然，存在人权、产权纠纷、对台湾构成的威胁等问题。」据报道他还提到对部分中国女子跑步和游泳运动员使用禁药的怀疑。",
+        "en": "During NBC's broadcast of the Atlanta Olympics opening ceremony on July 19, 1996, as the Chinese team entered, Costas said: \"Every economic power, including the United States, wants to tap into that huge potential market, but of course there are problems with human rights, property rights disputes, the threat posed to Taiwan.\" He was also reported to have mentioned suspicions of drug use by some Chinese women runners and swimmers."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社 / 《人民日报》（报道与札记）",
+            "en": "Xinhua / People's Daily (reports and commentary)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "旅美加中国学生学者及华人团体（抗议信与报纸广告）",
+            "en": "Chinese student, scholar and community groups in the US and Canada (protest letters and newspaper ads)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "诋毁中国和中国运动员",
+      "consequences": {
+        "zh": "旅美中国学生学者及华人团体发起传真、电邮抗议，8 月 14 日在《华盛顿邮报》、9 月 1 日在《纽约时报》刊登抗议广告，要求科斯塔斯公开道歉。NBC 体育副总裁埃德·马基 8 月 20 日致信抗议团体致歉，称科斯塔斯「无意对中华人民共和国或其公民不敬」，「对由此造成的感情伤害表示歉意」。新华社称科斯塔斯 8 月 29 日在节目中表示该信只是「礼节性的」、他本人从未道歉。",
+        "en": "Chinese student, scholar and community groups in the US ran fax and email campaigns and placed protest ads in The Washington Post (Aug 14) and The New York Times (Sept 1), demanding a public apology from Costas. NBC Sports vice president Ed Markey wrote to the groups on Aug 20 saying Costas \"did not intend any disrespect to the People's Republic of China or its citizens\" and \"We apologize for any resulting hurt feelings.\" Xinhua reported that on Aug 29 Costas said on air that the letter was merely a courtesy and that he had never apologized."
+      },
+      "topic_tags": [
+        "human_rights",
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "Buffalo News（通讯社稿）",
+          "title": "CHINESE TAKE OUT AD TO PROTEST COSTAS' REMARKS",
+          "url": "https://buffalonews.com/news/chinese-take-out-ad-to-protest-costas-remarks/article_a7cecc71-ccb3-5a34-ba3b-54abf219710b.html",
+          "date": "1996-09-02",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社纽约 8 月 16 日电",
+          "title": "就美全国广播公司奥运期间对华敌意报道我旅美学生和华人提出抗议",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/08/1996-08-19.htm#1074295",
+          "date": "1996-08-19",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社纽约 8 月 21 日电",
+          "title": "美全国广播公司致信中国留学生和华人团体就奥运期间对华诋毁性宣传道歉",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/08/1996-08-23.htm#1074882",
+          "date": "1996-08-23",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版，札记，祝基）",
+          "title": "别羞羞答答",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/08/1996-08-26.htm#1075111",
+          "date": "1996-08-26",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社纽约 9 月 1 日电",
+          "title": "美加华人刊登广告继续抗议美全国广播公司诋毁性报道",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/09/1996-09-02.htm#1075966",
+          "date": "1996-09-02",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "The Spokesman-Review（综合通讯社稿）",
+          "title": "Nbc Caves In To China",
+          "url": "https://spokesman.com/stories/1996/aug/23/nbc-caves-in-to-china",
+          "date": "1996-08-23",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "San Francisco Chronicle（SFGATE，William Wong 专栏）",
+          "title": "Was Bob Costas unfair to China?",
+          "url": "https://www.sfgate.com/news/article/Was-Bob-Costas-unfair-to-China-3125024.php",
+          "date": "1996-09-12",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-24",
+      "review_note": "历史回填。date 取新华社纽约 8 月 21 日电（《人民日报》8 月 23 日刊）之日，这是打开的出处中首次点名科斯塔斯的官媒报道；8 月 19 日新华社报道只称「ＮＢＣ电视台体育节目解说员」。Buffalo News 与 Spokesman-Review（均为通讯社稿，可能同源）称中国官媒和外交部官员此前已批评科斯塔斯，但未找到外交部当时表态原文或更早的官媒原文，故级别按 state_media 记。道歉信日期：新华社称 8 月 20 日，Spokesman-Review 称「周二」（即 8 月 20 日），Buffalo News 称 NBC 8 月 22 日致歉，可能是公开日，照各自原文记述。开幕式原始视频未找到，trigger 用 Buffalo News 所引 NBC 文字记录代替。旅美华人团体按 online 级别列为指称方之一（非严格意义的网民，但属民间）。"
     },
     {
       "id": "1995-09-al-gore-bill-clinton-dalai-lama",
