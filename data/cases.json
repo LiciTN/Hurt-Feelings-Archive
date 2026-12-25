@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "schema_version": 1
   },
   "cases": [
@@ -201,6 +201,114 @@
       ],
       "added": "2026-12-21",
       "review_note": "是否属收录范围存疑：后果（点映、首映取消）明确，但截至目前未找到任何官方、官媒或网民使用「辱华」「伤害中国人民感情」等说法的可核查出处，报道只称「触及红线」；监管部门下令取消仅为《好莱坞报道》匿名消息，BBC 未能证实。网传发行商传奇东方致歉信真实性未证实（BBC 已撤回相关内容）。建议观察后续是否有官媒表态或 12 月 31 日能否上映，再决定是否收录。〔2026-12-21 补全出处〕找到《W》杂志原始采访（12 月 10 日刊出，非 11 日）和《环球时报》报道与社评：社评称其「stepped directly onto China's political red line」，并呼吁好莱坞「respect the feelings of the Chinese people」，故级别由官方（匿名）改为官媒，date 改为《环球时报》首篇报道日。仍未找到「辱华」「伤害中国人民感情」原话，也未找到外交部表态；监管部门下令一说仍只有匿名消息；未找到相关视频。〔2026-12-21 用户批准〕"
+    },
+    {
+      "id": "2026-12-grand-theft-auto-vi",
+      "date": "2026-12-04",
+      "target": {
+        "zh": "游戏《侠盗猎车手VI》（GTA VI，Rockstar Games 出品）",
+        "en": "Grand Theft Auto VI (GTA VI, Rockstar Games)"
+      },
+      "target_type": "game",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "游戏中一处汽车维修店（Emilio's Auto Center）卷帘门上方的一排旗帜里出现台湾地区旗帜，与多国国旗并列，其中没有中华人民共和国国旗。",
+        "en": "A row of flags above the roller doors of an in-game auto repair shop (Emilio's Auto Center) includes the flag used by Taiwan, displayed alongside national flags of other countries, while the flag of the People's Republic of China is absent."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》（英文版）",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国玩家、微博网民",
+            "en": "Chinese players and Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "risks creating a misleading impression of Taiwan region's status",
+      "consequences": {
+        "zh": "有玩家以「涉台错误标识」举报，中央社称哔哩哔哩等平台的游戏实况直播管控趋严；《环球时报》12 月 14 日称 GTA6 直播在哔哩哔哩、抖音、小红书、虎牙等平台难以搜到，但该报把原因归于游戏没有国内进口网络游戏版号，没有与旗帜争议挂钩。据彭博社报道（Wealth of Geeks 转述），部分中国玩家呼吁抵制。12 月 4 日外交部发言人郭嘉昆答问称「我还没有注意到相关讨论」，并重申一个中国原则。截至报道时，Rockstar 未作回应。",
+        "en": "Players reported the scene as an 'erroneous Taiwan-related marking', and CNA said livestream moderation of the game tightened on platforms such as Bilibili. On Dec 14 the Global Times said GTA6 livestreams were hard to find on Bilibili, Douyin, Xiaohongshu and Huya, but it attributed this to the game lacking a domestic approval number for imported online games rather than to the flag dispute. Bloomberg reported (as relayed by Wealth of Geeks) that some Chinese players called for a boycott. On Dec 4 MFA spokesperson Guo Jiakun said he was not aware of the discussion and reiterated the one-China principle. As of the reports, Rockstar had not responded."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "环球时报（英文版）",
+          "title": "GTA6 sparks controversy in China over erroneous flag concerning Taiwan region, with players calling for correction",
+          "url": "https://www.globaltimes.cn/page/202612/1375599.shtml",
+          "date": "2026-12-04",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2026年12月4日外交部发言人郭嘉昆主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202612/t20261204_12073436.shtml",
+          "date": "2026-12-04",
+          "tier": "official",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中央社",
+          "title": "GTA 6遊戲場景出現台灣國旗　中國玩家舉報直播審核趨嚴",
+          "url": "https://www.cna.com.tw/news/aopl/202612040258.aspx",
+          "date": "2026-12-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "SBS News",
+          "title": "China Sensitive to Taiwan Flag in Video Game, Claiming It \"Sparks Misunderstandings\"",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008878364",
+          "date": "2026-12-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Forbes（Yahoo 转载）",
+          "title": "A ‘GTA 6’ Auto Shop Is Flying One Flag China's State Media Wants Taken Down",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/gta-6-auto-shop-flying-041839293.html",
+          "date": "2026-12-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Wealth of Geeks（Yahoo 转载，援引彭博社）",
+          "title": "GTA 6 Faces Boycott Calls in China Over a Taiwan Flag Above a Garage",
+          "url": "https://www.yahoo.com/news/world/articles/gta-6-faces-boycott-calls-231233340.html",
+          "date": "2026-12-05",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报（英文版）",
+          "title": "GTA6 livestreams vanish from major Chinese platforms due to lack of domestic approval",
+          "url": "https://www.globaltimes.cn/page/202612/1376226.shtml",
+          "date": "2026-12-14",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "游戏内原始画面没有可打开的官方出处，trigger 环节由媒体报道代替。彭博社原文（403）和明报原文（403）都没能打开，「抵制」只见于 Wealth of Geeks 对彭博社的转述，所以 outcome_tags 填 none。直播受限有两种说法：中央社称因举报而管控趋严，环球时报称因无版号，两者不一致，因此没有标 removed/ban。北京广播电视台账号敦促「纠错」只见于转述，且该台不属中央级，没有列为指称方。",
+      "added": "2026-12-25"
     },
     {
       "id": "2026-10-kylian-mbappe",
@@ -7082,6 +7190,233 @@
       "review_note": "历史回填。首选《天浴》因出处太薄、且属规避审查而非涉华冒犯，改用备选（见报告）。date 取 11 月 11 日外交部发言人朱邦造发表谈话之日（据《人民日报》11 月 12 日刊新华社北京 11 月 11 日电）；wording 照录该谈话原句「美方的所作所为……严重伤害了中国人民的感情」，驻美大使李肇星 11 日与《华盛顿时报》座谈时重复同句。该谈话同时抗议美国能源部长理查森访台并会见李登辉，以及美方「安排克林顿总统、副总统戈尔和国务卿奥尔布赖特会见达赖」；本条按克林顿收录，戈尔、奥尔布赖特、理查森未单列。白宫声明所列在座者为克林顿、戈尔与第一夫人，与新华社所称奥尔布赖特不完全一致，照各自原文记述。11 月 16 日江泽民在吉隆坡会见戈尔时重申对达赖的立场，列为后续。没有道歉、取消等后果，省略 consequences。《人民日报》原文据 rmrb.zhouenlai.info 数据库镜像，未找到人民网或外交部官网公开页；未找到路透、美联社、纽约时报对此次抗议的当时报道（搜索额度用尽，未能继续检索）。"
     },
     {
+      "id": "1998-05-pride-the-fateful-moment",
+      "date": "1998-05-09",
+      "target": {
+        "zh": "电影《自尊：命运的瞬间》（プライド・運命の瞬間，伊藤俊也执导，东映出品）",
+        "en": "Pride: The Fateful Moment (Puraido: Unmei no Shunkan), film directed by Shunya Ito, produced by Toei"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "以甲级战犯东条英机受东京审判为题材的影片，东映称要纠正东条是军国主义侵略者的看法；5 月 23 日在日本公映，被中方指美化东条和侵华历史、否定南京大屠杀。",
+        "en": "A film about Class-A war criminal Hideki Tojo at the Tokyo Trial; Toei said it wanted to correct the view of Tojo as a militarist aggressor. It opened in Japan on May 23; the Chinese side said it glorified Tojo and Japan's aggression against China and denied the Nanjing Massacre."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人朱邦造",
+            "en": "MFA spokesperson Zhu Bangzao"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "感到震惊和愤慨",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "The Seattle Times（美联社）",
+          "title": "Japanese Film Shows Tojo As Hero -- World War Ii Leader Acted In Self-Defense, Movie Studio Claims",
+          "url": "https://archive.seattletimes.com/archive/19980407/2743863/japanese-film-shows-tojo-as-hero----world-war-ii-leader-acted-in-self-defense-movie-studio-claims",
+          "date": "1998-04-07",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社电",
+          "title": "外交部发言人答记者问　中方对日本国内有人制作美化侵略、为二战甲级战犯东条英机歌功颂德的电影感到震惊和愤慨",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-10.htm#1173483",
+          "date": "1998-05-10",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像）",
+          "title": "战犯成“英雄”",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-10.htm#1173486",
+          "date": "1998-05-10",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社电",
+          "title": "日《时报》批判反动电影《自尊》　为战犯翻案是危险信号",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-12.htm#1173793",
+          "date": "1998-05-12",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News（美联社）",
+          "title": "New Movie Makes Tojo A Hero",
+          "url": "https://www.cbsnews.com/news/new-movie-makes-tojo-a-hero",
+          "date": "1998-05-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Inter Press Service",
+          "title": "JAPAN: Tojo, War Criminal, 'Rehabilitated' in New Film",
+          "url": "https://www.ipsnews.net/?p=64527",
+          "date": "1998-05-26",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-25",
+      "review_note": "历史回填。date 取外交部发言人朱邦造 5 月 9 日答记者问之日（据《人民日报》5 月 10 日刊新华社北京 5 月 9 日电）；记者提问中片名作《自尊，生命瞬间》，称该片「美化二战甲级战犯东条英机和日本侵华历史，否定南京大屠杀」，朱邦造答「我们对日本国内有人制作美化侵略、为东条英机歌功颂德的电影感到震惊和愤慨」，没有点名导演或公司。同日《人民日报》刊漫画诗《战犯成“英雄”》。美联社（CBS 转载，5 月 15 日）称「China is outraged by it」，IPS（5 月 26 日）称中国与朝韩谴责该片。影片照常于 5 月 23 日公映，日本工会等呼吁停映未果，无下架、道歉等后果，省略 consequences。trigger 用美联社 4 月 7 日报道代替，未找到影片预告片等原始片段。"
+    },
+    {
+      "id": "1998-05-george-fernandes-china-threat",
+      "date": "1998-05",
+      "target": {
+        "zh": "乔治·费尔南德斯（印度国防部长）",
+        "en": "George Fernandes (Defence Minister of India)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "印度",
+        "en": "India"
+      },
+      "trigger": {
+        "zh": "1998 年 5 月初（5 月 3 日前后）公开称中国是印度的「潜在头号威胁」，并批评中国与巴基斯坦、缅甸的军事关系。",
+        "en": "In early May 1998 (around May 3) he publicly called China India's potential \"threat number one\" and criticised China's military ties with Pakistan and Myanmar."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人朱邦造",
+            "en": "MFA spokesperson Zhu Bangzao"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报（本报评论员）",
+            "en": "People's Daily (commentator)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "印国防部长反华言论",
+      "consequences": {
+        "zh": "据报道，印度总理办公室澄清其言论不代表政府对华政策；印度外交部 5 月 6 日发表声明，称将继续发展对华友好关系。",
+        "en": "According to reports, the Indian Prime Minister's Office clarified that his remarks did not represent the government's China policy; on May 6 India's Ministry of External Affairs issued a statement pledging to continue friendly relations with China."
+      },
+      "topic_tags": [],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Institute of Peace and Conflict Studies (IPCS)",
+          "title": "Recent Statements by Defence Minister George Fernandes",
+          "url": "https://www.ipcs.org/comm_select.php?articleNo=87",
+          "date": "1998-05-11",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "Outlook",
+          "title": "George In The China Shop",
+          "url": "https://www.outlookindia.com/making-a-difference/george-in-the-china-shop-news-205518",
+          "date": "1998-05-09",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像）",
+          "title": "印国防部长反华言论受谴责",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-06.htm#1173125",
+          "date": "1998-05-06",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像）",
+          "title": "印度外交部发言人发表正式声明　印中友好合作进程不变",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-07.htm#1173194",
+          "date": "1998-05-07",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像）",
+          "title": "印舆论突出报道我发言人表态　前总理古杰拉尔批评费尔南德斯",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-07.htm#1173197",
+          "date": "1998-05-07",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像）",
+          "title": "称霸南亚的图谋",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-15.htm#1174157",
+          "date": "1998-05-15",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社电",
+          "title": "究竟是谁在搞威胁？",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1998/05/1998-05-18.htm#1161132",
+          "date": "1998-05-18",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Outlook",
+          "title": "The George Effect And After",
+          "url": "https://www.outlookindia.com/national/the-george-effect-and-after-news-205604",
+          "date": "1998-05-23",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The China Quarterly（John W. Garver，FES 图书馆存档 PDF）",
+          "title": "The Restoration of Sino-Indian Comity following India's Nuclear Tests",
+          "url": "https://library.fes.de/libalt/journals/swetsfulltext/12919246.pdf",
+          "date": "2001",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-25",
+      "review_note": "历史回填。外交部发言人朱邦造的表态未找到中文原文（《人民日报》5 月 6 日外交部答问稿未收此段）；其内容据两处独立出处：Outlook（1998-05-09）称朱邦造指责费尔南德斯「seriously sabotaging」两国改善关系的气氛，并称其言论「absolutely ridiculous and unworthy of refutation」；Garver（《中国季刊》2001，引《北京周报》1998 年 5 月 25–31 日外交部吹风记录）引该发言人称其言论「ridiculous and not worth refuting」、是「a groundless fabrication」，中方「has to express extreme regret and indignation」。英文均为译文，未写入 wording；wording 取《人民日报》自身标题用语「印国防部长反华言论」（5 月 6 日、7 日）。表态具体日期未核实（《人民日报》5 月 7 日称印度各报 5 月 6 日头版报道该表态，应在 5 月 4–5 日），date 写到月。5 月 15 日《人民日报》本报评论员文章称费尔南德斯「胡说中国是印度『潜在的头号威胁』」，并称「印度方面最近的言行极大地伤害了中国人民的感情」（指印度方面整体，含核试验）；5 月 18 日新华社述评称其「公开宣称『中国是印度的头号威胁』」。原话出处：Outlook 称其在 Karan Thapar 电视访谈和 5 月 3 日 Krishna Menon 纪念讲座中表达，原片段未找到，trigger 以 IPCS 1998-05-11 文章代替；各报道对原话是「潜在头号威胁」还是「头号敌人」说法不一。topic_tags 无合适选项，留空；提议新增议题「security/military（安全与军事威胁论）」。未道歉，印度政府澄清列为 consequences。"
+    },
+    {
       "id": "1997-10-seven-years-in-tibet",
       "date": "1997-10-31",
       "target": {
@@ -7219,6 +7554,288 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。〔2026-12-21 补全出处〕找到官方表态：广播电影电视部 1997 年 9 月 29 日的通知（10 月 31 日公开）称三部影片「viciously attack China and hurt Chinese people's feelings」，据《好莱坞报道》英译，未找到中文原文；id 与 date 据此改为 1997-10。对个人的入境禁令从未官方公布，只是「据报道」；拉萨签证黑名单早在影片上映前（1996 年 12 月）就有报道。外交部 1997 年记者会实录网上已无存档。该事件早于 2008 年。〔2026-12-21 用户批准〕"
+    },
+    {
+      "id": "1997-10-red-corner",
+      "date": "1997-10-31",
+      "target": {
+        "zh": "电影《红色角落》（米高梅出品，李察·基尔主演）",
+        "en": "Red Corner (MGM film starring Richard Gere)"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "乔恩·阿夫尼特执导的惊悚片，讲述李察·基尔饰演的美国商人在北京被诬陷谋杀、在中国司法体系中受审；片中加入据称真实的中国处决犯人画面。1997 年 10 月 31 日在美国上映。",
+        "en": "Jon Avnet's thriller follows an American businessman, played by Richard Gere, who is framed for murder in Beijing and tried in the Chinese legal system; the film includes purportedly genuine footage of Chinese prisoners being executed. It opened in the US on Oct 31, 1997."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "广播电影电视部",
+            "en": "Ministry of Radio, Film and Television"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "viciously attack China and hurt Chinese people's feelings",
+      "consequences": {
+        "zh": "广播电影电视部 9 月 29 日的内部通知于 10 月 31 日公开，称《红色角落》《达赖的一生》《西藏七年》三片「恶毒攻击中国、伤害中国人民感情」，暂停与米高梅、迪士尼、哥伦比亚三星的一切业务合作，包括影片进口与合拍。据人权观察大事记，该片在香港也找不到发行商。李察·基尔 2017 年对《好莱坞报道》称，米高梅想与中方达成整体协议，中方表示「如果发行这部片我们就不买」，随后他接到电话被告知「不要做宣传」，片方随即放弃该片；他还称有些电影因中方反对而不能用他。《好莱坞报道》称他已被中国终身禁止入境，官方未公布对其个人的禁令。",
+        "en": "A Sept 29 memo from the Ministry of Radio, Film and Television, made public on Oct 31, said Red Corner, Kundun and Seven Years in Tibet \"viciously attack China and hurt Chinese people's feelings\" and suspended all business cooperation with MGM, Disney and Columbia TriStar, including film imports and co-productions. According to a Human Rights Watch chronology, the film also failed to find a distributor in Hong Kong. Richard Gere told The Hollywood Reporter in 2017 that MGM wanted an overall deal with China, that China told the studio \"If you release this film, we're not buying it\", after which he got calls telling him not to do press and the studio dumped the film; he also said there were films he could not be in because the Chinese would object. The Hollywood Reporter said he had been banned for life from China; no personal ban was officially announced."
+      },
+      "topic_tags": [
+        "human_rights"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "Salon",
+          "title": "\"Red Corner\"",
+          "url": "https://www.salon.com/1997/10/31/red/",
+          "date": "1997-10-31",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "The Spokesman-Review（转载《好莱坞报道》）",
+          "title": "Studios Banned In China",
+          "url": "https://www.spokesman.com/stories/1997/nov/04/studios-banned-in-china",
+          "date": "1997-11-04",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人权观察",
+          "title": "Human Rights Chronology: China, Hong Kong, Tibet (September - December 1997)",
+          "url": "https://www.hrw.org/legacy/campaigns/china-98/chron297.htm",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Hollywood Reporter",
+          "title": "Richard Gere's Studio Exile: Why His Hollywood Career Took an Indie Turn",
+          "url": "https://www.hollywoodreporter.com/features/richard-geres-studio-exile-why-his-hollywood-career-took-an-indie-turn-992258",
+          "date": "2017-04-18",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "南华早报",
+          "title": "Did China ruin actor Richard Gere's career after 1997 film Red Corner?",
+          "url": "https://www.scmp.com/lifestyle/entertainment/article/3194857/did-china-ruin-actor-richard-geres-career-after-1997-film",
+          "date": "2022-10-07",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-25",
+      "review_note": "历史回填。官方表态与已发布的《西藏七年》条目是同一份广播电影电视部通知（9 月 29 日发出、10 月 31 日公开），wording 照录《好莱坞报道》英译（经 Spokesman-Review 转载），《南华早报》2022 年回顾文章引同一句，未找到中文原文；date 取公开日 10 月 31 日（Spokesman-Review 称周五公开，人权观察大事记记为 10 月 31 日），恰与影片美国首映同日。该通知只点名影片和米高梅，没有点名李察·基尔；基尔被「封杀」、片方放弃宣传都是基尔本人 2017 年的说法，终身禁止入境是《好莱坞报道》的表述，均未见官方确认，故 target 以影片为主体。逐日检索《人民日报》1997-11-01 至 11-05 未见相关报道；外交部 1997 年记者会实录网上无存档。原始预告片未在 YouTube 找到，trigger 用 Salon 首映日影评。topic_tags 取 human_rights（影片内容是中国司法与处决）。"
+    },
+    {
+      "id": "1997-08-seiroku-kajiyama-taiwan-strait",
+      "date": "1997-08-18",
+      "target": {
+        "zh": "梶山静六（日本内阁官房长官）",
+        "en": "Seiroku Kajiyama (Chief Cabinet Secretary of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "8 月 17 日在朝日电视台节目中谈及修订日美防卫合作指针时称，所谓「周边地区」的日美安全合作范围「理所当然包括台湾海峡」；8 月 19 日在例行记者会上重申，称菲律宾以北地区包括台湾和朝鲜半岛是共同理解。",
+        "en": "On an Asahi TV programme on Aug 17, discussing the revision of the US-Japan defence cooperation guidelines, he said the scope of US-Japan security cooperation in \"areas surrounding Japan\" naturally included the Taiwan Strait; at a regular news conference on Aug 19 he repeated the position, saying it was common understanding that areas north of the Philippines include Taiwan and the Korean Peninsula."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人沈国放",
+            "en": "MFA spokesperson Shen Guofang"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《人民日报》/ 新华社",
+            "en": "People's Daily / Xinhua"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "这是对中国内政的严重干涉",
+      "consequences": {
+        "zh": "《人民日报》以「口吐狂言」为题报道，此后连续刊发新华社稿和泰国、菲律宾华文报纸社论，称其言论为「谬论」。8 月 19 日、20 日外交部发言人沈国放两度表态，要求日本政府「作出明确澄清」，并对日本外务省事务次官柳井俊二等官员公开支持梶山表示「极为遗憾」。梶山未收回言论；首相桥本龙太郎 8 月 28 日访华前演讲称日本不支持台湾独立、坚持「一个中国」立场。未见针对梶山本人的处罚性后果。",
+        "en": "People's Daily headlined its report \"Japanese Chief Cabinet Secretary Spouts Wild Talk\" and went on to run Xinhua reports and editorials from Chinese-language papers in Thailand and the Philippines calling the remarks a fallacy. MFA spokesperson Shen Guofang spoke on Aug 19 and Aug 20, demanding that the Japanese government clarify and expressing \"great regret\" that officials including Vice Foreign Minister Shunji Yanai publicly backed Kajiyama. Kajiyama did not retract; ahead of his China visit, Prime Minister Ryutaro Hashimoto said in an Aug 28 speech that Japan did not support Taiwan independence and adhered to its one-China position. No punitive consequence against Kajiyama personally was found."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "The Japan Times",
+          "title": "Taiwan part of review, Kajiyama repeats",
+          "url": "https://www.japantimes.co.jp/news/1997/08/19/national/taiwan-part-of-review-kajiyama-repeats/",
+          "date": "1997-08-19",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版），本报东京 8 月 18 日电",
+          "title": "日本内阁官房长官口吐狂言声称日美防卫范围包括台湾",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/08/1997-08-19.htm#1141230",
+          "date": "1997-08-19",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第4版），新华社北京 8 月 19 日电",
+          "title": "外交部发言人答记者问指出日本政府应澄清梶山静六言论",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/08/1997-08-20.htm#1141310",
+          "date": "1997-08-20",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第4版），新华社北京 8 月 20 日电",
+          "title": "就日本政府有关官员公开支持梶山静六言论一事外交部发言人答记者问",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/08/1997-08-21.htm#1141597",
+          "date": "1997-08-21",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版），新华社东京 8 月 19 日电等",
+          "title": "梶山坚持日美防务范围包括台湾泰菲舆论谴责日本威胁中国主权",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/08/1997-08-21.htm#1141612",
+          "date": "1997-08-21",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版），本报东京 8 月 28 日电",
+          "title": "桥本发表演讲表示日本坚持“一个中国”立场提出对华外交四原则",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/08/1997-08-29.htm#1142725",
+          "date": "1997-08-29",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-25",
+      "review_note": "历史回填。date 取 8 月 18 日：《人民日报》「本报东京 8 月 18 日电」点名批评（8 月 19 日见报），《日本时报》亦称新华社 8 月 18 日批评梶山电视讲话威胁中国主权与安全；外交部发言人沈国放首次表态在 8 月 19 日。wording 照录沈国放 8 月 20 日答新华社记者问原句「这是对中国内政的严重干涉」；8 月 19 日表态用语为「表示严重关切，要求日本政府对此作出明确澄清」。8 月 17 日节目原始录像未找到，原话据外交部答问中记者提问的转述及《日本时报》报道。《人民日报》部分稿件把姓名排作「山静六」，系「梶」字缺字。外交部当时记者会实录网上未找到，表态据新华社稿。"
+    },
+    {
+      "id": "1997-05-shingo-nishimura-diaoyu-landing",
+      "date": "1997-05-06",
+      "target": {
+        "zh": "西村真悟（日本众议院议员，新进党）",
+        "en": "Shingo Nishimura (Member of Japan's House of Representatives, New Frontier Party)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "1997 年 5 月 6 日清晨，西村真悟与石垣市议员仲间均等共 4 人登上钓鱼岛（日本称尖阁诸岛鱼钓岛），据《人民日报》报道在岛上插日本国旗、举行「慰灵式」；西村发表声明称此行是为视察岛上现状及周边警备状况，并称国会议员视察日本领土是理所当然的。",
+        "en": "Early on May 6, 1997, Shingo Nishimura and three others, including Ishigaki city assemblyman Hitoshi Nakama, landed on Diaoyu (Uotsuri) Island in the Senkaku/Diaoyu chain; according to People's Daily they planted a Japanese flag and held a memorial ceremony. Nishimura said in a statement the group went to see the state of affairs on the islands and the security conditions around them, and that it was natural for a Diet member to inspect Japanese territory."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人（据《爱尔兰时报》为沈国放）",
+            "en": "MFA spokesperson (Shen Guofang, according to The Irish Times)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部副部长唐家璇",
+            "en": "Vice Foreign Minister Tang Jiaxuan"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社 / 《人民日报》",
+            "en": "Xinhua / People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "强烈愤慨和抗议",
+      "consequences": {
+        "zh": "外交部副部长唐家璇当天紧急召见日本驻华大使，要求日本政府「惩处肇事者」。日本首相桥本龙太郎、官房长官梶山静六、外相池田行彦均对登岛表示不满或「遗憾」；据《人民日报》，梶山 5 月 7 日称登岛触犯「轻度犯罪法」，有关部门将对西村进行讯问。香港保钓团体到日本领事馆示威，并宣布 5 月 18 日再度出海。未核实西村最终是否受到处罚。",
+        "en": "Vice Foreign Minister Tang Jiaxuan summoned the Japanese ambassador the same day and demanded that Tokyo punish those responsible. Prime Minister Ryutaro Hashimoto, Chief Cabinet Secretary Seiroku Kajiyama and Foreign Minister Yukihiko Ikeda all expressed displeasure or \"regret\"; according to People's Daily, on May 7 Kajiyama said the landing violated the Minor Offenses Law and that authorities would question Nishimura. Hong Kong Diaoyu activists protested at the Japanese consulate and announced a new voyage for May 18. Whether Nishimura was ultimately penalized was not verified."
+      },
+      "topic_tags": [
+        "map"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "The Japan Times",
+          "title": "Politician joins activists in landing on Senkaku Islands",
+          "url": "https://www.japantimes.co.jp/news/1997/05/06/national/politician-joins-activists-in-landing-on-senkaku-islands/",
+          "date": "1997-05-06",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第4版），新华社北京 5 月 6 日电",
+          "title": "日本国会议员非法登上钓鱼岛中国对此表示强烈愤慨和抗议",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/05/1997-05-07.htm#1130075",
+          "date": "1997-05-07",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版），本报东京 5 月 6 日电",
+          "title": "日国会议员非法登上钓鱼岛日政府官员就此发评论",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/05/1997-05-07.htm#1124179",
+          "date": "1997-05-07",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Irish Times",
+          "title": "Maverick's island landing reignites old controversy",
+          "url": "https://www.irishtimes.com/news/maverick-s-island-landing-reignites-old-controversy-1.69774",
+          "date": "1997-05-07",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第6版），本报东京 5 月 7 日电",
+          "title": "日舆论批评西村破坏日中关系大局",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1997/05/1997-05-08.htm#1124257",
+          "date": "1997-05-08",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-25",
+      "review_note": "历史回填。外交部发言人谈话见新华社北京 5 月 6 日电（刊于 5 月 7 日《人民日报》第 4 版，经 rmrb.zhouenlai.info 镜像打开），点名「身为日本国会议员的西村真悟」，wording 照录其中「强烈愤慨和抗议」；新华社稿未写发言人姓名，《爱尔兰时报》称在北京记者会上发言的是沈国放（英文转述为「a serious violation of China's territorial sovereignty」）。外交部当日记者会中文实录未找到。登岛时间《人民日报》写上午 8 时许，《日本时报》引海上保安厅称约 8 时 30 分。《爱尔兰时报》称石原慎太郎在西村一行中，其他出处未提及，未采用。未找到西村登岛的原始影像或声明原文。topic_tags 按已发布的池田行彦条目先例取 map（钓鱼岛主权）。"
     },
     {
       "id": "1997-03-the-coming-conflict-with-china",
