@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "schema_version": 1
   },
   "cases": [
@@ -197,10 +197,184 @@
           "date": "2026-12-21",
           "role": "report",
           "format": "article"
+        },
+        {
+          "publisher": "中央社",
+          "title": "沙丘3中國宣傳接連喊卡　央視原定週末重播前作也遭撤換",
+          "url": "https://www.cna.com.tw/news/acn/202612230359.aspx",
+          "date": "2026-12-23",
+          "role": "response",
+          "format": "article"
         }
       ],
       "added": "2026-12-21",
-      "review_note": "是否属收录范围存疑：后果（点映、首映取消）明确，但截至目前未找到任何官方、官媒或网民使用「辱华」「伤害中国人民感情」等说法的可核查出处，报道只称「触及红线」；监管部门下令取消仅为《好莱坞报道》匿名消息，BBC 未能证实。网传发行商传奇东方致歉信真实性未证实（BBC 已撤回相关内容）。建议观察后续是否有官媒表态或 12 月 31 日能否上映，再决定是否收录。〔2026-12-21 补全出处〕找到《W》杂志原始采访（12 月 10 日刊出，非 11 日）和《环球时报》报道与社评：社评称其「stepped directly onto China's political red line」，并呼吁好莱坞「respect the feelings of the Chinese people」，故级别由官方（匿名）改为官媒，date 改为《环球时报》首篇报道日。仍未找到「辱华」「伤害中国人民感情」原话，也未找到外交部表态；监管部门下令一说仍只有匿名消息；未找到相关视频。〔2026-12-21 用户批准〕"
+      "review_note": "是否属收录范围存疑：后果（点映、首映取消）明确，但截至目前未找到任何官方、官媒或网民使用「辱华」「伤害中国人民感情」等说法的可核查出处，报道只称「触及红线」；监管部门下令取消仅为《好莱坞报道》匿名消息，BBC 未能证实。网传发行商传奇东方致歉信真实性未证实（BBC 已撤回相关内容）。建议观察后续是否有官媒表态或 12 月 31 日能否上映，再决定是否收录。〔2026-12-21 补全出处〕找到《W》杂志原始采访（12 月 10 日刊出，非 11 日）和《环球时报》报道与社评：社评称其「stepped directly onto China's political red line」，并呼吁好莱坞「respect the feelings of the Chinese people」，故级别由官方（匿名）改为官媒，date 改为《环球时报》首篇报道日。仍未找到「辱华」「伤害中国人民感情」原话，也未找到外交部表态；监管部门下令一说仍只有匿名消息；未找到相关视频。〔2026-12-21 用户批准〕",
+      "updated": "2026-12-26",
+      "update_note": {
+        "zh": "据中央社 12 月 23 日报道（引新加坡《联合早报》），央视电影频道原定 12 月 26、27 日重播《沙丘》《沙丘：第二部》，节目在媒体报道后被撤换为法国电影《尼基塔》；截至该日猫眼上《沙丘3》12 月 31 日起的场次仍在售。",
+        "en": "According to CNA on Dec 23 (citing Singapore's Lianhe Zaobao), CCTV's movie channel had planned to rebroadcast Dune and Dune: Part Two on Dec 26–27 but replaced them with the French film Nikita after media reports; as of that day Maoyan still listed Dune: Part Three screenings from Dec 31."
+      }
+    },
+    {
+      "id": "2026-12-azealia-banks",
+      "date": "2026-12-09",
+      "target": {
+        "zh": "阿泽莉亚·班克斯（Azealia Banks，美国说唱歌手）",
+        "en": "Azealia Banks (American rapper)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "12月8日在 X 上发文称纽约地铁遇袭身亡的中国厨师梁杰财为「非法中国劳工」并暗示其吸毒，被指含有针对中国人的歧视性内容",
+        "en": "On 8 December she posted on X calling Jacky Liang (Liang Jiecai), a Chinese chef who died after a New York subway attack, one of \"those illegal Chinese laborers\" and suggesting drug use; the posts were described as containing discriminatory content about Chinese people"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "racial stereotypes about Chinese restaurant workers",
+      "consequences": {
+        "zh": "12月9日QQ音乐、网易云音乐、酷狗音乐下架或屏蔽其歌手主页及作品，网易云音乐官方账号发文「不能接受，不可原谅，不可饶恕」，QQ音乐发文「坚守正义」；原定12月14日纽约 Sony Hall 演出被取消（据报道在纽约民选官员施压后）；12月16日她在 X 上就「说了刻薄的话、不够体谅」致歉",
+        "en": "On 9 December QQ Music, NetEase Cloud Music and KuGou Music removed or blocked her artist page and songs; NetEase Cloud Music's official account posted \"unacceptable, unforgivable\" and QQ Music posted \"stand firm for justice\"; her 14 December Sony Hall show in New York was cancelled (reportedly after pressure from New York officials); on 16 December she apologised on X for \"saying mean things\" and \"being insensitive\""
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "removed",
+        "cancelled",
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "Global Times",
+          "title": "American rapper faces online backlash over baseless claims about slain Chinese chef",
+          "url": "https://www.globaltimes.cn/page/202612/1375926.shtml",
+          "date": "2026-12-09",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "腾讯新闻（文娱没有圈）",
+          "title": "QQ音乐等平台屏蔽污蔑梁杰财的美国黑人歌手，网友纷纷点赞",
+          "url": "https://news.qq.com/rain/a/20261209A0CRKE00",
+          "date": "2026-12-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪新闻",
+          "title": "从热搜到“无结果”，音乐平台下架了这位争议歌手的作品|阿泽莉亚·班克斯|梁杰财|QQ 音乐|网易云音乐_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5374241554829066.html",
+          "date": "2026-12-09",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "International Business Times UK",
+          "title": "Rapper Azealia Banks' Music Pulled From Streaming Platforms in China After Racist Tirade About Murdered Chef Jacky Liang",
+          "url": "https://www.ibtimes.co.uk/azealia-banks-removed-china-streaming-platforms-1837910",
+          "date": "2026-12-10",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "NewsNation（mypanhandle.com 转载）",
+          "title": "Chinese streaming services ban rapper Azealia Banks' music after Jacky Liang rant",
+          "url": "https://www.mypanhandle.com/news/chinese-streaming-services-ban-rapper-azealia-banks-music-after-jacky-liang-rant/amp/",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "International Business Times UK",
+          "title": "Azealia Banks Accused of 'Damage Control' After Apology for 'Mean' Remarks About Slain Chef Jacky Liang",
+          "url": "https://www.ibtimes.co.uk/azealia-banks-apologises-jacky-liang-remarks-1839139",
+          "date": "2026-12-16",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】(1) 范围：被指称言论是针对一名在美遇害中国公民的种族歧视性言论，反弹在美国本土（纽约民选官员、美国网友）同样强烈，Sony Hall 演出取消主要由美方压力推动，并非中国官方动员；中国侧为商业音乐平台下架+网民抵制+环球时报报道，是否属于本档案「官方或官方默许下煽动民族主义」的实质范围需人工判断（按规则「种族歧视+下架」字面上符合）。(2) 环球时报原文以报道网民反弹为主，自身用语为 baseless/unsupported、称其帖子结合了「racial stereotypes about Chinese restaurant workers」，wording 照录该原文短语；是否把环球时报算作指称方请复核，否则 tier 应降为 online。(3) 12月16日的道歉是在 X 上回复他人帖子，未明确向中国或中国网友道歉；outcome_tags 中 apology 与 cancelled 是否保留请复核。(4) 缺 trigger 原帖（X 帖子未打开），其原话「illegal Chinese laborers」等据环球时报、NewsNation、IBTimes 转引；各报道对发帖日期写 12月7日或8日不一，取多数中文报道的 12月8日；date 取平台下架与环球时报报道的 12月9日。(5) 本事件发生于检索窗口（12/14–12/21）前一周，但道歉（12/16）在窗口内。(6) 涉及遇害者为普通个人，条目中未写其家属等私人信息。〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "2026-12-chou-tzuyu-kaohsiung",
+      "date": "2026-12-05",
+      "target": {
+        "zh": "周子瑜（TWICE 成员）",
+        "en": "Chou Tzuyu (TWICE member)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "12 月 5 日在高雄主持第 11 届亚洲艺人大奖（AAA）时，以中文说「我们再度来到了高雄国家体育场」，并在韩语串场中提到「台湾」。",
+        "en": "Hosting the 11th Asia Artist Awards in Kaohsiung on Dec 5, she said in Chinese \"we're back at Kaohsiung National Stadium\" and mentioned \"Taiwan\" while hosting in Korean."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国大陆网民",
+            "en": "Mainland Chinese internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "好了傷疤忘了疼",
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "镜周刊 Mirror Media",
+          "title": "6名中國籍偶像缺席AAA！子瑜霸氣念出「高雄國家體育場」　小粉紅扯10年前道歉影片…台粉挺到底",
+          "url": "https://www.mirrormedia.mg/external/mirrordaily_102257",
+          "date": "2026-12-05",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "联合新闻网 udnSTYLE",
+          "title": "小粉紅又心碎跳腳！周子瑜AAA主持首秀「大方念出2字中文」惹怒陸網翻10年前舊帳 台粉一面倒挺到底",
+          "url": "https://style.udn.com/style/story/8065/9922814",
+          "date": "2026-12-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "三立新闻网",
+          "title": "周子瑜遭陸網出征JYP還差別對待！恩師心疼聲援：妳永遠是最棒的 | 娛樂星聞",
+          "url": "https://star.setn.com/news/1950563",
+          "date": "2026-12-06",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】①事件在 12 月 5 日，早于本次 7 天检索窗口，是检索中顺带发现、未见已收录；②只有台湾媒体报道网民反应，三立称话题短暂上微博热搜，未见大陆官媒、官方或国际可信媒体报道；「台独」指控只见 X 账号帖文搜索摘要（未打开），已打开报道中网民原话只有「好了傷疤忘了疼」；③后果不明：有报道提到 6 名中国籍偶像缺席颁奖礼、她次日「未登舞台」，但均未说明与此有关，未写入 consequences；④未找到颁奖礼原视频链接（trigger 缺失）；民视新闻页面打开返回 403。〔2026-12-26 用户批准〕"
     },
     {
       "id": "2026-12-grand-theft-auto-vi",
@@ -309,6 +483,150 @@
       ],
       "review_note": "游戏内原始画面没有可打开的官方出处，trigger 环节由媒体报道代替。彭博社原文（403）和明报原文（403）都没能打开，「抵制」只见于 Wealth of Geeks 对彭博社的转述，所以 outcome_tags 填 none。直播受限有两种说法：中央社称因举报而管控趋严，环球时报称因无版号，两者不一致，因此没有标 removed/ban。北京广播电视台账号敦促「纠错」只见于转述，且该台不属中央级，没有列为指称方。",
       "added": "2026-12-25"
+    },
+    {
+      "id": "2026-12-eileen-gu",
+      "date": "2026-12",
+      "target": {
+        "zh": "谷爱凌（自由式滑雪运动员）",
+        "en": "Eileen Gu (freestyle skier)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国出生，代表中国参赛",
+        "en": "US-born; competes for China"
+      },
+      "trigger": {
+        "zh": "华人厨师梁杰财 11 月 25 日在纽约地铁站遇袭、12 月 4 日身亡后，她被指迟迟未表态并继续发时尚内容；12 月 8 日发文悼念并捐款 111,111 美元，又在社交媒体上称部分质疑者「霸凌」「骚扰」。",
+        "en": "After Chinese chef Jacky Liang was assaulted at a New York subway station on Nov 25 and died on Dec 4, she was criticised for staying silent while posting fashion content; on Dec 8 she posted a statement of condolence and donated $111,111, and called some critics' behaviour bullying and harassment."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "微博等中国社交媒体网民",
+            "en": "Chinese social media users (Weibo etc.)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "换人",
+      "consequences": {
+        "zh": "网民涌入安踏、波司登等代言品牌评论区要求「换人」并呼吁抵制；12 月 11 日波司登天猫、抖音旗舰店撤下她的宣传封面，搜索「谷爱凌同款」不再显示商品；据腾讯新闻，12 月 13 日安踏天猫旗舰店相关宣传物料与商品链接也已撤下，安踏方面则称商品「缺货」而非下架。截至 12 月 19 日两家均未宣布解约。",
+        "en": "Users flooded the comment sections of brands she endorses, such as Anta and Bosideng, demanding she be replaced and calling for boycotts. On Dec 11 Bosideng removed her promotional images from its Tmall and Douyin flagship stores; according to Tencent News, Anta's Tmall store had also removed related materials and product links by Dec 13, while Anta said the products were out of stock rather than removed. As of Dec 19 neither brand had announced ending its deal with her."
+      },
+      "topic_tags": [],
+      "outcome_tags": [
+        "boycott",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "腾讯新闻",
+          "title": "波司登撤下谷爱凌宣传物料 多个品牌被网友要求“换人”",
+          "url": "https://news.qq.com/rain/a/20261211A0EVD500",
+          "date": "2026-12-11",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "腾讯新闻",
+          "title": "安踏下架谷爱凌相关宣传物料 这个品牌她年代言费约1000万人民币",
+          "url": "https://news.qq.com/rain/a/20261213A07IGU00",
+          "date": "2026-12-13",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "VnExpress International",
+          "title": "'Snow Princess' Eileen Gu faces boycott calls in China",
+          "url": "https://e.vnexpress.net/news/life/celebrities/snow-princess-eileen-gu-faces-boycott-calls-in-china-5158152.html",
+          "date": "2026-12-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Star（转载 VnExpress/越南新闻）",
+          "title": "'It was a poor response': Olympic star and 'Snow Princess' Eileen Gu faces boycott calls in China",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/039it-was-a-poor-response039-olympic-star-and-039snow-princess-eileen-gu-faces-boycott-calls-in-china",
+          "date": "2026-12-21",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "International Business Times (Australia)",
+          "title": "Eileen Gu Faces Backlash in China Over Delayed Jacky Liang Response as Bosideng Reportedly Pulls Her Promos",
+          "url": "https://www.ibtimes.com.au/eileen-gu-backlash-jacky-liang-death-1881059",
+          "date": "2026-12-19",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】①是否属于收录范围存疑：网民指责的是她对华人遇害「表态迟、态度差」，未见把她定性为冒犯中国或中国人、辱华、伤害中国人民感情的说法，也未见官方或官媒表态；②她代表中国参赛，是否算「中国大陆以外的公众人物」需判断（报道只称其生于旧金山，未说明国籍）；③目前品牌只是撤下宣传物料，未解约，安踏称「缺货」，outcome 记 removed/boycott 请复核；④date 拿不准：据腾讯新闻，约 12 月 7 日起网民到其账号留言，12 月 8–11 日涌入品牌评论区，12 月 11 日波司登撤物料，故只写到月；⑤未打开她本人 12 月 8 日声明及 Instagram 回应原帖（trigger 缺失），观察者网报道打开为空页未采用；⑥topic_tags 无合适标签，建议新增议题（如「海外华人 / 华裔受害事件」）；⑦与审核中的 2026-12-azealia-banks（梁杰财言论）同属一事件链。wording「换人」取自腾讯新闻转述的网民留言。另据 IBTimes 澳洲版 12 月 19 日报道（已补入出处）。〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "2026-12-jk-rowling",
+      "date": "2026-12",
+      "target": {
+        "zh": "J.K. 罗琳（英国作家，《哈利·波特》作者）",
+        "en": "J.K. Rowling (British author of Harry Potter)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "英国",
+        "en": "United Kingdom"
+      },
+      "trigger": {
+        "zh": "在 X 上转发伊朗裔记者、女权活动人士马西·阿里内贾德 12 月 1 日的帖文，该帖质问女权运动在中国维吾尔族女性遭大规模拘留和监控时身在何处。",
+        "en": "She reposted on X a Dec 1 post by journalist and women's rights activist Masih Alinejad asking where the feminist movement was while Uyghur women in China face mass detention and surveillance."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "JK羅琳何時能學會閉嘴",
+      "topic_tags": [
+        "xinjiang",
+        "human_rights"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "自由时报",
+          "title": "《沙丘3》剛出事！《哈利波特》JK羅琳又談新疆 中國影迷崩潰：別兩部都沒得看",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678582",
+          "date": "2026-12-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "TVBS 新闻网",
+          "title": "《沙丘3》才出事換《哈利波特》！JK羅琳談新疆婦女 「影集首播恐生變」陸影迷崩潰",
+          "url": "https://news.tvbs.com.tw/entertainment/movies/4068079",
+          "date": "2026-12-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪新闻（微博用户帖）",
+          "title": "罗琳也塌房了？这篇关于新疆女性的推文被屏蔽了",
+          "url": "https://www.sina.cn/news/detail/5378155194089473.html",
+          "date": "2026-12-20",
+          "role": "accusation",
+          "format": "post"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】①是否属于范围存疑：已打开的报道只见网民抱怨（「JK羅琳何時能學會閉嘴」「別搞到兩大作品都沒得看」），担心腾讯视频 12 月 25 日独播的 HBO《哈利·波特》剧集受影响，未见官方、官媒表态，也未见「辱华」等定性；「被指辱华」的说法仅见 X 账号「李老师不是你老师」帖文（搜索摘要，未打开），不是可信媒体；②报道均为台湾媒体，未见大陆或国际可信媒体报道；③转发日期不明：李老师帖称 12 月 2 日，其他摘要有 12 月 6 日之说，自由时报只说原帖为 12 月 1 日发布，故 date 只写到月；④新浪页标题称推文「被屏蔽」，但未说明平台和主体，未写入后果；⑤未打开罗琳转发原帖（trigger 缺失）。建议观察 12 月 25 日剧集能否如期在腾讯视频上线再定。〔2026-12-26 用户批准〕"
     },
     {
       "id": "2026-10-kylian-mbappe",
@@ -461,6 +779,469 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取 10 月 27 日外交部例行记者会：这是最权威的表态，与品牌解约、总台停播、本人道歉同日；网民批评始于片段在周末（10 月 25–26 日）广泛流传之时。id 月份用 10 月：片段 4 月录制，但到 10 月才公开发布，被指称的言行以公开之时计，请复核。wording 出自郭嘉昆答问原句「伤害中国人民感情的言行自然会遭到中国社会各界的共同抵制」，节录前半句。原始言行缺失：The Bridge 的原片段已下架，未找到可靠转载，片段内容据半岛电视台（路透、法新社稿）和环球时报转述。姆巴佩道歉声明的 X 原帖链接未找到，声明中文全文据中国青年报（光明网转载）。总台停播西甲的原始声明未找到，据环球时报（称系总台所说）、自由时报及半岛电视台引澎湃新闻报道；关于停播起始日，部分报道称自 10 月 26 日起，未核实。10 月 28 日外交部「我们重视当事人作出的道歉」据半岛电视台（法新社稿），当天外交部实录页面打开时显示系统维护。中国足协向皇马交涉据环球时报；网传皇马致歉函（总台确认收到）只见于搜索摘要，未打开出处，没有写入。中国足协是否算 official 拿不准，未列入 accusers，只写进 consequences。其他候选：张本智和参拜东乡神社实为 2024 年 8 月旧事，2026 年只是被学习时报、中国军网再次点名；ZDF 主持人为安德烈娅·基韦尔（2026-07-12《ZDF 电视花园》），未见中方官方或网民动员的报道；《穿普拉达的女王2》未核实。"
+    },
+    {
+      "id": "2026-10-vivant-season-2",
+      "date": "2026-10-25",
+      "target": {
+        "zh": "日剧《VIVANT》第二季（TBS 电视台）",
+        "en": "Japanese TV drama VIVANT Season 2 (TBS)"
+      },
+      "target_type": "tv",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "第二季中设定一个与中国相关的秘密组织，出现中国情报人员对日本自卫队情报人员切指、刺穿腹部等拷问情节，被指把侵华日军酷刑安到中国人身上、歪曲历史、美化自卫队海外行动",
+        "en": "Season 2 features a China-linked secret organisation whose intelligence operatives torture Japanese SDF intelligence agents, including cutting off fingers and stabbing the abdomen; it was accused of projecting the Imperial Japanese Army's wartime torture onto Chinese characters, distorting history and glorifying the SDF's overseas operations"
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人郭嘉昆",
+            "en": "Foreign Ministry spokesperson Guo Jiakun"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "央视新闻",
+            "en": "CCTV News"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "通过文化产品丑化、抹黑中国",
+      "consequences": {
+        "zh": "与该剧推出联名商品的三丽鸥，10月28日晚由三丽鸥（上海）及官方微博致歉，10月29日日本官网发文致歉，称联名内容「包含与三丽鸥集团企业理念不符的表达」，终止联名及所有后续项目和宣传活动；据《环球时报》引述消息人士，2023年的联名商品也已下架",
+        "en": "Sanrio, which had co-branded merchandise with the show, apologised on the evening of 28 October via Sanrio (Shanghai) and its Weibo account and on 29 October on its Japanese website, saying the collaboration \"contains expressions inconsistent with the corporate philosophy of the Sanrio Group\" and ending it along with all follow-up projects and promotions; Global Times, citing a source, reported that products from the 2023 collaboration were also pulled"
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "cancelled",
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "Asia News Network（转载《读卖新闻》）",
+          "title": "China lashes out at hit Japanese TV show ‘Vivant’",
+          "url": "https://asianews.network/china-lashes-out-at-hit-japanese-tv-show-vivant/",
+          "date": "2026-10-29",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "光明网（转载央视新闻）",
+          "title": "刻意抹黑中国！把侵华日军酷刑安到中国人身上，日剧《Vivant》究竟有多离谱？",
+          "url": "https://m.gmw.cn/2026-10/25/content_1304579073.htm",
+          "date": "2026-10-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Netizens condemn Japanese drama for projecting Japan's wartime atrocities onto Chinese characters",
+          "url": "https://www.globaltimes.cn/page/202610/1372903.shtml",
+          "date": "2026-10-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2026年10月29日外交部发言人郭嘉昆主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202610/t20261029_12049355.shtml",
+          "date": "2026-10-29",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "光明网（转载人民日报客户端）",
+          "title": "外交部：日本国内始终存在一股势力 企图通过文化产品丑化抹黑中国",
+          "url": "https://m.gmw.cn/2026-10/29/content_1304580737.htm",
+          "date": "2026-10-29",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "光明网（转载中国新闻网）",
+          "title": "三丽鸥日本官网发文致歉：终止与日剧《VIVANT》联名",
+          "url": "https://m.gmw.cn/2026-10/29/content_1304580699.htm",
+          "date": "2026-10-29",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Exclusive: Sanrio says its Japanese spy drama tie-up involved only Season 1 characters, was unaware of China-smearing plots and vows to tighten review procedures - Global Times",
+          "url": "https://www.globaltimes.cn/page/202610/1373215.shtml",
+          "date": "2026-10-29",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Sanrio apologizes over Japanese drama’s historical distortion controversy as Chinese netizens demand overseas statement; backlash persists over national ‘red lines’",
+          "url": "https://www.globaltimes.cn/page/202610/1373192.shtml",
+          "date": "2026-10-29",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "公视新闻网",
+          "title": "日劇VIVANT第2季內容遭控辱華 三麗鷗停止聯名商品合作",
+          "url": "https://news.pts.org.tw/article/834528",
+          "date": "2026-11-05",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "CGTN",
+          "title": "VIVANT's torture scenes distort Japan's aggression history",
+          "url": "https://news.cgtn.com/news/2026-10-29/VIVANT-s-torture-scenes-distort-Japan-s-aggression-history-1RDGbvAt04g/p.html",
+          "date": "2026-10-29",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "收录依据：10月25日央视新闻点名批评「刻意抹黑中国」，同日《环球时报》报道网民谴责并称话题上热搜；10月29日外交部发言人郭嘉昆在例行记者会上称该剧暴露日本国内一股势力「企图通过文化产品丑化、抹黑中国，散播仇华情绪」（外交部实录与人民日报报道均未点出剧名，但问题明确指三丽鸥取消合作的日本谍战剧，与三丽鸥声明对应）；后果为联名方三丽鸥致歉并终止合作。日期取央视首次指称之日。缺：未找到剧集原片段，trigger 以《读卖新闻》（经 ANN 转载）报道代替，该报道称拷问情节出自10月4日一集；第二季首播日期未在已打开页面中核实；TBS 未见回应；联名方三丽鸥的道歉不是剧方本人道歉；2023年商品下架仅见环球时报引述匿名消息。高市早苗10月14日在众院预算委员会称想在年末年初补看此剧，中方批评其为该剧背书。另有报道提及国防部表态，但未找到原文，未采用。",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "2026-09-wego-my-hero-academia-collab",
+      "date": "2026-09-11",
+      "target": {
+        "zh": "WEGO × 《我的英雄学院》联名企划（日本服饰品牌 WEGO 与日本动画《我的英雄学院》）",
+        "en": "WEGO × My Hero Academia collaboration (Japanese fashion brand WEGO and the Japanese anime My Hero Academia)"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "WEGO 宣布与动画《我的英雄学院》推出联名服饰周边，定于9月18日（九一八事变纪念日）在日本门店及网店发售；该作此前因反派角色名「志贺丸太」被指影射731部队而在中国受争议",
+        "en": "WEGO announced a line of My Hero Academia collaboration apparel and goods to go on sale in Japanese stores and online on 18 September, the anniversary of the Mukden Incident; the anime had earlier been controversial in China over a villain named \"Maruta Shiga\", seen as alluding to Unit 731"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "北京日报客户端",
+            "en": "Beijing Daily client"
+          },
+          "tier": "online"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "这是赤裸裸的挑衅",
+      "consequences": {
+        "zh": "WEGO 先在海外账号删除联名宣传帖；9月11日深夜其上海分公司上海葳果商贸有限公司发表道歉，称日本母公司「未能进行充分的慎重确认」「深表歉意」，并称联名已正式终止、宣传资讯已全面删除；9月12日 WEGO 日本官网及 X 宣布「诸事情」中止联名商品发售",
+        "en": "WEGO first deleted the collaboration post from its overseas account; late on 11 September its Shanghai subsidiary issued an apology saying the Japanese parent had failed to vet the plan adequately and expressing deep regret, and said the collaboration had been formally terminated and promotional material removed; on 12 September WEGO Japan announced on its website and X that sales were called off \"for various reasons\""
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "cancelled",
+        "apology",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "Global Times",
+          "title": "Japanese fashion brand WEGO faces backlash for anime collaboration widely seen as associated with Japan's invasion of China",
+          "url": "https://www.globaltimes.cn/page/202609/1370337.shtml",
+          "date": "2026-09-11",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "北京日报客户端（京报网）",
+          "title": "选在“918”跟辱华动漫搞联名，这是赤裸裸的挑衅",
+          "url": "https://news.bjd.com.cn/2026/09/11/11955144.shtml",
+          "date": "2026-09-11",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "经济日报（联合新闻网，中央社电）",
+          "title": "WEGO聯名日本動畫「我英」惹議　中國分公司發表道歉聲明",
+          "url": "https://money.udn.com/money/story/5603/9750231",
+          "date": "2026-09-12",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "All About ニュース",
+          "title": "「本気で言ってます？」WEGO、『ヒロアカ』コラボ中止発表に「バカにしてんの？」「情けなさすぎる」の声",
+          "url": "https://news.allabout.co.jp/articles/o/128786/",
+          "date": "2026-09-12",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "review_note": "品牌行为，但由与动漫作品《我的英雄学院》的联名营销引发，按广告营销收录。《环球时报》报道以网民批评为主（网民称其对军国主义历史「insensitivity」、呼吁抵制），标题框定其「widely seen as associated with Japan's invasion of China」；wording 取自北京日报客户端评论标题（北京日报为市级党报，非中央级，tier 暂记 online，请复核）。日期取官媒报道日9月11日（《环球时报》称争议于9月10日发酵）。未直接打开 WEGO 官方 X 帖与上海分公司声明原件，声明措辞据中央社/经济日报节录，日方公告据 All About 转录。2020年该作「志贺丸太」事件若另有条目可互相关联。",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "2026-09-real-madrid-nepal-tibet-tribute",
+      "date": "2026-09-01",
+      "target": {
+        "zh": "皇家马德里足球俱乐部（西班牙）",
+        "en": "Real Madrid CF (Spanish football club)"
+      },
+      "target_type": "sport",
+      "region": {
+        "zh": "西班牙",
+        "en": "Spain"
+      },
+      "trigger": {
+        "zh": "8月30日对马拉加的西甲比赛前，皇马在伯纳乌为中尼边境泥石流遇难者默哀，并在官方 X 等账号发文称悼念「尼泊尔和西藏」洪灾遇难者，被指将西藏与主权国家尼泊尔并列、未使用「Xizang」",
+        "en": "Before its 30 August La Liga match against Malaga, Real Madrid held a minute's silence at the Bernabeu for victims of the mudslide on the Nepal-China border and posted on its official X and other accounts a caption honouring victims \"in Nepal and Tibet\"; critics said it placed Tibet on a par with sovereign Nepal and did not use \"Xizang\""
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "《中国日报》",
+            "en": "China Daily"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "北京日报客户端",
+            "en": "Beijing Daily client"
+          },
+          "tier": "online"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "应删除错误帖文，并向中国公众诚恳道歉",
+      "consequences": {
+        "zh": "据流亡藏人媒体 Phayul 报道，皇马 9 月 3 日删除该帖文，未发表声明或道歉。",
+        "en": "According to the Tibetan exile outlet Phayul, Real Madrid deleted the post on Sept 3 without issuing a statement or apology."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "Global Times",
+          "title": "Real Madrid, please use 'China's Xizang'",
+          "url": "https://www.globaltimes.cn/page/202609/1369594.shtml",
+          "date": "2026-09-01",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Real Madrid's wrong wording on China's Xizang triggers public outrage",
+          "url": "https://www.globaltimes.cn/page/202609/1369621.shtml",
+          "date": "2026-09-02",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "China Daily",
+          "title": "Real Madrid faces backlash from Chinese netizens over listing Xizang alongside Nepal",
+          "url": "https://global.chinadaily.com.cn/a/202609/02/WS6a9793efe4b06d4aa055be65.html",
+          "date": "2026-09-02",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "北京日报客户端（京报网）",
+          "title": "请使用“中国西藏”！皇马必须给我们一个交代",
+          "url": "https://news.bjd.com.cn/2026/09/02/11942711.shtml",
+          "date": "2026-09-02",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "皇马发文哀悼泥石流死者 将西藏与尼泊尔并列 官媒要求删文道歉",
+          "url": "https://global.hk01.com/即时中国/60386102/皇马发文哀悼泥石流死者-将西藏与尼泊尔并列-官媒要求删文道歉",
+          "date": "2026-09-02",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "RTP Notícias（Lusa）",
+          "title": "Imprensa chinesa critica Real Madrid por \"equiparar\" Tibete e Nepal após cheias",
+          "url": "https://www.rtp.pt/noticias/mundo/imprensa-chinesa-critica-real-madrid-por-equiparar-tibete-e-nepal-apos-cheias_n1762885",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Asia News Network（The Straits Times）",
+          "title": "Tibet or Xizang? Why Real Madrid’s condolences for mudslide victims hurt Chinese feelings",
+          "url": "https://asianews.network/?p=299319",
+          "date": "2026-09-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Phayul",
+          "title": "Real Madrid deletes Nepal-Tibet flood post after Chinese backlash",
+          "url": "https://phayul.com/?p=55552",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "review_note": "体育俱乐部官方账号在赛事中的言行，按 sport 收录。wording 为《环球时报》9月1日微信文章「皇马，请使用“中国西藏”」中文原话，经香港01转引（同文英文版已打开：「Real Madrid should delete the erroneous post and issue an apology to the Chinese public」）。未直接打开皇马原帖（已删除），原帖措辞据海峡时报/ANN（「...victims of the flood in Nepal and Tibet」）及环球时报转录。删帖（9月3日）据 Phayul（流亡藏人媒体）；观察者网9月4日报道「皇马俱乐部悄然删除…争议帖」（https://www.guancha.cn/economy/2026_09_04_829966.shtml）用 WebFetch 读不到内容，只用 curl 看过，未列入出处，请复核。据报道皇马随后在欧冠首轮前默哀改用「尼泊尔与中国」，但这一说法未见于已打开的出处，未写入。北京日报为市级党报，tier 暂记 online。",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "2026-06-lululemon-great-wall-drum",
+      "date": "2026-06",
+      "target": {
+        "zh": "lululemon「瑜见长城」营销活动（品牌大使朱一龙参与擂鼓表演）",
+        "en": "lululemon's Great Wall yoga promotional event (with brand ambassador Zhu Yilong's drum performance)"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "加拿大",
+        "en": "Canada"
+      },
+      "trigger": {
+        "zh": "5月30日在北京怀柔黄花城水长城举办瑜伽节，宣传为中华大鼓表演的擂鼓环节（朱一龙与HiiKo鼓团）所用鼓具被乐手和网民指为日本太鼓",
+        "en": "At a 30 May yoga festival at the Huanghuacheng Water Great Wall in Huairou, Beijing, a drum segment promoted as a traditional Chinese drum performance (Zhu Yilong with the HiiKo drum troupe) used drums that musicians and netizens said were Japanese taiko"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民及打击乐从业者",
+            "en": "Chinese social media users and percussionists"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "inappropriate and even insulting",
+      "consequences": {
+        "zh": "6月16日lululemon在微博致歉，称「由于在相关专业认知上的局限，未能在前期充分识别潜在争议」，向公众及朱一龙致歉，并下架所有相关宣传内容；HiiKo鼓团致歉并暂停争议鼓具的对外宣传和使用；朱一龙工作室称已敦促品牌方核实全流程",
+        "en": "On 16 June lululemon apologised on Weibo, saying that \"due to limitations in our professional knowledge, we were unable to fully identify potential controversies initially\", apologised to the public and Zhu Yilong, and removed all related promotional content; the HiiKo drum troupe apologised and suspended promotion and use of the drums; Zhu's studio said it had urged the brand to verify the entire process"
+      },
+      "topic_tags": [
+        "symbols",
+        "history"
+      ],
+      "outcome_tags": [
+        "apology",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "Global Times",
+          "title": "Lululemon, percussion troupe apologize after promotion event at Great wall suspected of using Japanese drum sparks backlash on Chinese social media",
+          "url": "https://www.globaltimes.cn/page/202606/1363719.shtml",
+          "date": "2026-06-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "腾讯新闻（山东新黄河客户端）",
+          "title": "“北京长城活动疑似使用日本太鼓”，lululemon向公众及演员朱一龙致歉",
+          "url": "https://news.qq.com/rain/a/20260616A05PL800",
+          "date": "2026-06-16",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CNN（KEYT 转载）",
+          "title": "Lululemon yoga event on Great Wall of China causes Japanese drum furor",
+          "url": "https://keyt.com/news/national-world/cnn-world/2026/06/16/lululemon-yoga-event-on-great-wall-of-china-causes-japanese-drum-furor/",
+          "date": "2026-06-16",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Caixin Global",
+          "title": "Lululemon Apologizes After Great Wall Yoga Event Sparks Drum Controversy",
+          "url": "https://www.caixinglobal.com/2026-06-17/lululemon-apologizes-after-great-wall-yoga-event-sparks-drum-controversy-102454835.html",
+          "date": "2026-06-17",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "腾讯新闻（闺蜜财经）",
+          "title": "长城太鼓擂错，外滩千人淋雨！Lululemon中国故事难讲了",
+          "url": "https://news.qq.com/rain/a/20260617A0022Q00",
+          "date": "2026-06-17",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "收录依据：《环球时报》报道批评者认为在中国地标使用日本鼓「inappropriate and even insulting」，乐手许洋称其「stirred national historical memories」，微博话题6月15日阅读超5000万；CNN报道部分网民将其与日本帝国主义和战争暴行联系。品牌营销活动中的表演内容，按「广告营销」收录。日期：争议约始于6月初（具体日期未在已打开出处中核实），定为2026-06；活动本身为5月30日，致歉为6月16日。《环球时报》主要转述网民和乐手批评，本身未直接定性。缺lululemon微博致歉原帖与朱一龙工作室声明原帖（据腾讯/新黄河转述）。SCMP、Malay Mail 报道打开失败（403），未引用。",
+      "added": "2026-12-26"
     },
     {
       "id": "2025-11-sanae-takaichi",
@@ -1349,6 +2130,89 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取人民网评论发表日 2022 年 7 月 16 日：据澎湃新闻所载舆情分析，网民质疑始于 7 月 15 日，16 日「人民网发表评论」把传播声量推到峰值；Vice、The National（7 月 18–19 日）也报道了 People's Daily / People.cn 的评论。wording「毫无愧色地称“全新设计”」出自澎湃新闻文章引用的人民网评论原文：「为何毫无愧色地称“全新设计”，还冠以“标志性的dior廓形”？」；未找到人民网评论的原始页面或原帖（可能是人民网评论微博账号），英文媒体译作 shamelessly。accuser_tier 取 state_media（人民网为人民日报网站），另有中国日报英文评论。target_type 填 other（时装单品，不属既有作品类别）；按第二节品牌条款，本案由具体设计作品引发，非纯商业行为。outcome_tags 取 removed：该裙从迪奥中国官网下架（极目新闻、中国日报、NextShark 均有报道），但迪奥未说明下架原因，也未道歉。NextShark 称迪奥表示该系列灵感来自校服，Yahoo 生活版（Denni Hu）报道称这一说法出自秀场说明，并非迪奥针对争议的回应，故 consequences 未写入。12 个出处中迪奥一方无任何原始声明。缺口：原始言行（迪奥官网商品页及描述）已下架，只有媒体转述与截图描述，未放 trigger；未找到迪奥任何声明；巴黎抗议据凤凰网、环球网转述，未找到现场视频的可靠来源；南华早报相关报道无法打开。"
+    },
+    {
+      "id": "2022-04-doctor-strange-multiverse-of-madness",
+      "date": "2022-04",
+      "target": {
+        "zh": "电影《奇异博士2：疯狂多元宇宙》（漫威影业/迪士尼）",
+        "en": "Doctor Strange in the Multiverse of Madness (Marvel Studios/Disney)"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "影片纽约街头大战一场戏的背景中短暂出现印有中文「大纪元时报」字样的报箱，该画面见于官方片段。",
+        "en": "A newspaper box bearing the Chinese characters for The Epoch Times briefly appears in the background of a New York street battle in the film, a shot also seen in an official clip."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "环球时报",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国网民",
+            "en": "Chinese internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "Doctor Strange 2 is shaming US and Hollywood",
+      "consequences": {
+        "zh": "Deadline 报道中国社交媒体网民逐帧分析后强烈反应，影片已送审但未获批也未被否决；影片最终未在中国内地上映，环球时报称其「not scheduled for Chinese distribution」。官方未给出任何理由，「禁映」说法仅来自媒体与分析人士转述。",
+        "en": "Deadline reported a strong reaction from Chinese social-media users after frame-by-frame analysis, with the film submitted for review but neither approved nor rejected; it was never released in mainland China, which Global Times described as 'not scheduled for Chinese distribution'. No official reason was given, and 'ban' claims come only from media and analysts."
+      },
+      "topic_tags": [
+        "religion"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "Deadline (via Yahoo Entertainment)",
+          "title": "'Doctor Strange In The Multiverse Of Madness' Unlikely To Get China Release Following Online Backlash",
+          "url": "https://www.yahoo.com/entertainment/doctor-strange-multiverse-madness-unlikely-194300644.html",
+          "date": "2022-04-30",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Insulting China? No, Doctor Strange 2 is shaming US and Hollywood",
+          "url": "https://www.globaltimes.cn/page/202205/1260710.shtml",
+          "date": "2022-05-01",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Star",
+          "title": "'Doctor Strange' sequel may be latest Marvel film not released in China due to backlash",
+          "url": "https://www.thestar.com.my/lifestyle/entertainment/2022/05/04/039doctor-strange039-sequel-may-be-latest-marvel-film-not-released-in-china-due-to-backlash",
+          "date": "2022-05-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Disney CEO under fire in China for expressing confidence in profits without Chinese market",
+          "url": "https://www.globaltimes.cn/page/202205/1265553.shtml",
+          "date": "2022-05-13",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】历史回填。① 线索称报箱出现在 2022 年 2/3 月预告片中，未能核实：已打开的出处只称「official clip」「previews」，网民反应的可信报道最早为 Deadline 2022-04-30，故 date 写到月 2022-04。② 指称性质存疑：环球时报 2022-05-01 评论标题明确说「Insulting China? No」，称该画面是为「cult」做广告、令美国与好莱坞蒙羞，并未把影片定性为冒犯中国；wording 照录其标题后半句。网民反应仅见 Deadline「reacted strongly」与环球时报 2022-05-13「online backlash among Chinese people」的概括，未找到网民原话或可信媒体引述（中文搜索仅见大纪元系、看中国等海外媒体称网民质疑「辱华」，未采用）。③ 惩罚后果未证实：影片未在内地上映属实，但官方未说明理由，「officially banned」只来自 CBR 等转述分析师 Oliver Chen 的推文，且同期多部漫威片均未上映，因果难定；ban 标签待复核。④ topic_tags 暂用 religion（法轮功关联媒体），亦可考虑 regime。缺：报箱画面所在官方片段/预告片的原始链接，Deadline 原站文章（以 Yahoo 转载替代）。〔2026-12-26 用户批准〕"
     },
     {
       "id": "2021-05-john-cena",
@@ -3726,6 +4590,96 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。按调整后的标准收录：官方、官媒与网民把此次会面当作冒犯中国来批评，另有未经证实的封杀报道。date 取外交部发言人洪磊 6 月 27 日（周一）记者会答问之日，这是最早的官方表态。洪磊是在被问及这次会面时作答的，但回答只针对达赖（「希望国际社会充分认清其真面目和本质」，据美联社英文转述），没有点名 Lady Gaga；据 NBC News，法新社记者问会不会引发与中国的「bad romance」时，他反问「Who?」。中国数字时代和《卫报》（Gulf News 转载）称官方实录删去了有关问答，未找到外交部中文实录。wording 照录《环球时报》英文版 6 月 29 日评论原文，未找到其中文版。封杀一说只有《苹果日报》援引的匿名消息，官方从未证实，outcome_tags 的 ban 据此标注；当时 QQ 音乐、网易云仍可收听。《卫报》原文链接未能打开，改用 Gulf News 转载页，该页显示的日期为 2018-09-15（疑为网站迁移日期），故未填 date。对谈的脸书直播原视频未找到可确认的链接，原始言行用达赖喇嘛办公室官网与 WTOP 报道代替。香港自由新闻报道因网站限流未能打开。"
+    },
+    {
+      "id": "2015-07-maroon-5",
+      "date": "2015-07-16",
+      "target": {
+        "zh": "魔力红乐队（Maroon 5）及键盘手杰西·卡迈克尔",
+        "en": "Maroon 5 and keyboardist Jesse Carmichael"
+      },
+      "target_type": "music",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "7 月 4 日乐队键盘手杰西·卡迈克尔在洛杉矶出席达赖喇嘛 80 岁生日活动，并发推文「Happy Birthday America (and The Dalai Lama too)」，称为达赖喇嘛唱了生日歌，附合影链接，推文后被删除。",
+        "en": "On July 4 keyboardist Jesse Carmichael attended the Dalai Lama's 80th birthday celebration in Los Angeles and tweeted 'Happy Birthday America (and The Dalai Lama too) sang happy birthday to his holiness today', linking to a photo; the tweet was later deleted."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "微博网民",
+            "en": "Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "Anyone who supports Tibetan separatists deserves to be blacklisted",
+      "consequences": {
+        "zh": "7 月 16 日演出主办方 Live Nation 中国宣布原定 9 月 12 日的上海演唱会「现因故取消」并全额退款，北京场同样取消，港台等其他亚洲站照常举行。主办方和中国当局均未公开说明原因，CNN、《卫报》等报道外界猜测与卡迈克尔的推文有关；据《卫报》和 IBTimes 报道，微博上出现大量攻击乐队的评论，有网民称支持藏独者「活该被列入黑名单」。乐队未就此公开回应。",
+        "en": "On July 16 promoter Live Nation China announced that the Sept 12 Shanghai concert had been 'cancelled for certain reasons' with full refunds; the Beijing show was also dropped, while other Asian dates including Hong Kong and Taiwan went ahead. Neither the promoter nor Chinese authorities gave a reason; CNN and the Guardian reported speculation linking it to Carmichael's tweet. The Guardian and IBTimes reported a wave of attacks on the band on Weibo, with one user writing that anyone who supports Tibetan separatists deserves to be blacklisted. The band made no public comment."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "International Business Times",
+          "title": "Maroon 5's China Concerts Cancelled After Jesse Carmichael's Dalai Lama Tweet",
+          "url": "https://ibtimes.com/maroon-5s-china-concerts-cancelled-after-jesse-carmichaels-dalai-lama-tweet-2013353",
+          "date": "2015-07-17",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "Gulf News（卫报稿，Tom Phillips）",
+          "title": "Maroon 5 Dalai Lama tweet behind cancelled gigs?",
+          "url": "https://gulfnews.com/life-style/music/maroon-5-dalai-lama-tweet-behind-cancelled-gigs-1.1552639",
+          "date": "2015-07-19",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台粤语部",
+          "title": "“魔力紅”取消上海演唱   擬與達賴祝壽有關",
+          "url": "https://www.rfa.org/cantonese/news/dalai-maroon5-07172015101939.html",
+          "date": "2015-07-17",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "CNN.co.jp",
+          "title": "マルーン５、中国公演中止に　ダライ・ラマとの接触が原因？",
+          "url": "https://www.cnn.co.jp/showbiz/35067550.html",
+          "date": "2015-07-17",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "NME",
+          "title": "Maroon 5 banned from China after tweeting Happy Birthday to the Dalai Lama",
+          "url": "https://www.nme.com/news/music/maroon-5-4-1211604",
+          "date": "2015-07-17",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（转载自由亚洲电台）",
+          "title": "自由亚洲｜“邦乔维”乐队在华首演“因某种原因”遭取消",
+          "url": "https://chinadigitaltimes.net/chinese/405945.html",
+          "date": "2015-09-10",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】历史回填。疑点：一是取消原因从未被主办方或中国当局证实，CNN、《卫报》、NME 等都只写作「外界猜测」与达赖生日推文有关，惩罚性后果与涉藏言行之间的因果只是可信媒体的推测性归因；二是未找到官方或官媒就此事的任何表态（RFA 提到的 7 月 13 日华春莹表态针对的是白宫顾问贾瑞特出席达赖祝寿，未提乐队，故未列入），指称方只有网民，规模据《卫报》描述为「大量」，没有具体数据。是否收录请人工判断。date 取 CNN 所称 Live Nation 公布取消之日 7 月 16 日（RFA 称「週四」发通告，即 7 月 16 日），网民评论出现于取消之后，具体日期不详。wording 出自《卫报》（Gulf News 转载）与 IBTimes 英译的一条微博评论，未找到中文原帖，属英文转译而非原话。缺口：卡迈克尔推文已删除，推文原文据 IBTimes 转录；Live Nation 中国取消通告原文未打开，据 RFA 转述「現因故取消」；《卫报》原页（theguardian.com）抓取失败，用 Gulf News 转载页；CNN 英文原稿未找到，用 CNN 日文版；未找到官媒报道。北京场是否已正式开票、取消日期是否与上海同日，各报道说法不一，未写细节。〔2026-12-26 用户批准〕"
     },
     {
       "id": "2014-10-chapman-to-anthony-wong",
@@ -8356,6 +9310,97 @@
       "review_note": "历史回填。date 取新华社纽约 8 月 21 日电（《人民日报》8 月 23 日刊）之日，这是打开的出处中首次点名科斯塔斯的官媒报道；8 月 19 日新华社报道只称「ＮＢＣ电视台体育节目解说员」。Buffalo News 与 Spokesman-Review（均为通讯社稿，可能同源）称中国官媒和外交部官员此前已批评科斯塔斯，但未找到外交部当时表态原文或更早的官媒原文，故级别按 state_media 记。道歉信日期：新华社称 8 月 20 日，Spokesman-Review 称「周二」（即 8 月 20 日），Buffalo News 称 NBC 8 月 22 日致歉，可能是公开日，照各自原文记述。开幕式原始视频未找到，trigger 用 Buffalo News 所引 NBC 文字记录代替。旅美华人团体按 online 级别列为指称方之一（非严格意义的网民，但属民间）。"
     },
     {
+      "id": "1996-07-ryutaro-hashimoto-yasukuni",
+      "date": "1996-07",
+      "target": {
+        "zh": "桥本龙太郎（日本首相）",
+        "en": "Ryutaro Hashimoto (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "1996 年 7 月 29 日（本人生日）参拜靖国神社，在登记簿上以「首相桥本龙太郎」署名，是 1985 年中曾根康弘之后首位参拜的现任首相；拒绝说明是公职还是私人身份。",
+        "en": "On July 29, 1996, his birthday, he visited Yasukuni Shrine and signed the visitors' book as \"Ryutaro Hashimoto, prime minister\", the first sitting prime minister to visit since Yasuhiro Nakasone in 1985; he declined to say whether he went in an official or private capacity."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《人民日报》",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "hurting the feelings of all Asian people",
+      "consequences": {
+        "zh": "1997 年 8 月 15 日战败纪念日，桥本及内阁官房长官、外相、藏相为避免亚洲邻国批评未参拜靖国神社。",
+        "en": "On the Aug 15, 1997 anniversary of Japan's surrender, Hashimoto, his chief cabinet secretary, foreign minister and finance minister stayed away from Yasukuni to avoid criticism from Asian neighbors."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "UPI",
+          "title": "Japan PM visits shrine to war dead",
+          "url": "https://www.upi.com/Archives/1996/07/29/Japan-PM-visits-shrine-to-war-dead/1971838612800/",
+          "date": "1996-07-29",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "The Irish Times",
+          "title": "Prime minister's visit to war shrine breaks a taboo",
+          "url": "https://www.irishtimes.com/news/prime-minister-s-visit-to-war-shrine-breaks-a-taboo-1.72101",
+          "date": "1996-07-30",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "South China Morning Post",
+          "title": "Japan and China: Asia's troubled legacy",
+          "url": "https://www.scmp.com/article/169277/japan-and-china-asias-troubled-legacy",
+          "date": "1996-08-04",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Spectator",
+          "title": "JAPAN'S PM DEFIES A TABOO",
+          "url": "https://archive.spectator.co.uk/article/10th-august-1996/18/japans-pm-defies-a-taboo",
+          "date": "1996-08-10",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部（英文版）",
+          "title": "I. Bilateral Political Relations",
+          "url": "https://www.fmprc.gov.cn/eng/gjhdq_665435/2675_665437/2721_663446/2722_663448/202406/t20240607_11408895.html",
+          "date": "2024-06-07",
+          "tier": "official",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Japan Times",
+          "title": "Seven ministers visit Yasukuni on anniversary",
+          "url": "https://www.japantimes.co.jp/news/1997/08/15/national/seven-ministers-visit-yasukuni-on-anniversary/",
+          "date": "1997-08-15",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】指称原文缺失：未找到 1996 年 7 月底中国外交部发言人表态的中文或英文实录，也未找到《人民日报》原文；wording 是《南华早报》1996-08-04 社论对《人民日报》的英文转述（「accused Mr Hashimoto of hurting the feelings of all Asian people and encouraging a resurgence of Japanese militarism」），不是原话，需人工查人民日报 1996 年 7 月 30 日—8 月 3 日版面或外交部当期记者会后替换。参拜事实与中方谴责本身无疑：UPI、爱尔兰时报记参拜，旁观者杂志称「立即遭到韩国和中国谴责」，日本时报 1997 年报道称此次参拜「激怒了中国」，外交部官网中日关系页列明「1996 年 7 月 29 日桥本首相参拜靖国神社」（该页无批评措辞，只作日期佐证）。历史回填。date 写到月：中方谴责紧随 7 月 29 日参拜（旁观者杂志称「立即」），但人民日报文章具体日期不详。accuser_tier 暂按已见出处定为 state_media；若找到外交部表态应升为 official。consequences 依据日本时报 1997-08-15 报道，桥本当日未参拜系「为避免亚洲邻国批评」。不与 cases.json 中小泉 2001、2006 和安倍 2013 重复。〔2026-12-26 用户批准〕"
+    },
+    {
       "id": "1995-09-al-gore-bill-clinton-dalai-lama",
       "date": "1995-09-14",
       "target": {
@@ -9231,10 +10276,10 @@
     },
     {
       "id": "1994-05-shigeto-nagano",
-      "date": "1994-05",
+      "date": "1994-05-04",
       "target": {
         "zh": "永野茂门（日本法务大臣）",
-        "en": "Shigeto Nagano (Justice Minister of Japan)"
+        "en": "Shigeto Nagano (Japanese Justice Minister)"
       },
       "target_type": "politician",
       "region": {
@@ -9242,23 +10287,44 @@
         "en": "Japan"
       },
       "trigger": {
-        "zh": "就任羽田孜内阁法务大臣约一周后接受《每日新闻》采访，称「南京大屠杀是捏造的」，并称把太平洋战争称为侵略战争是错误的；采访于 1994 年 5 月 4 日刊出。",
-        "en": "About a week after becoming justice minister in Tsutomu Hata's cabinet, he told the Mainichi Shimbun that the Nanjing Massacre was \"a fabrication\" and that it was a mistake to call the Pacific War a war of aggression; the interview was published on May 4, 1994."
+        "zh": "他就任法务大臣不久，在 1994 年 5 月 4 日见报的《每日新闻》采访中称日本在二战中不是侵略者，并称「我认为南京大屠杀等是捏造的」。",
+        "en": "Shortly after becoming justice minister, he said in a Mainichi Shimbun interview published May 4, 1994, that Japan was not an aggressor in World War II and that 'the Nanking massacres and other [reports of wrongdoing] are hoaxes'."
       },
       "accuser_tier": "official",
       "accusers": [
         {
           "name": {
-            "zh": "外交部发言人吴建民",
-            "en": "MFA spokesperson Wu Jianmin"
+            "zh": "中国外交部发言人",
+            "en": "Spokesperson of China's Ministry of Foreign Affairs"
           },
           "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国外交部发言人吴建民",
+            "en": "MFA spokesman Wu Jianmin"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "国务院总理李鹏",
+            "en": "Premier Li Peng"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
         }
       ],
-      "wording": "made representations to the Japanese side over the history-distorting remarks",
+      "wording": "我们感到震惊和愤慨",
       "consequences": {
-        "zh": "首相羽田孜称其发言不妥；永野于 5 月 6 日召开记者会撤回发言并道歉，5 月 7 日仍被迫辞职，就任仅约 10 天。",
-        "en": "Prime Minister Tsutomu Hata called the remark inappropriate; Nagano retracted it and apologized at a press conference on May 6, but was forced to resign on May 7, about 10 days after taking office."
+        "zh": "5 月 5 日外交部发言人吴建民称中方已就其言论向日方提出交涉。首相羽田孜在欧洲访问期间发表声明称其言论「不恰当」。据首尔新闻报道，在中国、韩国等亚洲国家强烈反弹下，他于 5 月 6 日召开紧急记者会撤回言论并道歉，称南京大屠杀是不可否认的事实，必须向中国国民谢罪；正在中国访问的日本法律界调查团同日发表声明要求他立即辞职，韩国外长召见日本驻韩大使抗议。5 月 7 日他辞去法务大臣职务（在任 11 天），称为自己不当言论给邻国带来的冲击和愤怒「由衷道歉」；羽田孜称不能让邻国的反弹继续扩大。",
+        "en": "On May 5 MFA spokesman Wu Jianmin said China had lodged representations with Japan over the remarks. Prime Minister Tsutomu Hata, travelling in Europe, issued a statement calling the remarks 'not appropriate'. According to the Seoul Shinmun, amid strong backlash from China, South Korea and other Asian countries, he held an emergency news conference on May 6 to retract the remarks and apologize, saying the Nanjing Massacre was an undeniable fact and that he had to apologize to the Chinese people; the same day a Japanese legal delegation visiting China issued a statement demanding his immediate resignation, and South Korea's foreign minister summoned the Japanese ambassador to protest. On May 7 he resigned as justice minister after 11 days in office, saying he apologized 'from the bottom of my heart' for the shock and rage his remarks caused neighbouring countries; Hata said Japan could not allow repercussions in neighbouring countries to spread."
       },
       "topic_tags": [
         "history"
@@ -9268,47 +10334,47 @@
       ],
       "sources": [
         {
-          "publisher": "Christian Science Monitor",
-          "title": "Japan's Justice Minister Resigns",
-          "url": "https://www.csmonitor.com/1994/0509/09021.html",
-          "date": "1994-05-09",
+          "publisher": "Roanoke Times（美联社稿，互联网档案馆存档）",
+          "title": "JAPANESE OFFICIAL DENIES WORLD WAR II AGGRESSION",
+          "url": "https://web.archive.org/web/20190321185948/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1994/rt9405/940505/05050149.htm",
+          "date": "1994-05-05",
           "role": "trigger",
           "format": "article"
         },
         {
-          "publisher": "UPI",
-          "title": "Japanese PM blasts minister for comments",
-          "url": "https://www.upi.com/Archives/1994/05/06/Japanese-PM-blasts-minister-for-comments/8360768196800/",
-          "date": "1994-05-06",
+          "publisher": "Usenet bit.listserv.xcult-l（转载《今日美国》《华尔街日报》、美联社、纽约时报新闻社稿）",
+          "title": "Google 网上论坛 bit.listserv.xcult-l 帖子（1994-05-13，转载 \"JAPANESE JUSTICE MINISTER MAKES NO APOLOGY FOR WWII\" 等五篇报道）",
+          "url": "https://groups.google.com/g/bit.listserv.xcult-l/c/nucffKe0EiM",
+          "date": "1994-05-13",
           "role": "accusation",
-          "format": "article"
+          "format": "post"
         },
         {
-          "publisher": "UPI",
-          "title": "Minister apologizes about China remarks",
-          "url": "https://www.upi.com/Archives/1994/05/06/Minister-apologizes-about-China-remarks/3039768196800/",
-          "date": "1994-05-06",
-          "role": "response",
-          "format": "article"
-        },
-        {
-          "publisher": "UPI",
-          "title": "Japan's Nagano to resign over WWII comment",
-          "url": "https://www.upi.com/Archives/1994/05/07/Japans-Nagano-to-resign-over-WWII-comment/1589768283200/",
+          "publisher": "首尔新闻",
+          "title": "일 법무,망언취소·사죄/3일만에/아주국들 반발… 파면 요구",
+          "url": "https://www.seoul.co.kr/news/1994/05/07/19940507001004",
           "date": "1994-05-07",
           "role": "response",
           "format": "article"
         },
         {
-          "publisher": "The Baltimore Sun（纽约时报新闻社稿）",
-          "title": "Japanese justice minister fired for inflammatory remark on Nanking massacre",
-          "url": "https://www.baltimoresun.com/1994/05/08/japanese-justice-minister-fired-for-inflammatory-remark-on-nanking-massacre/",
+          "publisher": "Roanoke Times（洛杉矶时报稿，互联网档案馆存档）",
+          "title": "JAPAN OFFICIAL RESIGNS IN WAKE OF WWII TALK",
+          "url": "https://web.archive.org/web/20190321185519/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1994/rt9405/940508/05080029.htm",
           "date": "1994-05-08",
           "role": "response",
           "format": "article"
         },
         {
-          "publisher": "South China Morning Post",
+          "publisher": "Christian Science Monitor",
+          "title": "Japan's Justice Minister Resigns",
+          "url": "https://www.csmonitor.com/1994/0509/09021.html",
+          "date": "1994-05-09",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "南华早报",
           "title": "Chinese hearts still burning",
           "url": "https://www.scmp.com/article/73186/chinese-hearts-still-burning",
           "date": "1994-05-07",
@@ -9324,16 +10390,103 @@
           "format": "article"
         },
         {
-          "publisher": "Deseret News",
-          "title": "JAPAN CABINET TOLD TO WATCH WAR REMARKS",
-          "url": "https://www.deseret.com/1994/5/10/19107940/japan-cabinet-told-to-watch-war-remarks/",
+          "publisher": "人民日报",
+          "title": "就日本法务大臣否认侵华历史我外交部发言人严词批驳",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/1994/05/1994-05-05.htm",
+          "date": "1994-05-05",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "日本法务大臣无视史实称南京大屠杀是“捏造”",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/1994/05/1994-05-05.htm",
+          "date": "1994-05-05",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "外交部发言人答记者问",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/1994/05/1994-05-06.htm",
+          "date": "1994-05-06",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "日本法务大臣宣布收回错误言论日中友协发表声明驳斥永野",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/1994/05/1994-05-07.htm",
+          "date": "1994-05-07",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "日本法务大臣永野辞职",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/1994/05/1994-05-08.htm",
+          "date": "1994-05-08",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "外交部发言人答记者问",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/1994/05/1994-05-13.htm",
+          "date": "1994-05-13",
+          "tier": "state_media",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "李鹏总理会见马哈蒂尔总理",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/1994/05/1994-05-13.htm",
+          "date": "1994-05-13",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Japanese PM blasts minister for comments",
+          "url": "https://www.upi.com/Archives/1994/05/06/Japanese-PM-blasts-minister-for-comments/8360768196800/",
+          "date": "1994-05-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Minister apologizes about China remarks",
+          "url": "https://www.upi.com/Archives/1994/05/06/Minister-apologizes-about-China-remarks/3039768196800/",
+          "date": "1994-05-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "Japan's Nagano to resign over WWII comment",
+          "url": "https://www.upi.com/Archives/1994/05/07/Japans-Nagano-to-resign-over-WWII-comment/1589768283200/",
+          "date": "1994-05-07",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "UPI",
+          "title": "China to prove Nanjing massacre by Japan",
+          "url": "https://www.upi.com/Archives/1994/05/10/China-to-prove-Nanjing-massacre-by-Japan/3781768542400/",
           "date": "1994-05-10",
           "role": "report",
           "format": "article"
         }
       ],
       "added": "2026-12-21",
-      "review_note": "历史回填。指定事件「1990-10 石原慎太郎《花花公子》访谈」已核实访谈本身（英文版 1990 年 10 月号，称南京大屠杀是「中国人编造的故事」），但中英日文检索均未找到中国外交部、官媒或其他指称方当时的表态原文或可信媒体转述（只找到美国华人团体抗议、1990 年 12 月《纽约时报》华人广告的二手提及），不满足触发要件的出处要求，故按备选「其他日本政要否认侵华言论」换成本案。本案与备选所举樱井新（1994-08）、岛村宜伸（1995-08）同类；岛村一案有莫斯科时报转述外交部发言人陈健「缺乏起码的历史知识」，但出处更薄，故选永野。date 只写到月：UPI 5 月 6 日东京电称中方在羽田讲话「前一天」敦促日方「端正态度」、吴建民称已就「歪曲历史的言论」向日方交涉，但未写明具体日期（应为 5 月 4 日或 5 日），故写 1994-05。wording 出自 UPI 对吴建民原话的英文引述「The Chinese side has already made representations to the Japanese side over the history-distorting remarks」节录 11 词；未找到外交部中文实录或人民日报原文。原始言行（《每日新闻》采访原文）未在网上找到，用基督教科学箴言报报道代替。outcome_tags 只打 apology；辞职在现有标签中无对应项，写在 consequences。华盛顿邮报 1994-05-05「Japan's Hata Reprimands Justice Chief」检索到但打不开，未收。"
+      "review_note": "【有疑点】历史回填。疑点：未找到中方指称原文：没有找到 1994 年 5 月外交部发言人答问实录、人民日报或新华社报道，唯一点明中方反应的是 Usenet 帖子转载的《今日美国》1994 年 5 月 5 日报道「China reacted with shock and indignation」（未找到《今日美国》原页面）；首尔新闻只笼统说中国、韩国等亚洲国家强烈反弹；同日美联社稿称截至发稿时中国和韩国尚无反应。wording「shock and indignation」是英文媒体转述，不是中方原话，需人工查人民日报 1994 年 5 月 5–7 日或外交部记者会补中文原话后替换。事件本身（言论、撤回道歉、辞职）有美联社、洛杉矶时报、CSM、首尔新闻多家当时报道一致支持，且其道歉明确对象包括中国国民，属于收录范围。date 只写到月：中方反应的具体日期无法确定（《今日美国》5 月 5 日报道已提及，美联社同日稿称尚无反应）。trigger 未找到《每日新闻》原文，据美联社转述（中文为据英文引语回译）；日文原话「南京大虐殺はでっち上げだと思う」见日文维基百科，未列为出处。5 月 6 日撤回道歉的内容据首尔新闻（韩文）转述，5 月 7 日辞职与道歉原话据洛杉矶时报稿。outcome_tags 只能取 apology，辞职无对应标签，写在 consequences。CSM 两篇为付费页，摘录据可公开读取部分。\n〔2026-12-25 复查〕找到中方指称原文：人民日报 1994-05-05 第 1 版「就日本法务大臣否认侵华历史我外交部发言人严词批驳」（本报北京 5 月 4 日讯）。外交部发言人回答时事社、美联社等驻京记者提问时说，有的日本内阁成员「竟然公开篡改历史、否认事实，为日本军国主义侵略行径辩解，我们感到震惊和愤慨」，这就是英文报道 shock and indignation 的出处；本条答问没写发言人姓名。5 月 5 日外交部发言人吴建民（人民日报 5 月 6 日第 1 版）称中方已就永野「篡改侵略历史的言论」向日方提出交涉，UPI 5 月 6 日也引了吴建民这句话。5 月 12 日李鹏会见马哈蒂尔时称永野「颠倒黑白、歪曲历史」（人民日报 5 月 13 日第 1 版）。后续：人民日报 5 月 7 日报道永野收回发言、5 月 8 日报道其辞职，UPI 5 月 7 日报道相同。指称日为 1994-05-04，官方级别清楚，原始表态已打开，并有 UPI 等可信媒体独立报道，关键事实（谁、说了什么、日期、后果）一致。缺：《每日新闻》原采访原文和 5 月 4 日答问发言人姓名，这两项不影响收录。建议批准：属日本政界人物涉华言论，有外交部正式表态，并有收回发言和辞职的后果。（本次按复查结果改了 date、wording、accuser_tier、accusers，consequences 前补一句交涉；trigger 未改。）〔2026-12-26 用户批准〕"
     },
     {
       "id": "1993-12-bbc-chairman-mao-the-last-emperor",
@@ -9563,6 +10716,153 @@
       "review_note": "历史回填。收录依据：中方官员点名对其个人作持续人身性抨击（「千古罪人」），不只是对英国政府的一般外交抗议；CSM 1992-12-08 报道分析人士称北京以罕见的一致和激烈程度针对其个人。date 取已核实的最早官方表态：外交部发言人吴建民 1992 年 10 月 8 日记者会（据美联社稿，Deseret News 转载）；吴建民原话只有英文转述（inconsistent with the provisions and spirit of the Joint Declaration / deeply disturbed），未找到外交部中文实录。wording「千古罪人」出自鲁平：凤凰网转载的 2007 年 6 月 19 日《羊城晚报》访谈中鲁平本人称「我说了他是『千古罪人』」，法新社、南华早报也报道其称彭定康为「sinner for a thousand years」。拿不准的是「千古罪人」一语的具体日期：鲁平 2007 年回忆称是彭定康 10 月访京后、自己开记者会时所说（即 1992 年 10 月下旬）；南华早报 2015 年评论称是 1993 年，当代中国 2021 年文章称在 1993 年 2 月 6 日鲁平表态约一个月后的北京记者会上（即约 1993 年 3 月）；未找到当时的原始报道或实录，故 date 未取该次表态。trigger 用立法局 1992 年 10 月 7 日会议正式纪录（施政报告全文），未找到视频。「三违反」「另起炉灶」等据鲁平访谈与当代中国文章转述；「大乱」据 CSM 英文引语（big chaos）回译，非中文原话；合约无效据 CSM 1992-12-08。2020 年外交部驻港公署表态只见于凤凰网转载的央视新闻标题，正文未出现「千古罪人」，作为后续列入。outcome_tags 取 none：中方拒绝合作、威胁另组政权属外交施压，没有道歉、禁入境等对其个人的惩罚。缺口：未找到人民日报、新华社 1992–1993 年原文，未找到纽约时报、洛杉矶时报当时报道（检索未命中）；CSM 原文为付费页，摘录据可公开读取部分。"
     },
     {
+      "id": "1991-09-nancy-pelosi-tiananmen-banner",
+      "date": "1991-09",
+      "target": {
+        "zh": "南希·佩洛西（美国众议员）及本·琼斯、约翰·米勒两名众议员",
+        "en": "Nancy Pelosi (U.S. Representative), with Representatives Ben Jones and John Miller"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "1991 年 9 月 4 日应邀访华期间，三人未告知接待方前往天安门广场，在人民英雄纪念碑旁献花，并展开写有「献给为中国民主事业牺牲之烈士」的黑底白字横幅，悼念 1989 年六四镇压中的死难者。",
+        "en": "On Sept 4, 1991, during an invited visit to China, the three went to Tiananmen Square without telling their hosts, laid flowers by the Monument to the People's Heroes and unfurled a black banner reading \"To those who died for democracy in China\" in memory of those killed in the 1989 crackdown."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部",
+            "en": "Ministry of Foreign Affairs"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "premeditated farce",
+      "consequences": {
+        "zh": "三人展开横幅后随即被便衣警察驱离广场，拍摄现场的西方电视记者被扣留，录像带一度被没收后归还。",
+        "en": "Plainclothes police hustled the three off the square right after the banner was unfurled; Western TV crews filming the scene were detained and their tapes were confiscated, then returned."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "南希·佩洛西（X 账号 @SpeakerPelosi）",
+          "title": "28 years ago, we traveled to Tiananmen Square to honor the courage & sacrifice of the students, workers & ordinary citizens who stood for the dignity & human rights that all people deserve.",
+          "url": "https://twitter.com/SpeakerPelosi/status/1136052504742027265",
+          "date": "2019-06-04",
+          "role": "trigger",
+          "format": "video"
+        },
+        {
+          "publisher": "Representative Nancy Pelosi",
+          "title": "Pelosi Statement Marking 34 Years Since Tiananmen Square Massacre",
+          "url": "https://pelosi.house.gov/news/press-releases/pelosi-statement-marking-34-years-since-tiananmen-square-massacre",
+          "date": "2023-06-03",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Nancy Pelosi's long history of opposing Beijing",
+          "url": "https://www.bbc.com/news/world-asia-china-62343675",
+          "date": "2022-07-29",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "合众国际社（UPI）",
+          "title": "U.S. lawmakers warn China on human rights",
+          "url": "https://www.upi.com/Archives/1991/09/05/US-lawmakers-warn-China-on-human-rights/8682684043200",
+          "date": "1991-09-05",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "风传媒",
+          "title": "曾拍攝裴洛西到天安門廣場拉布條　CNN前記者談她訪問台灣的目的",
+          "url": "https://www.storm.mg/article/4445819",
+          "date": "2022-07-29",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "对话基金会（Dui Hua Foundation）",
+          "title": "The Dui Hua Foundation - Operation Yellow Bird",
+          "url": "https://duihua.org/?p=10865",
+          "date": "2023-02-01",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Vice",
+          "title": "Nancy Pelosi’s Beijing Arrest for 'Hooliganism' Is Trending on Weibo",
+          "url": "https://www.vice.com/en/article/nancy-pelosis-beijing-arrest-for-hooliganism-is-trending-on-weibo/",
+          "date": "2022-08-05",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "BBC 中文",
+          "title": "佩洛西：天安门广场精神长存但挑战仍在",
+          "url": "https://www.bbc.com/zhongwen/simp/world/2014/06/140604_us_china_pelosi_64",
+          "date": "2014-06-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音",
+          "title": "长年为人权发声的佩洛西早已是北京眼中钉",
+          "url": "https://www.voachinese.com/a/pelosi-has-a-history-of-prodding-china-over-human-rights-/6684447.html",
+          "date": "2022-08-03",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "RTÉ",
+          "title": "Taiwan visit caps Pelosi's history of confronting China",
+          "url": "https://www.rte.ie/news/2022/0802/1313563-pelosi-confrontation-beijing",
+          "date": "2022-08-02",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "爱尔兰时报",
+          "title": "Decades of clashes with China led to Nancy Pelosi’s Taiwan trip",
+          "url": "https://www.irishtimes.com/world/asia-pacific/2022/08/03/decades-of-clashes-with-china-led-to-nancy-pelosis-taiwan-trip/",
+          "date": "2022-08-03",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），据新华社",
+          "title": "外事简讯",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1991/09/1991-09-06.htm#0885120",
+          "date": "1991-09-06",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Deseret News",
+          "title": "CHINA POLICE HALT U.S. OFFICIALS HOLDING BANNER IN TIANANMEN",
+          "url": "https://www.deseret.com/1991/9/4/18939355/china-police-halt-u-s-officials-holding-banner-in-tiananmen/",
+          "date": "1991-09-04",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】外交部的指称只找到 BBC 2022 年一家可信媒体的英文转述（另有《国际财经时报》IBTimes 同样说法，不在可信媒体名单内，未列入），没有打开外交部原始表态，也没有第二家可信媒体独立报道，按规则达不到直接发布标准；事件本身（横幅、警察驱离）有 UPI 当时报道和多家媒体印证。历史回填。date 只写到月：横幅事件发生在 1991 年 9 月 4 日，但外交部表态的具体日期没有找到（BBC 2022 年报道只说外交部「later」称之为闹剧），故写 1991-09，id 月份按言行发生的 9 月。wording 出自 BBC 2022 年 7 月 29 日报道对外交部措辞的英文转述「premeditated farce」，未找到外交部 1991 年的中文原文（推测为「预谋的闹剧」一类表述，但未核实，故不采用中文）、发言人姓名，也未找到当时《人民日报》或新华社的报道；指称原文环节只有这一处二手转述，是本条最大缺口。当时的报道用合众国际社 1991 年 9 月 5 日稿（三人被便衣警察驱离、西方电视记者被扣），该稿未引中方官方表态；警方称在广场献花违反卫生规定、拍摄需事先许可、录像带没收后归还等细节据风传媒转述《华盛顿邮报》当年报道及随行 CNN 记者齐迈克（Mike Chinoy）的回忆。BBC 中文 2014 年稿和维基百科引法广称佩洛西「为此曾被驱逐出境」，UPI 当时稿件未提及，其他打开的报道只说被驱离、问话后放行，故 consequences 不写驱逐出境。对话基金会创始人康原（John Kamm）回忆称横幅事件后中方很快下令释放香港人罗海星，属当事人回忆，列为后续，未写入 consequences。2022 年佩洛西访台前后，微博上出现「佩洛西曾因流氓罪被北京警方拘留」话题（Vice 报道），属事后网民翻旧账，与 1991 年的官方表态分开，只作后续出处。原始言行用佩洛西 2019 年 6 月 4 日在 X 发布的当年现场视频（来源为本人官方账号）及 2023 年本人声明；横幅中文字样各报道略有出入（「献给为中国民主事业牺牲之烈士」/「献给中国民主事业牺牲的烈士」），trigger 采用美国之音的写法。topic_tags 用 history（六四）。\n〔2026-12-23 复查〕查人民日报镜像 1991-09-05 至 09-13 及 09-15 各页（09-14 页多次请求失败），未见对横幅事件的任何报道或外交部表态；09-05 页吴建民记者招待会、09-12/13 外交部发言人谈话均未涉及。仅在镜像标为 1991-09-06 的页面「外事简讯」中见新华社消息「国务委员兼外交部长钱其琛九月四日上午在京会见了美国国会众议员南希·佩洛西、本·琼斯、约翰·米勒一行」，可佐证访华属正式接待、日期为 9 月 4 日，已列为 report（该页同时载有新华社 9 月 6 日电，镜像所标日期可能比实际见报早一天，date 照录页面）。另打开 Deseret News 1991 年 9 月 4 日稿（警方阻止三人献花举横幅、与三组美国电视摄制组推搡、扣留约 90 分钟），未引中方官方表态，列为 report。UPI 存档页被拦截，NYT 1991-09-04 至 09-07 站点索引未见相关报道，LA Times/CSM 未找到；ABC News、路透（RTÉ 转载）、FT（爱尔兰时报转载）2022 年稿均无「farce」或外交部 1991 年表态。仍缺：外交部 1991 年原始表态及中文原文、表态日期、发言人姓名、BBC 以外第二家可信媒体对该表态的报道。维持待审，暂不建议批准。〔2026-12-26 用户批准〕"
+    },
+    {
       "id": "1990-10-richard-von-weizsacker-dalai-lama",
       "date": "1990-10-06",
       "target": {
@@ -9649,6 +10949,183 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取中国外交部西欧司负责人约见德国驻华大使韩培德、提出严正交涉的日期 1990-10-06（据西藏在线「10月6日」大事记，与康拉德·阿登纳基金会 Li Wei 文章一致）。会见日期：西藏在线、KAS 文章写 10 月 4 日；《Tibet und Buddhismus》第 16 期写「am Tag der deutschen Einheit」（10 月 3 日），以多数出处的 10 月 4 日为准。wording 照录西藏在线大事记原句「德国总统出面会见达赖，这是对达赖鼓吹西藏独立、分裂祖国、破坏民族团结的政治活动的公开支持，是对中国内政的粗暴干涉」。国家电台表态（「das Treffen stellt eine offene Unterstützung für den Dalai Lama dar …」）和大使两次被召见只见于《Tibet und Buddhismus》（德文转述，属西藏支持团体刊物），没有找到中文原文。「回应」环节：Tutzing 学院文章称魏茨泽克方面把会见定性为私人会谈（Privatgespräch）。缺少的材料：当时的外交部发言人实录、人民日报/新华社原文，以及 UPI、纽约时报、明镜等同期报道（检索没有找到，或站点无法访问）；西藏在线是 2013 年整理的回顾性大事记，并非 1990 年的原始文件。PDF 出处的内容用 pdftotext 抽取正文核实过。"
+    },
+    {
+      "id": "1990-06-hou-dejian",
+      "date": "1990-06",
+      "target": {
+        "zh": "侯德健（台湾歌手、词曲作者）",
+        "en": "Hou Dejian (Taiwanese singer-songwriter)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "1989 年在天安门广场参与绝食；1990 年 5 月与高新、周舵筹划六四一周年记者会，拟发表要求释放政治犯的公开信",
+        "en": "Took part in the 1989 hunger strike in Tiananmen Square; in May 1990 planned, with Gao Xin and Zhou Duo, a press conference on the first anniversary of June 4 to release an open letter calling for the release of political prisoners"
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "北京公安机关",
+            "en": "Beijing public security authorities"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "",
+      "consequences": {
+        "zh": "据报道，原定记者会前一晚（1990 年 5 月 30 日）被带走扣押，当局让他在坐牢与回台之间二选一；6 月 18 日被送上船，在海上转到台湾渔船，6 月 20 日以偷渡方式抵台，随后在台湾以非法入境罪被判刑（可易科罚金）。侯德健称自己是「半被迫半被骗」偷渡回台",
+        "en": "Reportedly taken into custody the night before the planned press conference (30 May 1990) and given a choice between jail and returning to Taiwan; on 18 June he was put on a boat and transferred at sea to a Taiwanese fishing vessel, arriving in Taiwan as an illegal entrant on 20 June, where he was later convicted of illegal entry (sentence commutable to a fine). Hou described himself as 'half-coerced and half-tricked' into smuggling himself back"
+      },
+      "topic_tags": [
+        "history",
+        "human_rights"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "UPI",
+          "title": "China tightens security before crackdown anniversary",
+          "url": "https://www.upi.com/Archives/1990/06/02/China-tightens-security-before-crackdown-anniversary/2403644299200/",
+          "date": "1990-06-02",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Taiwan in Time: The singer who 'defected' to Beijing",
+          "url": "https://www.taipeitimes.com/News/feat/archives/2023/06/18/2003801708",
+          "date": "2023-06-18",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（转载美国之音）",
+          "title": "时隔21年，侯德健六四后北京重登台",
+          "url": "https://chinadigitaltimes.net/chinese/?p=149751",
+          "date": "2011-05-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "六四记忆·人权博物馆",
+          "title": "侯德健｜六四記憶‧人權博物館",
+          "url": "https://8964museum.com/people/en/p-c03-002/",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】历史回填。疑点：(1) 是否属于收录范围拿不准：侯德健是长居大陆的台湾歌手，此事是大陆当局对六四异见人士的扣押和变相驱逐，属于对其涉华政治活动的惩罚，但没有找到任何把他塑造成「中国人民对立面」的公开指称，更像国内政治镇压而非民族主义动员；(2) 没有找到新华社、公安部、国台办或外交部当时的任何公开表态，遣返是非公开操作，指称方的说法只能根据侯德健本人和媒体的描述推断，因此 wording 留空；(3) 日期不一：Taipei Times 称 6 月 18 日上船、6 月 20 日抵台，六四记忆博物馆称 6 月 20 日从福州被押上军舰，维基百科（引《联合早报》1990-06-22）称 6 月 16 日晚选择回台、当晚飞福州，因此 date 只写到月；(4) 在台判刑说法不一：VOA/中国数字时代写判刑 3 个月、易科罚金，中文维基写 7 个月、缓刑；(5) 1990 年初文化部门不准他发行新专辑的说法只见于中文维基（引《联合晚报》1990-02-25），未独立核实，没有写进 consequences。华视 1990-06-21、06-22 的报道页面返回 403，没能打开，没有列入。outcome_tags 里没有合适的「驱逐出境/遣返」项，建议新增 expelled 标签。（outcome_tags 暂填 none：被强制遣返在现有标签中无对应项，可考虑新增 expelled。）\n〔2026-12-22 复查〕未找到新证据〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "1990-02-vaclav-havel-dalai-lama",
+      "date": "1990-02-03",
+      "target": {
+        "zh": "瓦茨拉夫·哈维尔（捷克斯洛伐克总统）",
+        "en": "Václav Havel (President of Czechoslovakia)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "捷克斯洛伐克",
+        "en": "Czechoslovakia"
+      },
+      "trigger": {
+        "zh": "1990 年 1 月 1 日在就任总统后的首次新年讲话中表示希望教宗若望·保禄二世和达赖喇嘛来访；随后正式邀请第十四世达赖喇嘛，达赖喇嘛于 2 月初抵达布拉格访问数日，哈维尔是第一位正式邀请他访问的国家元首。",
+        "en": "In his first New Year's address as president on Jan 1, 1990 he said he hoped Pope John Paul II and the Dalai Lama would visit; he then formally invited the 14th Dalai Lama, who arrived in Prague in early February for a visit of several days. Havel was the first head of state to officially invite him."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部苏联东欧司官员",
+            "en": "Official of the MFA Department of Soviet and East European Affairs"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "gross interference in China's internal affairs",
+      "consequences": {
+        "zh": "外交部召见捷克斯洛伐克驻华大使爱德华·沙乌尔提出抗议，并以此为由推迟了该国冶金、机械和电子工业部长沃德拉日卡原定 2 月 17 日开始的访华。",
+        "en": "The MFA summoned Czechoslovak Ambassador Eduard Saul to protest and, citing the visit, postponed a trip to China by the Czechoslovak minister of metallurgy, engineering and electrotechnical industry, Vodrážka, that was due to begin on Feb 17."
+      },
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "World History Commons",
+          "title": "Havel's New Year's Address to the Nation, 1990 | World History Commons",
+          "url": "https://worldhistorycommons.org/havels-new-years-address-nation-1990",
+          "role": "trigger",
+          "format": "transcript"
+        },
+        {
+          "publisher": "藏人行政中央（tibet.net）",
+          "title": "Photo exhibition inspired by the historic meeting of Václav Havel and His Holiness the Dalai Lama to be unveiled in Prague",
+          "url": "https://tibet.net/?p=155059",
+          "date": "2020-07-09",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "Sikh Heritage Education（转载 World Sikh News 1990 年 2 月 16 日刊）",
+          "title": "China protests to Czechoslovakia – SIKH HERITAGE EDUCATION",
+          "url": "https://sikhheritageeducation.com/?p=52350",
+          "date": "1990-02-16",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "捷克国际广播电台（Radio Prague International）",
+          "title": "Dalai Lama visits Prague on first leg of European tour",
+          "url": "https://english.radio.cz/node/8589657",
+          "date": "2008-12-01",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "藏人行政中央（tibet.net）",
+          "title": "The Quiet Power of Friendship: Václav Havel, the Dalai Lama, and a Legacy That Still Speaks",
+          "url": "https://tibet.net/?p=249816",
+          "date": "2025-08-01",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Seznam Zprávy",
+          "title": "Výstava připomene první návštěvu dalajlamy v ČR i jeho narozeniny",
+          "url": "https://www.seznamzpravy.cz/clanek/vystava-pripomene-prvni-navstevu-dalajlamy-v-cr-i-jeho-narozeniny-111958",
+          "date": "2020-07-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Journal of Contemporary European Research（Renata Cuhlova、Jiri Nesiba）",
+          "title": "The Inconsistency of Czech Presidential Diplomacy and the Growth of Czech Foreign Trade with China",
+          "url": "https://jcer.net/index.php/jcer/article/download/1166/957",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "捷克外交部（Ministerstvo zahraničních věcí ČR）档案「kdo byl kdo」",
+          "title": "SAUL Eduard | Ministerstvo zahraničních věcí České republiky",
+          "url": "https://mzv.gov.cz/jnp/cz/o_ministerstvu/struktura/utvary/specializovany_archiv_mzv/kdo_byl_kdo/saul_eduard.html",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】中方指称和后果只有一个出处：锡克教文化网站 Sikh Heritage Education 2022 年转载的 World Sikh News 1990 年 2 月 16 日刊文章，北京电头，文字像通讯社（可能是新华社或合众国际社）电稿，但没有署名通讯社，原始电稿未找到；也没有找到外交部 1990 年的中文原文、《人民日报》报道或路透/美联社/合众国际社/纽约时报的当时报道。按规则（原始表态或至少两家可信媒体）达不到直接发布标准，需人工核实。另外首选石原慎太郎《花花公子》案和备选魏茨泽克会见达赖喇嘛案都没能找到中方当时的官方或官媒表态（前者只查到美国华人团体抗议，后者只查到《中国动态》（China aktuell）目录里有「中华人民共和国对魏茨泽克接见达赖喇嘛的反应」一节，正文无法打开），所以改选同年这一事件。历史回填。date 取 1990 年 2 月 3 日：该报道称达赖喇嘛的访问「周五」开始、外交部「周六」宣布推迟部长访华，1990 年 2 月 2 日为周五，与其他出处所说达赖喇嘛 2 月抵达布拉格一致，但具体日期由星期推算，未在出处中直接写明。wording 出自该报道所引中方官员原话「Havel's insistence on inviting the Dalai Lama … constitutes a gross interference in China's internal affairs」；同一官员还称此访「harmed the traditional friendship between the two countries」。指称方只是外交部苏联东欧司的未具名官员，没有发言人公开表态的出处。部长姓名据原文作 Vodrazka，中文译名为暂译。outcome_tags 填 cancelled，指部长访华被推迟（原文为 postpone），不是演出活动取消，请人工确认是否合适。原始言行（哈维尔 1990 年新年讲话）没有找到讲话原文或视频，用藏人行政中央 2020 年文章对讲话原句的引述代替。〔2026-12-21 复查〕找到：①哈维尔 1990 年新年讲话英译全文（World History Commons），原句「I would be happy if Pope John Paul II and the Dalai Lama of Tibet could visit our country before the elections, if only for a day」，已作为 trigger 补入；②《当代欧洲研究》2023 年论文（Cuhlova、Nesiba）称达赖喇嘛 1990 年 2 月以私人身份访问布拉格，此行「caused loud protests from the Chinese circles」，已作 report 补入，但未提召见大使或推迟部长访华；③捷克外交部人物档案证实 Eduard Saul 于 1988 年 11 月被任命为驻中华人民共和国大使、「hned počátkem r. 1990 byl odvolán」（1990 年初即被召回），可佐证其 1990 年 2 月仍为驻华大使这一身份，已作 report 补入，但未提召见。另：国际声援西藏运动博客 2022 年客座文章称达赖喇嘛 2 月 3 日抵达布拉格、「The Chinese embassy protested」（倡议团体文章，未列入出处）。未找到：UPI、美联社、纽约时报、洛杉矶时报、箴言报 1990 年 2 月关于召见大使、推迟部长访华的报道（检索均无结果，nytimes.com 无法打开）；外交部发言人公开表态；《人民日报》/新华社报道；召见的确切日期。Sikh Heritage Education 转载稿复核：北京电头、无通讯社署名、只写外交部「Saturday」宣布推迟、召见未写日期。召见大使和推迟部长访华仍只有单一非可信出处，仍达不到发布标准，维持待审，不作批准/驳回建议。〔2026-12-26 用户批准〕"
     },
     {
       "id": "1989-10-martin-lee-szeto-wah-basic-law-committee",
@@ -9739,6 +11216,218 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取全国人大常委会决定日1989-10-31（决定文本落款，UCLA 论文、明报文章日期一致；《基督教科学箴言报》写作「11月」，应是按公布或报道时间计）。wording 节录自决定第二条原文「在他们未放弃敌视中国政府和企图否定中英联合声明的立场之前，不能再参加起草委员会的工作」。决定原文出处是改革大数据平台转载页（中国人大网原页 npc.gov.cn/wxzl/wxzl/2004-02/09/content_327741.htm 现已重定向到首页，打不开）；该页和《基督教科学箴言报》页面用 WebFetch 打开时返回503/403，是用直接 HTTP 请求打开并核对了正文，请知悉。注意：香港律政司《基本法起草材料》及维基百科名单把二人标为「已辞职者／1989年辞职」，二人自己在六四后先宣布退出，人大常委会没有接受辞职，而是以上述理由停止其参加工作，各方「辞职／开除／暂停」的说法与此有关，不算事实矛盾。决定原文没有提到学运或「颠覆」；线索说「因支持学运」，依据是 UCLA 论文（因强烈抗议六四流血）。没有找到新华社1989年当日通稿原文，也没有找到二人当时言行的原始视频或原件，trigger 用自由亚洲电台2009年专访替代。outcome_tags 用 ban 表示不得再参加起草委员会，没有更贴切的标签。"
+    },
+    {
+      "id": "1989-10-nobel-committee-dalai-lama",
+      "date": "1989-10-05",
+      "target": {
+        "zh": "挪威诺贝尔委员会（将 1989 年诺贝尔和平奖授予第十四世达赖喇嘛）",
+        "en": "Norwegian Nobel Committee (awarding the 1989 Nobel Peace Prize to the 14th Dalai Lama)"
+      },
+      "target_type": "other",
+      "region": {
+        "zh": "挪威",
+        "en": "Norway"
+      },
+      "trigger": {
+        "zh": "1989 年 10 月 5 日在奥斯陆宣布将当年诺贝尔和平奖授予第十四世达赖喇嘛丹增嘉措，称他在争取西藏解放的斗争中始终反对使用暴力；12 月 10 日在奥斯陆颁奖，挪威国家、政府与议会代表出席。",
+        "en": "On Oct 5, 1989 the committee announced in Oslo that the year's Nobel Peace Prize would go to the 14th Dalai Lama, Tenzin Gyatso, saying he had consistently opposed violence in his struggle for the liberation of Tibet; the prize was presented in Oslo on Dec 10 with representatives of Norway's state, government and parliament attending."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国驻挪威大使馆发言人王桂生",
+            "en": "Wang Guisheng, spokesman of the Chinese Embassy in Oslo"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人",
+            "en": "MFA spokesperson"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国政府（在挪威《晨报》发表的声明）",
+            "en": "Chinese government (statement in the Norwegian daily Morgenbladet)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国政府（1989 年 10 月 7 日表态）",
+            "en": "Chinese government (statement of Oct 7, 1989)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "严重伤害了中国人民的感情",
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "NobelPrize.org（挪威诺贝尔委员会）",
+          "title": "Press release - The Nobel Peace Prize 1989 - NobelPrize.org",
+          "url": "https://www.nobelprize.org/prizes/peace/1989/press-release/",
+          "date": "1989-10-05",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "西藏在线（tibetol.cn，中国人权研究会、五洲传播出版传媒有限公司主办）",
+          "title": "10月7日-西藏在线",
+          "url": "https://www.tibetol.cn/2013/09/30/086d65beba9011eeb3d00c42a1e8003a.html",
+          "date": "2013-09-30",
+          "tier": "official",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "合众国际社（UPI）",
+          "title": "Dalai lama wins 1989 Nobel Peace Prize",
+          "url": "https://www.upi.com/Archives/1989/10/05/Dalai-lama-wins-1989-Nobel-Peace-Prize/1246623563200/",
+          "date": "1989-10-05",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "哈佛深红报（美联社稿）",
+          "title": "Dalai Lama Nabs Nobel Peace Prize",
+          "url": "https://thecrimson.com/article/1989/10/6/dalai-lama-nabs-nobel-peace-prize",
+          "date": "1989-10-06",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "基督教科学箴言报",
+          "title": "Nobel Prize for Dalai Lama Puts China on Defensive",
+          "url": "https://www.csmonitor.com/1989/1010/odali.html",
+          "date": "1989-10-10",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "NobelPrize.org",
+          "title": "The 14th Dalai Lama – Speed read - NobelPrize.org",
+          "url": "https://www.nobelprize.org/prizes/peace/1989/lama/speedread/",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "EBSCO Research Starters",
+          "title": "Tibet's Dalai Lama Receives the Nobel Peace Prize",
+          "url": "https://www.ebsco.com/research-starters/history/tibets-dalai-lama-receives-nobel-peace-prize",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】①指称对象：中方批评针对的是授奖决定本身（使馆称「明显干涉中国内政」，外交部称诺委会的选择是「公开支持达赖和西藏分裂分子」），故 target 填挪威诺贝尔委员会、target_type 填 other；诺委会由挪威议会选任但独立运作，不属「以国家、政府、议会名义」的行为，中方也未点名委员会主席或委员。若认为应以达赖喇嘛本人为指称对象、或认为诺委会属机构不宜收录，请人工改判。②全部指称原文都是英文转述，没有找到 1989 年外交部或驻挪使馆的中文原文，也没有找到《人民日报》或新华社当时的报道。历史回填。date 取 10 月 5 日宣布授奖当天：中国驻奥斯陆使馆发言人王桂生当天即表态，是最早的一次；外交部发言人在北京的表态据《基督教科学箴言报》10 月 10 日报道发生在「上周末」（即 10 月 7–8 日前后），具体日期和发言人姓名未能核实。wording 出自美联社稿（《哈佛深红报》10 月 6 日转载）引王桂生原话「this has hurt the people's feelings」；同日合众国际社稿引他的话为「a clear interference in the internal affairs of China」。外交部发言人的措辞据《箴言报》为「extreme regret and indignation」「open support for the Dalai Lama and the Tibetan separatists」。NobelPrize.org 的 speed read 页引中国政府 1989 年 12 月 12 日在挪威《晨报》（Morgenbladet）发表的声明，称挪威国家、政府、议会要员出席颁奖「is perceived as interfering significantly in internal Chinese affairs」，作为后续放在 response 组；该页面没有标注发布日期。《纽约时报》10 月 6 日报道（Sheila Rule）据检索摘要称王桂生说授奖「wounded the feelings of the Chinese people」，但纽约时报页面无法打开，故未列入出处，wording 也未采用。未找到抵制颁奖礼、经济报复等后果的可靠出处（有检索摘要称中国驻挪威大使抵制颁奖礼，未能在打开的页面中核实），故省略 consequences，outcome_tags 填 none。原始言行没有视频，用诺委会 1989 年 10 月 5 日新闻公报代替。（出处「EBSCO Research Starters」页面只标年份 2021，未填 date。）〔2026-12-21 复查〕找到：中方表态的中文原文——中国人权研究会等主办的「西藏在线」（tibetol.cn）「历史上的今天·10月7日」栏目 1989 年条目「我国政府抗议将诺贝尔和平奖授予达赖」，全文照录我国政府对授奖「表示极大遗憾和愤慨」，称此举「是对达赖和西藏分裂主义分子破坏民族团结、分裂祖国活动的公然支持，是对中国内政的粗暴干涉，严重伤害了中国人民的感情」，并称诺委会这是「错误决定」；镜中网（day.mirrorcn.com）同文条目注明日期为 1989 年 10 月 7 日（该站非可信媒体，未列入出处）。已补入 sources（accusation，tier official），accusers 增「中国政府（1989 年 10 月 7 日表态）」，wording 由美联社英文转述改为该中文原文短语「严重伤害了中国人民的感情」；date 仍取 10 月 5 日使馆最早表态，wording 出自 10 月 7 日的政府表态。该中文表态与《箴言报》所引北京发言人措辞（extreme regret and indignation / open support for the Dalai Lama and the Tibetan separatists）一一对应，10 月 7 日为周六，与「上周末」吻合，推断即同一次表态，但两处中文页面均只写「我国政府」，未写外交部、发言人姓名或发布形式（声明/答问），也未注明出自《人民日报》或新华社，发言人姓名仍未核实。纽约时报 10 月 6 日 Sheila Rule 报道：nytimes.com 与 web.archive.org 均无法用 WebFetch 打开，只在一个个人博客的全文转载中看到（URL 为 nytimes.com/1989/10/06/world/dalai-lama-wins-the-nobel-peace-prize.html，称王桂生为使馆 counselor，引语为「It has hurt the Chinese people's feelings」），未列入出处。另见 World Sikh News 1989 年 10 月 13 日刊转载稿（sikhheritageeducation.com/?p=65243）引王桂生「The decision has deeply hurt the Chinese people's feelings」，非可信媒体，未列入。中国大使抵制颁奖礼：仍未找到任何可核实出处，consequences 与 outcome_tags 不变。还缺：《人民日报》/新华社 1989 年当时原报道、外交部发言人姓名、抵制颁奖礼出处。指称原话与日期现已有中文官方文本加多家英文报道互证，证据层面已足够；是否收录仍取决于疑点①（指称对象为诺委会这一机构是否属范围），属人工范围判断，本次不作批准或驳回建议。〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "1989-02-noboru-takeshita-war-aggression",
+      "date": "1989-02-20",
+      "target": {
+        "zh": "竹下登（日本首相）",
+        "en": "Noboru Takeshita (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "1989年2月14日在众议院全体会议、2月18日在众议院预算委员会答辩中称，上次大战是否属于侵略战争，是「后世的史家」应当评价的问题。",
+        "en": "In answers in the House of Representatives plenary on 14 February 1989 and its Budget Committee on 18 February 1989, said whether the last war was a war of aggression was a question for \"historians of later generations\" to evaluate."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社（报道全国人大常委会委员、历史学家刘大年发言）",
+            "en": "Xinhua News Agency (reporting remarks by NPC Standing Committee member and historian Liu Danian)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "I don't know why they are waiting for 'future' historians to judge.",
+      "consequences": {
+        "zh": "据合众国际社报道，竹下登与外相宇野宗佑、官房长官小渊惠三商议后表示，日本对二战的官方看法不变，并将通过外交渠道向中方说明。据国会会议录，竹下登2月27日在众议院预算委员会称此前答辩「舌足らず」（言不尽意），对在其他国家招致批评性反应表示遗憾，并称不能否认日本过去行为的「侵略的事実」；3月3日、3月6日在众参两院预算委员会重申。",
+        "en": "According to UPI, after meeting Foreign Minister Sosuke Uno and Chief Cabinet Secretary Keizo Obuchi, Takeshita said Japan's official view of the war was unchanged and would be conveyed to China through diplomatic channels. According to the Diet record, on 27 February in the House of Representatives Budget Committee Takeshita called his earlier answer \"insufficiently expressed\", said it was regrettable that it had drawn critical reactions in other countries, and said the \"fact of aggression\" in Japan's past conduct could not be denied; he repeated this in the budget committees of both houses on 3 and 6 March."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "国立国会図書館 国会会議録検索システム",
+          "title": "第114回国会 衆議院 本会議 第5号（平成元年2月14日）竹下登内閣総理大臣答弁",
+          "url": "https://kokkai.ndl.go.jp/api/speech?speechID=111405254X00519890214_013&recordPacking=json",
+          "date": "1989-02-14",
+          "role": "trigger",
+          "format": "transcript"
+        },
+        {
+          "publisher": "国立国会図書館 国会会議録検索システム",
+          "title": "第114回国会 衆議院 予算委員会 第4号（平成元年2月18日）竹下登内閣総理大臣答弁",
+          "url": "https://kokkai.ndl.go.jp/api/speech?speechID=111405261X00419890218_194&recordPacking=json",
+          "date": "1989-02-18",
+          "role": "trigger",
+          "format": "transcript"
+        },
+        {
+          "publisher": "UPI Archives",
+          "title": "China says Japan downplaying Hirohito's war role",
+          "url": "https://www.upi.com/Archives/1989/02/21/China-says-Japan-downplaying-Hirohitos-war-role/1385604040400/",
+          "date": "1989-02-21",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国社会科学网（近代史研究所 侯中军）",
+          "title": "弘扬正确的抗战史观、二战史观",
+          "url": "http://www.cass.cn/xueshuchengguo/xscg_lsyjy/202508/t20250826_5912588.shtml",
+          "date": "2025-08-26",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中华文史网（张海鹏，原载《抗日战争研究》2000年第1期）",
+          "title": "刘大年 - 中华文史网",
+          "url": "https://www.qinghistory.cn/c/2004-07-19/354622.shtml",
+          "date": "2004-07-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "国立国会図書館 国会会議録検索システム",
+          "title": "第114回国会 衆議院 予算委員会 第6号（平成元年2月27日）竹下登内閣総理大臣答弁",
+          "url": "https://kokkai.ndl.go.jp/api/speech?speechID=111405261X00619890227_067&recordPacking=json",
+          "date": "1989-02-27",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "国立国会図書館 国会会議録検索システム",
+          "title": "第114回国会 衆議院 予算委員会 第8号（平成元年3月3日）竹下登内閣総理大臣答弁",
+          "url": "https://kokkai.ndl.go.jp/api/speech?speechID=111405261X00819890303_111&recordPacking=json",
+          "date": "1989-03-03",
+          "role": "response",
+          "format": "transcript"
+        }
+      ],
+      "added": "2026-12-26",
+      "review_note": "【有疑点】历史回填。只有合众国际社一家可信媒体报道到指称：报道称刘大年在全国人大常委会会议上的发言经新华社报道，并说明这不是中国政府的正式表态；新华社称与会委员对日本「歪曲历史」表示愤慨。中国社科网2025年文章称刘大年的批判在1989年2月20日，date 据此取2月20日，UPI 报道日为2月21日。wording 是 UPI 引述刘大年话的英译，未找到新华社、人民日报中文原文。线索所说中国外交部当时的反应，只在一份日本修正主义团体的英文小册子（sdh-fact.com）中见到转述（「日本军国主义发动了侵略战争……」），不属可信来源，未列入，也未在外交部或人民日报找到原文。竹下登国会答辩的具体日期（2月14日至18日之间）和日文原话没有核实。据维基百科引用，《纽约时报》1989年3月7日报道竹下登改口承认侵略，但该页面未能打开，未列入。没有找到原始答辩视频或会议录。需要查人民日报1989年2月下旬的版面和外交部发言人记录后再决定。\n〔2026-12-22 复查〕找到：①国会会议录原件（国立国会图书馆 API，会议录检索页面需 JS，标题按会议录字段著录）核实了被指称言行：竹下登1989-02-14众议院全体会议称「さきの大戦が侵略戦争であったかどうか。この問題は、いつも申し上げますように、後世の史家がこれを評価すべき問題であると考えます」，1989-02-18众议院预算委员会答复日共不破哲三质询时称「これを総括して侵略戦争だ、こういうことはやはり私は、これは後世の史家そのものが評価すべき問題であろう」，trigger 已据此改写并列入两处原件；②日方回应：1989-02-27众议院预算委员会竹下称答辩「舌足らず」、对「他の国々で批判的な反応を招く」表示遗憾、「侵略的事実を否定することはできない」，03-03（明确提到「アジアの国々等で批判的反応を招く」）、03-06参议院预算委员会重申，已补入 consequences 与 response 出处（《纽约时报》1989-03-07 报道应即指此改口，但 nytimes.com 仍无法打开，未列入）；③张海鹏文（中华文史网，原载《抗日战争研究》2000年第1期）称刘大年1989年2月20日在七届全国人大常委会第六次会议上就此发言，与中国社科网一致，date 维持02-20；但 UPI 称新华社转述的是「Tuesday」的发言，1989-02-21 为星期二，日期仍有一天出入；④再次打开 UPI 原文，确认 wording 是 UPI 引号内原话，另有引语「Nobody could ever change the nature of the Japanese military's aggression against China.」。仍缺：新华社/人民日报中文原文（据检索摘要和学习强国转载，发言题为《日本当局为什么在侵华战争性质问题上倒退？》且次日《人民日报》全文刊发，但未打开任何能证实人民日报刊发的页面，未写入 accusers）；外交部发言人当时表态（检索摘要称德文《China aktuell》1989年4月号提到外交部发言人回应，但该 PDF 被反爬拦截未能打开，未采用）；仍只有 UPI 一家可信媒体报道指称。暂不建议批准或驳回：被指称言行、日期、日方回应已由一手会议录坐实，属收录范围的可能性较大（官媒报道人大常委会委员公开谴责、日方首相被迫在国会更正）；但指称方原文与第二家独立可信出处仍缺，需补到人民日报1989-02-21版面或外交部记录后可建议批准。另：竹下登更正并对引起批评表示遗憾，outcome_tags 是否仍取 none 请审核人判断（该更正非正式道歉，暂未改）。〔2026-12-26 用户批准〕"
     }
   ]
 }
