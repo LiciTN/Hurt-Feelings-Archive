@@ -61,6 +61,7 @@ h1{font:400 clamp(58px,8.4vw,104px)/1 "Zhi Mang Xing",var(--kai);filter:url(#cra
 .f:focus-within::before{border-width:6px;border-color:#8d8597}
 .ctl input::-webkit-search-cancel-button{cursor:pointer}
 .sel{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+.span{display:flex;align-items:center}.span select{flex:1;padding:8px 6px 8px 14px}.span span{color:var(--mut)}
 .chips{display:flex;flex-wrap:wrap;gap:4px 8px}
 .chips button,.tag{position:relative;isolation:isolate;font:16px var(--kai);color:var(--ink);background:none;border:0;cursor:pointer}
 .chips button{padding:6px 13px;min-height:44px}
@@ -118,7 +119,7 @@ article.mark{color:var(--mut)}article.mark p{font-size:18px;margin-top:2px}
     <div class="f"><select id="fWho" aria-label="谁做的"></select></div>
     <div class="f"><select id="fType" aria-label="事件类型"></select></div>
     <div class="f"><select id="fGroup" aria-label="针对的群体"></select></div>
-    <div class="f"><select id="fYear" aria-label="年份"></select></div>
+    <div class="f span" id="time" role="group"><select id="fFrom"></select><span aria-hidden="true">–</span><select id="fTo"></select></div>
   </div>
   <div class="chips" id="chips" role="group" aria-label="官方起了什么作用"></div>
   <div class="status"><span id="count" role="status" aria-live="polite"></span><button class="reset" id="reset" type="button" hidden>清除筛选</button></div>
@@ -183,11 +184,11 @@ const EN_V = {
 
 const UI = {
   zh:{doc:"褪色的彩虹 · Faded Rainbow", h1:"褪色的<br>彩虹", intro:"2008 年 2 月，北京同志中心成立，彩虹从最底下亮起来。往上走，一次次封禁、取消和处分，让它慢慢褪了色。",
-    ph:"搜索事件、机构、地点……", search:"搜索", who:"谁做的", type:"类型", group:"群体", year:"年份", all:"全部", groupL:"针对的群体", out:"后果",
+    ph:"搜索事件、机构、地点……", search:"搜索", who:"谁做的", type:"类型", group:"群体", time:"时间", from:"从哪一年", to:"到哪一年", all:"全部", groupL:"针对的群体", out:"后果",
     role:"官方起了什么作用", sep:"、", colon:"：", num:n => `（${n}）`, total:n => `共 ${n} 条`, shown:(n, t) => `显示 ${n} / ${t} 条`, reset:"清除筛选", none:"没有符合条件的案例。",
     mark:"习近平出任中共中央总书记。<br>从这里往上，彩虹开始褪色。", origin:"<b>2008.2.14</b>彩虹从这里开始", nav:"主题", btn:"EN", held:"出处因保护当事人未公开", help:'如果你正在难过，或有伤害自己的念头，请告诉一个你信任的人，或拨打全国统一心理援助热线 <a href="tel:12356">12356</a>。遇到紧急危险，请打 120 或 110。其他国家和地区的热线可在 <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> 查找。', fail:"数据没有加载出来，请刷新页面再试。", note:'<b>收什么。</b>从 2008 年 2 月北京同志中心成立算起，两种事都收：一种是公开露面、限制松动、获得支持的「上升」时刻；另一种是发生在中国大陆，因性倾向、性别认同、性别表达或相关内容而受到限制、惩罚、暴力或贬损的具体事件，每条附出处；出处印有普通当事人真名的，只注明，不放链接。<br><b>颜色的意思。</b>背景彩虹的浓淡跟着年代走：2012 年 11 月以前最鲜艳，之后逐年变灰，这是本站的画法，不是统计。标签上的六种颜色表示官方在事件中起的作用，只依据出处标注；「未见官方角色」是说现有出处没有提到，不等于没有。<br><b>隐私。</b>普通当事人一律匿名。<br><b>补充和纠错。</b>请在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处。数据公开在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>。'},
   en:{doc:"Faded Rainbow · 褪色的彩虹", h1:"Faded<br>Rainbow", intro:"In February 2008 the Beijing LGBT Center opened, and at the very bottom of this page a rainbow lights up. On the way up, ban by ban and cancellation by cancellation, it loses its colour.",
-    ph:"Search cases…", search:"Search", who:"Who did it", type:"Type", group:"Group", year:"Year", all:"all", groupL:"Group targeted", out:"Outcome",
+    ph:"Search cases…", search:"Search", who:"Who did it", type:"Type", group:"Group", time:"Time range", from:"From year", to:"To year", all:"all", groupL:"Group targeted", out:"Outcome",
     role:"What role officials played", sep:", ", colon:": ", num:n => ` (${n})`, total:n => `${n} cases`, shown:(n, t) => `Showing ${n} of ${t}`, reset:"Clear filters", none:"No cases match these filters.",
     mark:"Xi Jinping becomes General Secretary of the Communist Party.<br>From here up, the rainbow begins to fade.", origin:"<b>14 February 2008</b>The rainbow starts here", nav:"Topics", btn:"中文", held:"Sources withheld to protect the person", help:'If you are struggling or thinking of hurting yourself, please tell someone you trust. In mainland China, call the national psychological support hotline on <a href="tel:12356">12356</a>, or 120 or 110 in an emergency. Elsewhere, find a helpline at <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a>.', fail:"The data did not load. Please refresh the page.", note:'<b>What is included.</b> Two kinds of event since the Beijing LGBT Center was founded in February 2008: moments “on the rise”, when people were visible, supported or less restricted; and specific events in mainland China in which people, groups or works were restricted, punished, attacked or disparaged because of sexual orientation, gender identity, gender expression or related content. Every case cites its sources, except where they print a private individual’s real name; those are marked but not linked.<br><b>What the colours mean.</b> The rainbow in the background follows the years: brightest up to November 2012, then greyer each year. That is an artistic choice, not a statistic. The six label colours show the role officials played, based only on the sources. “No official role reported” means the sources do not mention one, not that there was none.<br><b>Privacy.</b> Private individuals are not named.<br><b>Additions and corrections.</b> Open an Issue in the <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub repository</a> with a source. The data is public in <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>.'}
 };
@@ -197,7 +198,7 @@ let CASES = [];
 const TURN = "2012-11-15", END = "2026-06";   // 彩虹从 TURN 开始褪色，到 END 只剩灰
 const month = s => +s.slice(0, 4) * 12 + (+s.slice(5, 7) || 1) - 1;
 const $ = id => document.getElementById(id), split = s => s.split("、");
-const SEL = {who:"fWho", type:"fType", group:"fGroup", year:"fYear"};
+const SEL = {who:"fWho", type:"fType", group:"fGroup"};
 // 和「伤害感情」共用同一个语言设置
 let lang = (() => { try { return localStorage.getItem("hfa-lang") === "en" ? "en" : "zh"; } catch(e){ return "zh"; } })();
 const L = () => UI[lang], en = () => lang === "en";
@@ -209,15 +210,16 @@ function chrome(){
   const u = L(); document.documentElement.lang = en() ? "en" : "zh-Hans"; document.title = u.doc;
   $("h1").innerHTML = u.h1; $("intro").textContent = u.intro; $("note").innerHTML = u.note; $("origin").innerHTML = u.origin; $("lang").textContent = u.btn; $("reset").textContent = u.reset;
   $("q").placeholder = u.ph; $("q").setAttribute("aria-label", u.search); $("chips").setAttribute("aria-label", u.role);
-  $("fWho").setAttribute("aria-label", u.who); $("fType").setAttribute("aria-label", u.type); $("fGroup").setAttribute("aria-label", u.groupL); $("fYear").setAttribute("aria-label", u.year);
+  $("fWho").setAttribute("aria-label", u.who); $("fType").setAttribute("aria-label", u.type); $("fGroup").setAttribute("aria-label", u.groupL); $("time").setAttribute("aria-label", u.time); $("fFrom").setAttribute("aria-label", u.from); $("fTo").setAttribute("aria-label", u.to);
   const nav = document.querySelector("[data-topics]"); nav.setAttribute("aria-label", u.nav);
   nav.children[0].textContent = en() ? "Hurt Feelings" : "伤害感情"; nav.children[1].innerHTML = rainbowText(en() ? "Faded Rainbow" : "褪色的彩虹").replace(/> </g, ">&nbsp;<"); nav.children[1].setAttribute("aria-label", en() ? "Faded Rainbow" : "褪色的彩虹");
 }
-const st = {q:"", role:"", who:"", type:"", group:"", year:""};
+const st = {q:"", role:"", who:"", type:"", group:"", from:"", to:""};
 
 const hit = (c, skip) =>
   (skip === "role" || !st.role || c.role === st.role) &&
   Object.keys(SEL).every(k => k === skip || !st[k] || split(c[k]).includes(st[k])) &&
+  (!st.from || c.year >= st.from) && (!st.to || c.year <= st.to) &&
   st.q.toLowerCase().split(/\s+/).every(w => !w || [c.zh.t, c.zh.x, c.en.t, c.en.x, c.who, c.type, c.group, c.out, c.date, role(c.role).n, ...c.s.flatMap(s => [s[0], s[1]]), EN_ROLES[c.role][0], ...["who","type","group","out"].flatMap(k => split(c[k]).map(v => EN_V[v] || ""))].join(" ").toLowerCase().includes(w));
 
 const link = (k, v) => split(v).map(x => `<button class="lk" type="button" data-f="${k}" data-v="${x}">${V(x)}</button>`).join(L().sep);
@@ -226,9 +228,14 @@ function render(){
   const u = L();
   for (const [k, id] of Object.entries(SEL)){
     const pool = CASES.filter(c => hit(c, k)), vals = [...new Set(CASES.flatMap(c => split(c[k])))];
-    if (k === "year") vals.sort().reverse();
     $(id).innerHTML = `<option value="">${u[k]}${u.colon}${u.all}</option>` + vals.map(v => `<option value="${v}">${V(v)}${u.num(pool.filter(c => split(c[k]).includes(v)).length)}</option>`).join("");
     $(id).value = st[k]; $(id).parentNode.classList.toggle("set", !!st[k]);
+  }
+  // 时间：左边选起始年，右边选结束年；停在两头就等于不限
+  if (CASES.length){
+    const ys = CASES.map(c => +c.year), a = Math.min(...ys), b = Math.max(...ys), opt = Array.from({length:b - a + 1}, (_, i) => `<option>${a + i}</option>`).join("");
+    $("fFrom").innerHTML = $("fTo").innerHTML = opt; $("fFrom").value = st.from || a; $("fTo").value = st.to || b;
+    $("time").classList.toggle("set", !!(st.from || st.to));
   }
   const pool = CASES.filter(c => hit(c, "role"));
   if (!$("chips").children.length) $("chips").innerHTML = ROLES.map(o => `<button type="button"${o.k === "rise" ? ' class="up"' : ""} data-k="${o.k}" style="--c:${o.c}"></button>`).join("");
@@ -236,8 +243,9 @@ function render(){
   const cs = CASES.filter(c => hit(c)), any = Object.values(st).some(v => v.trim());
   $("count").textContent = any ? u.shown(cs.length, CASES.length) : u.total(CASES.length);
   $("reset").hidden = !any;
-  // 没有筛选时，在 2012 年 11 月的位置插一条年代分界
-  const rows = any || !cs.length ? cs : [...cs.filter(c => c.date > TURN), {mark:true, date:TURN}, ...cs.filter(c => c.date <= TURN)];
+  // 没有别的筛选、时间也包含 2012 年时，在 2012 年 11 月的位置插一条年代分界
+  const turn = !["q", "role", "who", "type", "group"].some(k => st[k].trim()) && (st.from || "0") <= "2012" && (st.to || "9") >= "2012";
+  const rows = !turn || !cs.length ? cs : [...cs.filter(c => c.date > TURN), {mark:true, date:TURN}, ...cs.filter(c => c.date <= TURN)];
   $("list").innerHTML = rows.map(c => { if (c.mark) return `<article class="mark" data-d="${TURN}"><time>2012.11</time><p>${u.mark}</p></article>`;
     const o = role(c.role);
     return `<article data-d="${c.date}"><time>${c.date.slice(0, 7).replace("-", ".")}</time><button class="tag${o.k === "rise" ? " up" : ""}" type="button" data-f="role" data-v="${o.k}" title="${rd(o)}" style="--c:${o.c}">${rn(o)}</button><h2>${T(c, "t")}</h2><p>${T(c, "x")}</p><dl>${[[u.who, link("who", c.who)], [u.type, link("type", c.type)], [c.role === "rise" ? u.group : u.groupL, link("group", c.group)], [u.out, split(c.out).map(V).join(u.sep)]].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><div class="src">${srcLinks(c)}</div>${c.help ? `<p class="help">${u.help}</p>` : ""}</article>`; }).join("")
@@ -304,6 +312,11 @@ addEventListener("scroll", () => { if (!tick) tick = requestAnimationFrame(() =>
 
 $("q").oninput = e => { st.q = e.target.value; render(); };
 for (const [k, id] of Object.entries(SEL)) $(id).onchange = e => { st[k] = e.target.value; render(); };
+const time = (k, o) => e => { const all = [...e.target.options].map(x => x.value), v = e.target.value;
+  st[k] = v === (k === "from" ? all[0] : all[all.length - 1]) ? "" : v;
+  if (st.from && st.to && st.from > st.to) st[o] = v;   // 起止颠倒时，另一头跟着走
+  render(); };
+$("fFrom").onchange = time("from", "to"); $("fTo").onchange = time("to", "from");
 $("chips").onclick = e => { const b = e.target.closest("button"); if (b){ st.role = st.role === b.dataset.k ? "" : b.dataset.k; render(); } };
 $("list").onclick = e => { const b = e.target.closest("[data-f]"); if (!b) return; st[b.dataset.f] = b.dataset.v; render();
   document.querySelector(".ctl").scrollIntoView({block:"start", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"}); $("reset").focus({preventScroll:true}); };
