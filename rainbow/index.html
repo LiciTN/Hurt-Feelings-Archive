@@ -139,9 +139,9 @@ const ROLES = [
   {k:"direct",   n:"直接打压",           c:"#f0787a", p:"#fde3e2", d:"官方发文、执法、判决或处罚"},
   {k:"directed", n:"授意施压",           c:"#f7ab62", p:"#feecd8", d:"有出处显示，机构应官方要求行事"},
   {k:"punished", n:"惩罚受害者或声援者", c:"#f3d650", p:"#fdf6cf", d:"拘留、处分、删帖等"},
-  {k:"failed",   n:"保护缺位",           c:"#7fc08a", p:"#e1f2e3", d:"不作为、迟延、申诉被驳回"},
+  {k:"failed",   n:"保护缺位",           c:"#7fc08a", p:"#e1f2e3", d:"有关部门、学校或医院本该保护，却没有做到"},
   {k:"intervened",n:"已介入处理",        c:"#78a5de", p:"#e0ebf9", d:"抓人、立案、问责，如实记录"},
-  {k:"none",     n:"未见官方角色",       c:"#ae88c9", p:"#efe5f5", d:"现有出处里没有提到"},
+  {k:"unseen",   n:"看不见的手",         c:"#ae88c9", p:"#efe5f5", d:"官方没有露面，背后是谁的决定也没说清"},
   {k:"rise",     n:"浮现",               c:"#e0a13c", p:"#fff", d:"公开露面、限制松动、获得支持的时刻"}
 ];
 const STRANDS = ROLES.slice(0, 6);   // 彩虹只有六道，「浮现」是六道都亮
@@ -177,9 +177,9 @@ const EN_ROLES = {
   direct:["Direct suppression","Official orders, enforcement, rulings or penalties"],
   directed:["Acting on orders","Sources show an institution acted at officials' request"],
   punished:["Punished victims or supporters","Detention, discipline, deleted posts and the like"],
-  failed:["Failed to protect","Inaction, delay, or appeals turned down"],
+  failed:["Failed to protect","Authorities, schools or hospitals that should have protected people did not"],
   intervened:["Authorities stepped in","Arrests, cases opened or accountability, recorded as reported"],
-  none:["No official role reported","Not mentioned in the sources we have"],
+  unseen:["The unseen hand","No official steps forward, and who decided is left unclear"],
   rise:["Coming into view","Moments of visibility, support, or restrictions easing"]
 };
 const EN_V = {

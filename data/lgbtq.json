@@ -57,7 +57,7 @@
   {
    "id": "rela",
    "date": "2017-05",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "内容审查",
    "group": "女同性恋",
@@ -115,7 +115,7 @@
   {
    "id": "cnsa",
    "date": "2017-06-30",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "政策法规、内容审查",
    "group": "整体",
@@ -173,7 +173,7 @@
   {
    "id": "weibo-2018",
    "date": "2018-04-13",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "内容审查、账号封禁",
    "group": "整体",
@@ -197,7 +197,7 @@
   {
    "id": "eurovision",
    "date": "2018-05",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "内容审查",
    "group": "整体",
@@ -255,7 +255,7 @@
   {
    "id": "weibo-les",
    "date": "2019-04-13",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "内容审查",
    "group": "女同性恋",
@@ -284,7 +284,7 @@
   {
    "id": "shanghaipride",
    "date": "2020-08-13",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "组织与活动",
    "group": "整体",
@@ -313,7 +313,7 @@
   {
    "id": "wechat",
    "date": "2021-07-06",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "账号封禁",
    "group": "整体",
@@ -371,7 +371,7 @@
   {
    "id": "advocacy-china",
    "date": "2021-11-04",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "组织与活动",
    "group": "整体",
@@ -400,7 +400,7 @@
   {
    "id": "friends",
    "date": "2022-02-11",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "内容审查",
    "group": "女同性恋",
@@ -453,7 +453,7 @@
   {
    "id": "shock",
    "date": "2022-07",
-   "role": "none",
+   "role": "failed",
    "who": "机构、个人或群体",
    "type": "医疗、家庭",
    "group": "跨性别",
@@ -511,7 +511,7 @@
   {
    "id": "beijing-center",
    "date": "2023-05-15",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "组织与活动",
    "group": "整体",
@@ -540,7 +540,7 @@
   {
    "id": "amei",
    "date": "2023-08-05",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "组织与活动",
    "group": "整体",
@@ -661,7 +661,7 @@
   {
    "id": "together",
    "date": "2025-09-12",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "内容审查",
    "group": "男同性恋",
@@ -772,7 +772,7 @@
   {
    "id": "photographer-2021",
    "date": "2021-12",
-   "role": "none",
+   "role": "failed",
    "who": "个人或群体",
    "type": "自杀个案、校园",
    "group": "性别表达",
@@ -1264,7 +1264,7 @@
   {
    "id": "wechat-2026",
    "date": "2026-05",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "账号封禁",
    "group": "整体",
@@ -1288,7 +1288,7 @@
   {
    "id": "aymoz-pride-pin-2026",
    "date": "2026-12",
-   "role": "none",
+   "role": "unseen",
    "who": "机构",
    "type": "组织与活动",
    "group": "整体",
@@ -1505,7 +1505,7 @@
   {
    "id": "student-dropout-2019",
    "date": "2019-12",
-   "role": "none",
+   "role": "failed",
    "who": "机构",
    "type": "校园",
    "group": "男同性恋",
