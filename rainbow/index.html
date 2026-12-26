@@ -15,11 +15,13 @@ h1,h2,h3,p,dl,dd{margin:0}
 .tp i{font-style:normal}
 .tp-hurt{font-family:"ZCOOL KuaiLe",cursive;font-size:19px;color:#6f6f6f}
 .tp-hurt:hover{color:#e5383b;text-decoration:underline wavy #e5383b}
-.tp-rain{font-family:"Long Cang",cursive;font-size:29px;filter:url(#crayon-text)}
+.tp-rain{font-family:"Long Cang",cursive;font-size:29px;filter:url(#crayon-text);color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(to bottom,#a29ca7 26%,rgba(162,156,167,.7) 46%,rgba(162,156,167,0) 74%),linear-gradient(to right,#e0585b,#e58a35 22%,#cfa51c 42%,#4f9e5d 62%,#4d82c4 82%,#8f62b0)}
+.tp-rain i{color:transparent!important}
 .lang{font:16px var(--kai);background:none;border:0;color:var(--mut);min-height:44px;padding:0 10px}
-dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:15px;margin-top:12px}
+dl{display:flex;flex-wrap:wrap;gap:0 20px;font-size:15px;line-height:1.75;margin-top:6px}
+dl div{display:flex;gap:8px}dt{flex:none}
 dt{color:var(--mut)}
-.src{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14.5px;margin-top:12px;color:var(--mut)}
+.src{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14.5px;margin-top:4px;color:var(--mut)}
 .note{max-width:1120px;margin:auto;padding:28px 20px 48px;font-size:14.5px;color:var(--mut)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
@@ -64,13 +66,12 @@ h1{font:400 clamp(58px,8.4vw,104px)/1 "Zhi Mang Xing",var(--kai);filter:url(#cra
 
 /* 时间线：第一条在右边，和筛选区并排 */
 .line{position:relative;z-index:1;max-width:1120px;min-height:360px;margin:auto;padding:26px 20px 0}
-article{width:calc(50% - 128px);margin:0 0 26px;position:relative}
-article:nth-child(odd){margin-left:auto}
-article:first-child{margin-top:-250px}
-article:not(:first-child){margin-top:-135px}
-article:nth-child(2){margin-top:-60px}
+/* 宽屏上的位置由 place() 按实际高度排，两列之间不留大块空白 */
+article{width:calc(50% - 128px);position:absolute;left:20px}
+article.r{left:auto;right:20px}
+article p{line-height:1.65}
 article time{font:400 38px/1 "Zhi Mang Xing",var(--kai)}
-article h2{font:700 23px/1.4 var(--kai);margin:4px 0 6px}
+article h2{font:700 22px/1.35 var(--kai);margin:2px 0 4px}
 .tag{padding:2px 11px;min-height:32px;font-size:15.5px;margin-left:8px;vertical-align:5px}
 .tag::before{opacity:.62;border-radius:8px}
 .tag:hover::before{opacity:1}
@@ -80,7 +81,7 @@ article h2{font:700 23px/1.4 var(--kai);margin:4px 0 6px}
 @media(max-width:860px){
   .hero{padding:20px 20px 0 104px}.hero>*{width:auto}
   .line{padding-left:104px}.empty{width:auto}
-  article,article:nth-child(n){width:auto;margin:0 0 44px}
+  article{width:auto;position:relative;left:auto;margin:0 0 32px}article.r{right:auto}
 }
 @media(max-width:460px){.sel{grid-template-columns:1fr}}
 /* 英文版 */
@@ -218,9 +219,21 @@ function render(){
   $("count").textContent = any ? u.shown(cs.length, CASES.length) : u.total(CASES.length);
   $("reset").hidden = !any;
   $("list").innerHTML = cs.map(c => { const o = role(c.role);
-    return `<article><time>${c.date.slice(0, 7).replace("-", ".")}</time><button class="tag" type="button" data-f="role" data-v="${o.k}" title="${rd(o)}" style="--c:${o.c}">${rn(o)}</button><h2>${T(c, "t")}</h2><p>${T(c, "x")}</p><dl><dt>${u.who}</dt><dd>${link("who", c.who)}</dd><dt>${u.type}</dt><dd>${link("type", c.type)}</dd><dt>${u.groupL}</dt><dd>${link("group", c.group)}</dd><dt>${u.out}</dt><dd>${split(c.out).map(V).join(u.sep)}</dd></dl><div class="src">${srcLinks(c)}</div>${c.help ? `<p class="help">${u.help}</p>` : ""}</article>`; }).join("")
+    return `<article><time>${c.date.slice(0, 7).replace("-", ".")}</time><button class="tag" type="button" data-f="role" data-v="${o.k}" title="${rd(o)}" style="--c:${o.c}">${rn(o)}</button><h2>${T(c, "t")}</h2><p>${T(c, "x")}</p><dl>${[[u.who, link("who", c.who)], [u.type, link("type", c.type)], [u.groupL, link("group", c.group)], [u.out, split(c.out).map(V).join(u.sep)]].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><div class="src">${srcLinks(c)}</div>${c.help ? `<p class="help">${u.help}</p>` : ""}</article>`; }).join("")
     || `<p class="empty">${u.none}</p>`;
-  paint();
+  place(); paint();
+}
+
+// 按时间顺序，把每条放进当时较短的一列；第一条在右边，和筛选区并排
+function place(){
+  const box = $("list"), as = [...box.querySelectorAll("article")];
+  if (innerWidth <= 860){ box.style.height = ""; as.forEach(a => { a.style.top = ""; a.classList.remove("r"); }); return; }
+  const gap = 38, hs = as.map(a => a.offsetHeight), end = [26, -224]; let last = -1e9;   // end：左列、右列目前排到哪里
+  as.forEach((a, i) => {
+    const r = end[1] <= end[0] ? 1 : 0, y = Math.max(end[r], last + 56);   // 后一条总比前一条低一点，时间顺序看得出来
+    a.classList.toggle("r", !!r); a.style.top = y + "px"; last = y; end[r] = y + hs[i] + gap;
+  });
+  box.style.height = as.length ? Math.max(...end) + "px" : "";
 }
 
 // 彩虹固定在背景里：开头的弯道随页面滚走，之后停在原处；最上面（最近）又淡又灰，越往下（越早）颜色越浓
@@ -258,7 +271,8 @@ $("list").onclick = e => { const b = e.target.closest("[data-f]"); if (!b) retur
 $("reset").onclick = () => { Object.keys(st).forEach(k => st[k] = ""); $("q").value = ""; render(); $("q").focus({preventScroll:true}); };
 $("lang").onclick = () => { lang = en() ? "zh" : "en"; try { localStorage.setItem("hfa-lang", lang); } catch(e){} chrome(); render(); };
 let t, seen = innerWidth;
-addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { if (innerWidth !== seen || innerWidth > 860){ seen = innerWidth; paint(); } else fade(); }, 80); });
+addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { if (innerWidth !== seen || innerWidth > 860){ seen = innerWidth; place(); paint(); } else fade(); }, 80); });
+if (document.fonts) document.fonts.addEventListener("loadingdone", place);
 new ResizeObserver(fade).observe(document.body);
 chrome(); paint();
 fetch("../data/lgbtq.json", {cache:"no-store"}).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => {
