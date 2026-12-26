@@ -31,13 +31,20 @@ body{position:relative}
 .hero>*{width:calc(50% - 118px)}
 h1{font:400 clamp(58px,8.4vw,104px)/1 "Zhi Mang Xing",var(--kai);filter:url(#crayon-text)}
 .intro{font-size:20px;margin-top:14px}
-#rib{position:fixed;left:0;top:0;width:100%;z-index:0;pointer-events:none;will-change:transform,opacity}
+.ribs{position:fixed;left:0;top:0;width:100%;z-index:0;pointer-events:none;will-change:transform}
+.ribs svg{position:absolute;left:0;top:0;width:100%;height:100%;will-change:transform}
+#ribG{filter:grayscale(.92);opacity:.3}
+#ribM{position:absolute;inset:0}
+/* 起点：彩虹从云里长出来 */
+.origin{position:relative;z-index:2;max-width:1120px;height:150px;margin:-6px auto 0;text-align:center;pointer-events:none}
+.origin svg{position:absolute;left:50%;top:0;width:380px;height:150px;transform:translateX(-50%);overflow:visible}.origin .ln{filter:url(#crayon)}
+.origin p{position:absolute;left:50%;top:62px;transform:translateX(-50%);width:300px;line-height:1.35;font-size:16px}
+.origin b{display:block;font:400 30px/1.1 "Zhi Mang Xing",var(--kai)}
+:lang(en) .origin b{font:400 26px/1.1 "Caveat Brush",cursive}
 .note{position:relative;z-index:1}
 .held{font-size:14.5px;color:var(--mut)}
 .help{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:#f3f0f6;font-size:15px;line-height:1.7}
 .help a{color:inherit;font-weight:700}
-/* 底部彩虹最浓，给说明文字垫一层纸，免得被盖住 */
-.note::before{content:"";position:absolute;z-index:-1;top:-50px;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(to bottom,rgba(255,254,251,0),rgba(255,254,251,.93) 70px)}
 
 /* 标题也褪色：上面发灰，下面还留着六种颜色 */
 .hero>h1{width:fit-content;padding:.08em .12em .1em .04em;margin-left:-.04em;color:transparent;-webkit-background-clip:text;background-clip:text;
@@ -75,6 +82,10 @@ article h2{font:700 22px/1.35 var(--kai);margin:2px 0 4px}
 .tag{padding:2px 11px;min-height:32px;font-size:15.5px;margin-left:8px;vertical-align:5px}
 .tag::before{opacity:.62;border-radius:8px}
 .tag:hover::before{opacity:1}
+/* 上升的事：六种颜色都在 */
+.tag.up::before,.chips button.up::before{background:linear-gradient(to right,#f0787a,#f7ab62,#f3d650,#7fc08a,#78a5de,#ae88c9)}
+/* 年代分界，不算案例 */
+article.mark{color:var(--mut)}article.mark p{font-size:18px;margin-top:2px}
 .lk{font:inherit;color:inherit;background:none;border:0;padding:0 1px;cursor:pointer;text-decoration:underline dotted #b9b2c0;text-underline-offset:5px}
 .lk:hover{text-decoration:underline wavy #78a5de}
 .empty{width:calc(50% - 128px);font-size:18px;padding-top:6px}
@@ -82,6 +93,7 @@ article h2{font:700 22px/1.35 var(--kai);margin:2px 0 4px}
   .hero{padding:20px 20px 0 104px}.hero>*{width:auto}
   .line{padding-left:104px}.empty{width:auto}
   article{width:auto;position:relative;left:auto;margin:0 0 32px}article.r{right:auto}
+  .origin{height:120px}.origin svg{left:52px;width:150px;height:84px}.origin p{left:134px;top:18px;transform:none;text-align:left;width:calc(100% - 154px)}
 }
 @media(max-width:460px){.sel{grid-template-columns:1fr}}
 /* 英文版 */
@@ -98,7 +110,7 @@ article h2{font:700 22px/1.35 var(--kai);margin:2px 0 4px}
 :lang(en) .ctl select{text-overflow:ellipsis}
 </style></head><body>
 <div class="top"><nav data-topics aria-label="主题"></nav><button class="lang" id="lang" type="button">EN</button></div>
-<svg id="rib" aria-hidden="true"></svg>
+<div class="ribs" id="ribs" aria-hidden="true"><svg id="ribG"></svg><div id="ribM"><svg id="rib"></svg></div></div>
 <header class="hero"><h1 id="h1"></h1><p class="intro" id="intro"></p>
 <div class="ctl" role="search">
   <div class="f"><input id="q" type="search" placeholder="搜索事件、机构、地点……" aria-label="搜索"></div>
@@ -112,6 +124,7 @@ article h2{font:700 22px/1.35 var(--kai);margin:2px 0 4px}
   <div class="status"><span id="count" role="status" aria-live="polite"></span><button class="reset" id="reset" type="button" hidden>清除筛选</button></div>
 </div></header>
 <main class="line" id="list"></main>
+<div class="origin"><svg viewBox="0 0 380 150" preserveAspectRatio="none" aria-hidden="true"><path d="M52 138C14 138 6 96 40 86C34 48 84 34 106 56C122 14 190 8 210 42C240 16 296 30 296 66C338 56 372 82 356 112C350 132 334 138 316 138Z" fill="#fffefb"/><path class="ln" d="M52 138C14 138 6 96 40 86C34 48 84 34 106 56C122 14 190 8 210 42C240 16 296 30 296 66C338 56 372 82 356 112C350 132 334 138 316 138Z" fill="none" stroke="#b9b2c0" stroke-width="7" stroke-linejoin="round"/></svg><p id="origin"></p></div>
 <p class="note" id="note"></p>
 <script>
 const ROLES = [
@@ -120,8 +133,10 @@ const ROLES = [
   {k:"punished", n:"惩罚受害者或声援者", c:"#f3d650", p:"#fdf6cf", d:"拘留、处分、删帖等"},
   {k:"failed",   n:"保护缺位",           c:"#7fc08a", p:"#e1f2e3", d:"不作为、迟延、申诉被驳回"},
   {k:"intervened",n:"已介入处理",        c:"#78a5de", p:"#e0ebf9", d:"抓人、立案、问责，如实记录"},
-  {k:"none",     n:"未见官方角色",       c:"#ae88c9", p:"#efe5f5", d:"现有出处里没有提到"}
+  {k:"none",     n:"未见官方角色",       c:"#ae88c9", p:"#efe5f5", d:"现有出处里没有提到"},
+  {k:"rise",     n:"上升",               c:"#e0a13c", p:"#fff", d:"公开露面、限制松动、获得支持的时刻"}
 ];
+const STRANDS = ROLES.slice(0, 6);   // 彩虹只有六道，「上升」是六道都亮
 
 const role = k => ROLES.find(r => r.k === k);
 
@@ -156,28 +171,31 @@ const EN_ROLES = {
   punished:["Punished victims or supporters","Detention, discipline, deleted posts and the like"],
   failed:["Failed to protect","Inaction, delay, or appeals turned down"],
   intervened:["Authorities stepped in","Arrests, cases opened or accountability, recorded as reported"],
-  none:["No official role reported","Not mentioned in the sources we have"]
+  none:["No official role reported","Not mentioned in the sources we have"],
+  rise:["On the rise","Moments of visibility, support, or restrictions easing"]
 };
 const EN_V = {
   "官方":"Officials","机构":"Institutions","个人或群体":"Individuals or groups",
   "账号封禁":"Account bans","政策法规":"Policy","内容审查":"Censorship","医疗":"Medical","家庭":"Family","校园":"Campus","执法司法":"Police and courts","暴力与网暴":"Violence and online abuse",
   "整体":"Community as a whole","性别表达":"Gender expression","跨性别":"Transgender people","男同性恋":"Gay men",
-  "删除或下架":"Deleted or removed","人身伤害":"Physical harm","羁押或判刑":"Detention or sentence","道歉或赔偿":"Apology or compensation","处分或失业":"Discipline or job loss","无已知后果":"No known consequence","组织与活动":"Groups and events","女同性恋":"Lesbians","关停或取消":"Shut down or cancelled","改判或恢复":"Reversed or restored","职场":"Workplace","自杀个案":"Suicide","死亡":"Death"
+  "删除或下架":"Deleted or removed","人身伤害":"Physical harm","羁押或判刑":"Detention or sentence","道歉或赔偿":"Apology or compensation","处分或失业":"Discipline or job loss","无已知后果":"No known consequence","组织与活动":"Groups and events","女同性恋":"Lesbians","关停或取消":"Shut down or cancelled","改判或恢复":"Reversed or restored","成立或举办":"Founded or held","公开支持":"Public support","解除限制":"Restriction lifted","获准上映":"Cleared for release","媒体":"Media","罚款":"Fines","职场":"Workplace","自杀个案":"Suicide","死亡":"Death"
 };
 
 const UI = {
-  zh:{doc:"褪色的彩虹 · Faded Rainbow", h1:"褪色的<br>彩虹", intro:"彩虹原本有颜色，在最底下还看得见。往上走，每一次封禁、取消和处分，都让它淡一点。",
+  zh:{doc:"褪色的彩虹 · Faded Rainbow", h1:"褪色的<br>彩虹", intro:"2008 年 2 月，北京同志中心成立，彩虹从最底下亮起来。往上走，一次次封禁、取消和处分，让它慢慢褪了色。",
     ph:"搜索事件、机构、地点……", search:"搜索", who:"谁做的", type:"类型", group:"群体", year:"年份", all:"全部", groupL:"针对的群体", out:"后果",
     role:"官方起了什么作用", sep:"、", colon:"：", num:n => `（${n}）`, total:n => `共 ${n} 条`, shown:(n, t) => `显示 ${n} / ${t} 条`, reset:"清除筛选", none:"没有符合条件的案例。",
-    nav:"主题", btn:"EN", held:"出处因保护当事人未公开", help:'如果你正在难过，或有伤害自己的念头，请告诉一个你信任的人，或拨打全国统一心理援助热线 <a href="tel:12356">12356</a>。遇到紧急危险，请打 120 或 110。其他国家和地区的热线可在 <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> 查找。', fail:"数据没有加载出来，请刷新页面再试。", note:'<b>收什么。</b>发生在中国大陆，因性倾向、性别认同、性别表达或相关内容而受到限制、惩罚、暴力或贬损的具体事件，每条附出处；出处印有普通当事人真名的，只注明，不放链接。<br><b>颜色的意思。</b>六种颜色表示官方在事件中起的作用，只依据出处标注；「未见官方角色」是说现有出处没有提到，不等于没有。<br><b>隐私。</b>普通当事人一律匿名。<br><b>补充和纠错。</b>请在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处。数据公开在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>。'},
-  en:{doc:"Faded Rainbow · 褪色的彩虹", h1:"Faded<br>Rainbow", intro:"The rainbow had its colours once; you can still see them at the very bottom. On the way up, each ban, cancellation and punishment leaves it a little paler.",
+    mark:"习近平出任中共中央总书记。<br>从这里往上，彩虹开始褪色。", origin:"<b>2008.2.14</b>彩虹从这里开始", nav:"主题", btn:"EN", held:"出处因保护当事人未公开", help:'如果你正在难过，或有伤害自己的念头，请告诉一个你信任的人，或拨打全国统一心理援助热线 <a href="tel:12356">12356</a>。遇到紧急危险，请打 120 或 110。其他国家和地区的热线可在 <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> 查找。', fail:"数据没有加载出来，请刷新页面再试。", note:'<b>收什么。</b>从 2008 年 2 月北京同志中心成立算起，两种事都收：一种是公开露面、限制松动、获得支持的「上升」时刻；另一种是发生在中国大陆，因性倾向、性别认同、性别表达或相关内容而受到限制、惩罚、暴力或贬损的具体事件，每条附出处；出处印有普通当事人真名的，只注明，不放链接。<br><b>颜色的意思。</b>背景彩虹的浓淡跟着年代走：2012 年 11 月以前最鲜艳，之后逐年变灰，这是本站的画法，不是统计。标签上的六种颜色表示官方在事件中起的作用，只依据出处标注；「未见官方角色」是说现有出处没有提到，不等于没有。<br><b>隐私。</b>普通当事人一律匿名。<br><b>补充和纠错。</b>请在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处。数据公开在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>。'},
+  en:{doc:"Faded Rainbow · 褪色的彩虹", h1:"Faded<br>Rainbow", intro:"In February 2008 the Beijing LGBT Center opened, and at the very bottom of this page a rainbow lights up. On the way up, ban by ban and cancellation by cancellation, it loses its colour.",
     ph:"Search cases…", search:"Search", who:"Who did it", type:"Type", group:"Group", year:"Year", all:"all", groupL:"Group targeted", out:"Outcome",
     role:"What role officials played", sep:", ", colon:": ", num:n => ` (${n})`, total:n => `${n} cases`, shown:(n, t) => `Showing ${n} of ${t}`, reset:"Clear filters", none:"No cases match these filters.",
-    nav:"Topics", btn:"中文", held:"Sources withheld to protect the person", help:'If you are struggling or thinking of hurting yourself, please tell someone you trust. In mainland China, call the national psychological support hotline on <a href="tel:12356">12356</a>, or 120 or 110 in an emergency. Elsewhere, find a helpline at <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a>.', fail:"The data did not load. Please refresh the page.", note:'<b>What is included.</b> Specific events in mainland China in which people, groups or works were restricted, punished, attacked or disparaged because of sexual orientation, gender identity, gender expression or related content. Every case cites its sources, except where they print a private individual’s real name; those are marked but not linked.<br><b>What the colours mean.</b> The six colours show the role officials played, based only on the sources. “No official role reported” means the sources do not mention one, not that there was none.<br><b>Privacy.</b> Private individuals are not named.<br><b>Additions and corrections.</b> Open an Issue in the <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub repository</a> with a source. The data is public in <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>.'}
+    mark:"Xi Jinping becomes General Secretary of the Communist Party.<br>From here up, the rainbow begins to fade.", origin:"<b>14 February 2008</b>The rainbow starts here", nav:"Topics", btn:"中文", held:"Sources withheld to protect the person", help:'If you are struggling or thinking of hurting yourself, please tell someone you trust. In mainland China, call the national psychological support hotline on <a href="tel:12356">12356</a>, or 120 or 110 in an emergency. Elsewhere, find a helpline at <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a>.', fail:"The data did not load. Please refresh the page.", note:'<b>What is included.</b> Two kinds of event since the Beijing LGBT Center was founded in February 2008: moments “on the rise”, when people were visible, supported or less restricted; and specific events in mainland China in which people, groups or works were restricted, punished, attacked or disparaged because of sexual orientation, gender identity, gender expression or related content. Every case cites its sources, except where they print a private individual’s real name; those are marked but not linked.<br><b>What the colours mean.</b> The rainbow in the background follows the years: brightest up to November 2012, then greyer each year. That is an artistic choice, not a statistic. The six label colours show the role officials played, based only on the sources. “No official role reported” means the sources do not mention one, not that there was none.<br><b>Privacy.</b> Private individuals are not named.<br><b>Additions and corrections.</b> Open an Issue in the <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub repository</a> with a source. The data is public in <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>.'}
 };
 
 {
 let CASES = [];
+const TURN = "2012-11-15", END = "2026-06";   // 彩虹从 TURN 开始褪色，到 END 只剩灰
+const month = s => +s.slice(0, 4) * 12 + (+s.slice(5, 7) || 1) - 1;
 const $ = id => document.getElementById(id), split = s => s.split("、");
 const SEL = {who:"fWho", type:"fType", group:"fGroup", year:"fYear"};
 // 和「伤害感情」共用同一个语言设置
@@ -189,7 +207,7 @@ const T = (c, k) => c[lang][k];
 const srcLinks = c => !c.s.length ? `<span class="held">${L().held}</span>` : c.s.map(([z, e, u]) => `<a href="${u}" target="_blank" rel="noopener">${en() ? e : z}</a>`).join("");
 function chrome(){
   const u = L(); document.documentElement.lang = en() ? "en" : "zh-Hans"; document.title = u.doc;
-  $("h1").innerHTML = u.h1; $("intro").textContent = u.intro; $("note").innerHTML = u.note; $("lang").textContent = u.btn; $("reset").textContent = u.reset;
+  $("h1").innerHTML = u.h1; $("intro").textContent = u.intro; $("note").innerHTML = u.note; $("origin").innerHTML = u.origin; $("lang").textContent = u.btn; $("reset").textContent = u.reset;
   $("q").placeholder = u.ph; $("q").setAttribute("aria-label", u.search); $("chips").setAttribute("aria-label", u.role);
   $("fWho").setAttribute("aria-label", u.who); $("fType").setAttribute("aria-label", u.type); $("fGroup").setAttribute("aria-label", u.groupL); $("fYear").setAttribute("aria-label", u.year);
   const nav = document.querySelector("[data-topics]"); nav.setAttribute("aria-label", u.nav);
@@ -213,13 +231,16 @@ function render(){
     $(id).value = st[k]; $(id).parentNode.classList.toggle("set", !!st[k]);
   }
   const pool = CASES.filter(c => hit(c, "role"));
-  if (!$("chips").children.length) $("chips").innerHTML = ROLES.map(o => `<button type="button" data-k="${o.k}" style="--c:${o.c}"></button>`).join("");
+  if (!$("chips").children.length) $("chips").innerHTML = ROLES.map(o => `<button type="button"${o.k === "rise" ? ' class="up"' : ""} data-k="${o.k}" style="--c:${o.c}"></button>`).join("");
   [...$("chips").children].forEach((b, i) => { b.title = rd(ROLES[i]); b.textContent = `${rn(ROLES[i])} ${pool.filter(c => c.role === b.dataset.k).length}`; b.setAttribute("aria-pressed", st.role === b.dataset.k); });
   const cs = CASES.filter(c => hit(c)), any = Object.values(st).some(v => v.trim());
   $("count").textContent = any ? u.shown(cs.length, CASES.length) : u.total(CASES.length);
   $("reset").hidden = !any;
-  $("list").innerHTML = cs.map(c => { const o = role(c.role);
-    return `<article><time>${c.date.slice(0, 7).replace("-", ".")}</time><button class="tag" type="button" data-f="role" data-v="${o.k}" title="${rd(o)}" style="--c:${o.c}">${rn(o)}</button><h2>${T(c, "t")}</h2><p>${T(c, "x")}</p><dl>${[[u.who, link("who", c.who)], [u.type, link("type", c.type)], [u.groupL, link("group", c.group)], [u.out, split(c.out).map(V).join(u.sep)]].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><div class="src">${srcLinks(c)}</div>${c.help ? `<p class="help">${u.help}</p>` : ""}</article>`; }).join("")
+  // 没有筛选时，在 2012 年 11 月的位置插一条年代分界
+  const rows = any || !cs.length ? cs : [...cs.filter(c => c.date > TURN), {mark:true, date:TURN}, ...cs.filter(c => c.date <= TURN)];
+  $("list").innerHTML = rows.map(c => { if (c.mark) return `<article class="mark" data-d="${TURN}"><time>2012.11</time><p>${u.mark}</p></article>`;
+    const o = role(c.role);
+    return `<article data-d="${c.date}"><time>${c.date.slice(0, 7).replace("-", ".")}</time><button class="tag${o.k === "rise" ? " up" : ""}" type="button" data-f="role" data-v="${o.k}" title="${rd(o)}" style="--c:${o.c}">${rn(o)}</button><h2>${T(c, "t")}</h2><p>${T(c, "x")}</p><dl>${[[u.who, link("who", c.who)], [u.type, link("type", c.type)], [c.role === "rise" ? u.group : u.groupL, link("group", c.group)], [u.out, split(c.out).map(V).join(u.sep)]].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><div class="src">${srcLinks(c)}</div>${c.help ? `<p class="help">${u.help}</p>` : ""}</article>`; }).join("")
     || `<p class="empty">${u.none}</p>`;
   place(); paint();
 }
@@ -236,29 +257,47 @@ function place(){
   box.style.height = as.length ? Math.max(...end) + "px" : "";
 }
 
-// 彩虹固定在背景里：开头的弯道随页面滚走，之后停在原处；最上面（最近）又淡又灰，越往下（越早）颜色越浓
-// 选中一种颜色时，只有那一道还留着颜色
-let lead = 620;
+// 彩虹固定在背景里：开头的弯道随页面滚走，之后停在原处。
+// 底层是灰的，上面一层是彩色的；彩色层在屏幕每个高度透出多少，看那个高度上的新闻是哪一年
+let lead = 620, keys = [], root = 1e9;   // root：彩虹起点（云的中间）在页面上的高度
 function paint(){
   const full = document.documentElement.clientWidth, small = innerWidth <= 860;
   lead = small ? 92 : 620;
   const H = innerHeight + lead + 100, cx = small ? 52 : full / 2, w = small ? 9 : 19, amp = small ? 9 : 46;
   let g = "";
-  ROLES.forEach((o, i) => { for (let k = 0; k < 2; k++){ const r = rng(50 + i * 9 + k); let d = "";
+  STRANDS.forEach((o, i) => { for (let k = 0; k < 2; k++){ const r = rng(50 + i * 9 + k); let d = "";
     for (let y = small ? 92 : -10; y <= H + 24; y += 24){
       const open = small ? 0 : Math.max(0, 1 - y / 620);
       d += (d ? "L" : "M") + (cx + (i - 2.5) * w * (1 + open * .9) + Math.sin(y / 210) * amp + open * open * full * .62 + (k - .5) * w * .45 + (r() - .5) * 3).toFixed(1) + " " + y; }
-    g += `<path d="${d}" stroke="${o.c}" stroke-width="${small ? 6 : 12}" opacity="${!st.role || st.role === o.k ? 1 : .16}"/>`; } });
-  const rib = $("rib"); rib.setAttribute("viewBox", `0 0 ${full} ${H}`); rib.style.height = H + "px";
-  rib.innerHTML = `<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)">${g}</g>`;
+    g += `<path d="${d}" stroke="${o.c}" stroke-width="${small ? 6 : 12}" opacity="${!st.role || st.role === "rise" || st.role === o.k ? 1 : .16}"/>`; } });
+  $("ribs").style.height = H + "px";
+  for (const id of ["rib", "ribG"]){ $(id).setAttribute("viewBox", `0 0 ${full} ${H}`);
+    $(id).innerHTML = `<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)">${g}</g>`; }
+  measure();
+}
+// 每条新闻在页面上的高度和年代
+function measure(){
+  const top = $("list").getBoundingClientRect().top + scrollY;
+  keys = [...$("list").querySelectorAll("article[data-d]")].map(a => [top + a.offsetTop + 40, month(a.dataset.d)]);
+  const o = document.querySelector(".origin"); root = o.getBoundingClientRect().top + scrollY + 46;
   fade();
 }
+function vivid(y){
+  if (!keys.length) return 0;
+  let m = keys[keys.length - 1][1];
+  if (y <= keys[0][0]) m = keys[0][1];
+  else for (let i = 1; i < keys.length; i++) if (y <= keys[i][0]){ const [y0, m0] = keys[i - 1], [y1, m1] = keys[i]; m = m0 + (m1 - m0) * (y - y0) / (y1 - y0 || 1); break; }
+  return Math.min(1, Math.max(.05, (month(END) - m) / (month(END) - month(TURN))));
+}
 function fade(){
-  const max = document.documentElement.scrollHeight - innerHeight, p = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
-  $("rib").style.transform = `translateY(${-Math.min(Math.max(scrollY, 0), lead)}px)`;
+  const shift = Math.min(Math.max(scrollY, 0), lead);
+  $("ribs").style.transform = `translateY(${-shift}px)`;
+  $("ribs").style.clipPath = `inset(0 0 ${Math.max(0, innerHeight + lead + 100 - (root - scrollY + shift)).toFixed(0)}px 0)`;   // 起点以下没有彩虹
   // 选中一种颜色时不发灰，否则认不出是哪一道
-  $("rib").style.opacity = (st.role ? .7 + .3 * p : .34 + .66 * p).toFixed(3);
-  $("rib").style.filter = st.role ? "none" : `grayscale(${(.88 * (1 - p)).toFixed(3)})`;
+  const stops = [];
+  for (let i = 0; i <= 10; i++){ const sy = innerHeight * i / 10; stops.push(`rgba(0,0,0,${st.role ? 1 : vivid(scrollY + sy).toFixed(3)}) ${Math.round(sy + shift)}px`); }
+  const m = `linear-gradient(to bottom,${stops.join(",")})`;
+  $("ribM").style.webkitMaskImage = m; $("ribM").style.maskImage = m;
 }
 let tick = 0;
 addEventListener("scroll", () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; fade(); }); }, {passive:true});
@@ -272,8 +311,8 @@ $("reset").onclick = () => { Object.keys(st).forEach(k => st[k] = ""); $("q").va
 $("lang").onclick = () => { lang = en() ? "zh" : "en"; try { localStorage.setItem("hfa-lang", lang); } catch(e){} chrome(); render(); };
 let t, seen = innerWidth;
 addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { if (innerWidth !== seen || innerWidth > 860){ seen = innerWidth; place(); paint(); } else fade(); }, 80); });
-if (document.fonts) document.fonts.addEventListener("loadingdone", place);
-new ResizeObserver(fade).observe(document.body);
+if (document.fonts) document.fonts.addEventListener("loadingdone", () => { place(); measure(); });
+new ResizeObserver(measure).observe(document.body);
 chrome(); paint();
 fetch("../data/lgbtq.json", {cache:"no-store"}).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => {
   CASES = d.cases; CASES.forEach(c => c.year = c.date.slice(0, 4)); CASES.sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0); render();

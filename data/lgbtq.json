@@ -787,6 +787,503 @@
     "x": "A 26-year-old photographer died; police ruled out foul play. According to news reports, he had written publicly that as a child he was called a “sissy” at school for seeming like a girl, and was shut out and threatened. He also wrote of being left behind by parents working away from home, and of conflict in his family."
    },
    "s": []
+  },
+  {
+   "id": "beijing-center-opens",
+   "date": "2008-02-14",
+   "role": "rise",
+   "who": "个人或群体",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "成立或举办",
+   "zh": {
+    "t": "北京同志中心成立",
+    "x": "几家关注性别多元的社群组织在北京办起一个公共活动空间，后来发展为北京同志中心。它开了十五年，2023 年 5 月停止运营。"
+   },
+   "en": {
+    "t": "Beijing LGBT Center founded",
+    "x": "Community groups opened a shared space in Beijing that became the Beijing LGBT Center. It ran for fifteen years and closed in May 2023."
+   },
+   "s": [
+    [
+     "维基百科",
+     "Wikipedia",
+     "https://en.wikipedia.org/wiki/Beijing_LGBT_Center"
+    ]
+   ]
+  },
+  {
+   "id": "qianmen-wedding",
+   "date": "2009-02-14",
+   "role": "rise",
+   "who": "个人或群体",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "公开支持",
+   "zh": {
+    "t": "同性伴侣在北京前门拍婚纱照",
+    "x": "情人节这天，一对男同志和一对女同志志愿者在前门大街当众拍婚纱照，过程被拍成纪录片《新前门大街》。"
+   },
+   "en": {
+    "t": "Same-sex couples pose for wedding photos in central Beijing",
+    "x": "On Valentine's Day, volunteers posing as a gay couple and a lesbian couple had wedding photos taken in public on Qianmen Street. A documentary, New Beijing, New Marriage, recorded it."
+   },
+   "s": [
+    [
+     "Actipedia",
+     "Actipedia",
+     "https://actipedia.org/node/1779"
+    ],
+    [
+     "中国数字时代（引述《卫报》）",
+     "China Digital Times (citing The Guardian)",
+     "https://chinadigitaltimes.net/?p=34681"
+    ]
+   ]
+  },
+  {
+   "id": "shanghai-pride-first",
+   "date": "2009-06",
+   "role": "rise",
+   "who": "个人或群体",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "成立或举办",
+   "zh": {
+    "t": "首届上海骄傲节举行",
+    "x": "活动筹备了大约三个月，因场地取消压缩到一周，仍办了野餐和开幕派对。到第十年，参加人数从约 3000 人增加到 6500 人。"
+   },
+   "en": {
+    "t": "First ShanghaiPRIDE is held",
+    "x": "About three months in the planning, it was cut to a week after venues cancelled, but still went ahead with a picnic and an opening party. By its tenth year attendance had grown from about 3,000 to 6,500."
+   },
+   "s": [
+    [
+     "《好奇心日报》（中国数字时代转载）",
+     "Qdaily (via China Digital Times, in Chinese)",
+     "https://chinadigitaltimes.net/chinese/?p=652886"
+    ]
+   ]
+  },
+  {
+   "id": "dali-bar",
+   "date": "2009-12",
+   "role": "rise",
+   "who": "官方、个人或群体",
+   "type": "组织与活动",
+   "group": "男同性恋",
+   "out": "成立或举办",
+   "zh": {
+    "t": "大理开出首家政府资助的同志酒吧",
+    "x": "酒吧由防艾志愿者开办，地方政府出资 12 万元，用来向男同性恋者宣传艾滋病预防。原定世界艾滋病日开张，推迟了约三周。"
+   },
+   "en": {
+    "t": "Government-funded gay bar opens in Dali",
+    "x": "Run by HIV-prevention volunteers with 120,000 yuan from local government, the bar was meant to reach gay men with health information. It opened about three weeks after its planned World AIDS Day launch."
+   },
+   "s": [
+    [
+     "法新社（日文）",
+     "AFP (in Japanese)",
+     "https://www.afpbb.com/articles/-/2677081"
+    ],
+    [
+     "PinkNews",
+     "PinkNews",
+     "https://thepinknews.com/2009/12/21/chinese-governement-backs-first-official-gay-bar/"
+    ]
+   ]
+  },
+  {
+   "id": "mudanyuan",
+   "date": "2010-09",
+   "role": "direct",
+   "who": "官方",
+   "type": "执法司法",
+   "group": "男同性恋",
+   "out": "羁押或判刑",
+   "zh": {
+    "t": "北京牡丹园大批男同性恋者被警方带走",
+    "x": "警方在国庆前到这处男同性恋者常聚的公园清查。有活动人士说八十多人被带走，另有网帖称超过两百人；被带走的人登记、拍照后获释。警方称这是节前例行检查。"
+   },
+   "en": {
+    "t": "Beijing police sweep a park where gay men meet",
+    "x": "Police raided the park ahead of National Day. A campaigner said more than 80 men were taken away; an online post said over 200. Those held were registered, photographed and released. Police called it a routine pre-holiday inspection."
+   },
+   "s": [
+    [
+     "PinkNews（引述法新社）",
+     "PinkNews (citing AFP)",
+     "https://www.thepinknews.com/2010/09/28/police-detain-gay-cruisers-in-beijing/"
+    ],
+    [
+     "中国数字时代（引述《环球时报》）",
+     "China Digital Times (citing Global Times)",
+     "https://chinadigitaltimes.net/?p=98620"
+    ]
+   ]
+  },
+  {
+   "id": "q-bar",
+   "date": "2011-04",
+   "role": "direct",
+   "who": "官方",
+   "type": "执法司法",
+   "group": "整体",
+   "out": "羁押或判刑",
+   "zh": {
+    "t": "上海警方突击检查外滩同志酒吧",
+    "x": "警方凌晨进入 Q Bar，带走六十多人，有人被扣留长达 12 小时，当天全部获释。警方称店内有「色情」表演，没有说明细节。"
+   },
+   "en": {
+    "t": "Shanghai police raid a gay bar on the Bund",
+    "x": "Police entered Q Bar in the early hours and took away more than 60 people. Some were held for up to 12 hours; all were released that day. Police said there had been “pornographic” shows but gave no details."
+   },
+   "s": [
+    [
+     "《台北时报》",
+     "Taipei Times",
+     "https://www.taipeitimes.com/News/world/archives/2011/04/05/2003499990"
+    ],
+    [
+     "法新社（Emirates 24|7 转载）",
+     "AFP (via Emirates 24|7)",
+     "https://www.emirates247.com/news/world/dozens-detained-as-shanghai-police-raid-gay-bar-2011-04-04-1.376899"
+    ]
+   ]
+  },
+  {
+   "id": "queer-film-2011",
+   "date": "2011-06",
+   "role": "direct",
+   "who": "官方",
+   "type": "组织与活动、内容审查",
+   "group": "整体",
+   "out": "关停或取消",
+   "zh": {
+    "t": "北京酷儿影展被叫停，转入地下",
+    "x": "据主办方说，警方和文化等部门在开幕前三天称影展违法，并警告场地方后果严重。主办方对外宣布取消，改在多处小范围放映，约五百人到场。"
+   },
+   "en": {
+    "t": "Beijing Queer Film Festival ordered to stop, goes underground",
+    "x": "Organisers said police and culture officials declared the festival illegal three days before it opened and warned the venue of harsh consequences. They announced it was cancelled, then held invitation-only screenings around the city for about 500 people."
+   },
+   "s": [
+    [
+     "Fridae",
+     "Fridae",
+     "https://www.fridae.asia/gay-news/2011/06/22/10959.police-harrassment-forces-beijing-queer-film-festival-to-return-underground"
+    ]
+   ]
+  },
+  {
+   "id": "cctv-2011",
+   "date": "2011-07",
+   "role": "rise",
+   "who": "机构",
+   "type": "媒体",
+   "group": "整体",
+   "out": "公开支持",
+   "zh": {
+    "t": "央视主持人为同性恋者说话",
+    "x": "一名演员在微博转发反同言论后，央视新闻主持人在节目里回应，说同性恋者同样有在社会上生存和发展的权利。"
+   },
+   "en": {
+    "t": "A state TV anchor speaks up for gay people",
+    "x": "After an actress reposted anti-gay remarks on Weibo, a news anchor on state broadcaster CCTV responded on air that gay people have the same right to exist and develop in society."
+   },
+   "s": [
+    [
+     "中国数字时代（引述《经济学人》）",
+     "China Digital Times (citing The Economist)",
+     "https://chinadigitaltimes.net/2011/07/gay-rights-late-starters-advantage-in-china/"
+    ],
+    [
+     "全球之声",
+     "Global Voices",
+     "https://globalvoices.org/2011/07/05/china-popular-actress-sparks-homosexuality-debate/"
+    ]
+   ]
+  },
+  {
+   "id": "blood-2012",
+   "date": "2012-07",
+   "role": "rise",
+   "who": "官方",
+   "type": "政策法规、医疗",
+   "group": "女同性恋",
+   "out": "解除限制",
+   "zh": {
+    "t": "女同性恋者获准献血",
+    "x": "卫生部从 7 月 1 日起取消 1998 年以来对女同性恋者献血的禁令。有性行为的男同性恋者仍不能献血。"
+   },
+   "en": {
+    "t": "Lesbians allowed to donate blood",
+    "x": "From July 1 the Ministry of Health lifted a ban on lesbians donating blood that dated from 1998. Sexually active gay men were still barred."
+   },
+   "s": [
+    [
+     "中国数字时代（引述 CNN）",
+     "China Digital Times (citing CNN)",
+     "https://chinadigitaltimes.net/2012/07/china-lifts-ban-lesbian-blood-donation/"
+    ]
+   ]
+  },
+  {
+   "id": "conversion-2014",
+   "date": "2014-12",
+   "role": "rise",
+   "who": "官方",
+   "type": "执法司法、医疗",
+   "group": "男同性恋",
+   "out": "道歉或赔偿",
+   "zh": {
+    "t": "北京法院判电击「治疗」同性恋的诊所败诉",
+    "x": "海淀区法院认定没有必要实施电击，判诊所赔偿约 560 美元。据原告律师说，对百度刊登广告的起诉被驳回。"
+   },
+   "en": {
+    "t": "Beijing court rules against clinic over electroshock “treatment” for being gay",
+    "x": "The Haidian district court found the electric shocks had not been necessary and ordered the clinic to pay about US$560. According to the plaintiff's lawyer, the claim against Baidu for carrying the advert was dismissed."
+   },
+   "s": [
+    [
+     "半岛电视台",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2014/12/20/chinese-man-wins-gay-conversion-case"
+    ],
+    [
+     "人权观察",
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2014/12/19/dispatches-conversion-therapy-china-ruled-false"
+    ]
+   ]
+  },
+  {
+   "id": "mama-rainbow",
+   "date": "2015-02",
+   "role": "directed",
+   "who": "官方、机构",
+   "type": "内容审查",
+   "group": "整体",
+   "out": "删除或下架",
+   "zh": {
+    "t": "纪录片《彩虹伴我心》被视频网站下架",
+    "x": "这部讲同性恋者母亲的纪录片从多家网站消失。财新报道称是监管部门的决定，广电总局则答复导演没有下过这样的命令。导演起诉，法院同年 12 月判广电总局败诉。"
+   },
+   "en": {
+    "t": "Documentary Mama Rainbow pulled from video sites",
+    "x": "The film about mothers of gay children vanished from several sites. Caixin reported it was a regulator's decision; the broadcasting regulator told the director it had issued no such order. He sued, and in December a court ruled against the regulator."
+   },
+   "s": [
+    [
+     "财新国际",
+     "Caixin Global",
+     "https://www.caixinglobal.com/2015-02-26/govt-orders-documentary-about-gays-lesbians-removed-from-net-101012666.html"
+    ],
+    [
+     "中国发展简报",
+     "China Development Brief",
+     "https://chinadevelopmentbrief.org/?p=6572"
+    ]
+   ]
+  },
+  {
+   "id": "seek-mccartney",
+   "date": "2015-09",
+   "role": "rise",
+   "who": "官方",
+   "type": "内容审查",
+   "group": "男同性恋",
+   "out": "获准上映",
+   "zh": {
+    "t": "同性题材电影《寻找罗麦》通过审查",
+    "x": "导演在微博上宣布，影片获准在院线放映，当时的报道称这是首部过审的同性爱情片。影片到 2018 年 4 月才上映。"
+   },
+   "en": {
+    "t": "Gay-themed film Seek McCartney passes the censors",
+    "x": "The director announced on Weibo that it had been cleared for cinemas; reports at the time called it the first gay love story to be approved. It did not open until April 2018."
+   },
+   "s": [
+    [
+     "《综艺》（Yahoo 转载）",
+     "Variety (via Yahoo)",
+     "https://www.yahoo.com/entertainment/china-approves-first-gay-romance-theatrical-release-060805291.html"
+    ],
+    [
+     "第六声",
+     "Sixth Tone",
+     "https://www.sixthtone.com/news/1002095"
+    ]
+   ]
+  },
+  {
+   "id": "zhumadian",
+   "date": "2017-06",
+   "role": "intervened",
+   "who": "机构、个人或群体",
+   "type": "医疗、家庭",
+   "group": "男同性恋",
+   "out": "人身伤害、道歉或赔偿",
+   "zh": {
+    "t": "驻马店精神病院强制「治疗」男同性恋者，法院判赔",
+    "x": "一名男子被妻子和亲属送进河南驻马店一家精神病院，被迫吃药、打针以改变性倾向。法院认定医院违背其意愿收治，侵犯其权利，判医院登报道歉并赔偿 5000 元。人权观察称，判决没有触及扭转治疗本身是否构成歧视。"
+   },
+   "en": {
+    "t": "Hospital in Zhumadian ordered to pay for forced “treatment” of a gay man",
+    "x": "A man was sent by his wife and relatives to a psychiatric hospital in Henan and forced to take pills and injections to change his sexual orientation. A court found the hospital had held him against his will and ordered a published apology and 5,000 yuan. Human Rights Watch said the ruling did not address whether conversion therapy is itself discriminatory."
+   },
+   "s": [
+    [
+     "人权观察",
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2017/07/10/china-court-rules-against-forced-conversion-therapy"
+    ]
+   ]
+  },
+  {
+   "id": "anhui-novelist",
+   "date": "2018-10",
+   "role": "direct",
+   "who": "官方",
+   "type": "执法司法、内容审查",
+   "group": "整体",
+   "out": "羁押或判刑",
+   "zh": {
+    "t": "耽美作者因小说《攻占》获刑十年以上",
+    "x": "安徽一家法院以制作、贩卖淫秽物品牟利罪，判处一名耽美小说作者十年以上有期徒刑，另有四人因参与校对、排版和印刷获刑。许多网民认为量刑过重。"
+   },
+   "en": {
+    "t": "Author of gay romance novel jailed for more than ten years",
+    "x": "A court in Anhui sentenced the author to over ten years for making and selling obscene material for profit. Four others were jailed for proofreading, layout and printing. Many internet users thought the sentence too harsh."
+   },
+   "s": [
+    [
+     "第六声",
+     "Sixth Tone",
+     "https://www.sixthtone.com/news/1003223"
+    ],
+    [
+     "人权观察",
+     "Human Rights Watch",
+     "https://hrw.org/news/2018/11/29/chinas-pornography-laws-are-backdoor-censorship"
+    ]
+   ]
+  },
+  {
+   "id": "textbook",
+   "date": "2021-02",
+   "role": "failed",
+   "who": "机构、官方",
+   "type": "校园、执法司法",
+   "group": "整体",
+   "out": "无已知后果",
+   "zh": {
+    "t": "教材称同性恋为「心理障碍」，学生起诉败诉",
+    "x": "一名学生起诉暨南大学出版社，称其教材把同性恋写成心理障碍属于知识性错误。江苏宿迁的法院认为这是认识分歧，不是事实错误；上诉也被驳回。"
+   },
+   "en": {
+    "t": "Student loses case over textbook calling homosexuality a “psychological disorder”",
+    "x": "A student sued Jinan University Press, arguing the description was a factual error. A court in Suqian, Jiangsu, held it was a difference of view rather than an error of fact, and the appeal was also rejected."
+   },
+   "s": [
+    [
+     "路透（Yahoo 转载）",
+     "Reuters (via Yahoo)",
+     "https://sg.news.yahoo.com/chinese-court-backs-publisher-textbook-102009482.html"
+    ],
+    [
+     "第六声",
+     "Sixth Tone",
+     "https://www.sixthtone.com/news/1006015"
+    ],
+    [
+     "《环球时报》英文版",
+     "Global Times",
+     "https://globaltimes.cn/page/202102/1216607.shtml"
+    ]
+   ]
+  },
+  {
+   "id": "jixi",
+   "date": "2024-06",
+   "role": "direct",
+   "who": "官方",
+   "type": "执法司法、内容审查",
+   "group": "整体",
+   "out": "羁押或判刑、罚款",
+   "zh": {
+    "t": "安徽绩溪警方跨省抓捕耽美作者",
+    "x": "绩溪警方跨省抓捕在海棠网站发表作品的耽美作者。据报道有五十多人被抓，部分人被判刑，最长五年六个月，并被没收收入、处以罚款。有评论认为存在逐利执法。"
+   },
+   "en": {
+    "t": "Police in Jixi, Anhui, arrest gay-romance authors across the country",
+    "x": "Police crossed provincial lines to arrest authors publishing on the Haitang site. More than 50 people were reportedly held; some were sentenced, to as much as five and a half years, with earnings confiscated and fines imposed. Some commentators see policing for profit."
+   },
+   "s": [
+    [
+     "自由亚洲电台",
+     "Radio Free Asia",
+     "https://rfa.org/english/china/2024/12/23/china-censors-target-writers-online-erotic-fiction/"
+    ],
+    [
+     "全球之声",
+     "Global Voices",
+     "https://globalvoices.org/2025/06/25/hundreds-of-women-writers-arrested-as-china-extends-crackdown-on-boys-love-fantasies/"
+    ],
+    [
+     "中国数字时代",
+     "China Digital Times",
+     "https://chinadigitaltimes.net/2025/06/profit-seeking-police-crack-down-on-danmei-erotic-fiction-writers/"
+    ]
+   ]
+  },
+  {
+   "id": "embassies-2026",
+   "date": "2026-05-29",
+   "role": "direct",
+   "who": "官方",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "关停或取消",
+   "zh": {
+    "t": "骄傲月前后，北京多场使馆和文化中心活动受阻",
+    "x": "据人权观察，芬兰使馆的「彩虹跑」被警方以「违背中国文化」为由要求取消；歌德学院称场地「被封」，把活动改到线上；法国文化中心在警察上门后取消两天的放映。"
+   },
+   "en": {
+    "t": "Embassy and cultural-centre events in Beijing blocked around Pride Month",
+    "x": "According to Human Rights Watch, police told the Finnish embassy to cancel a “Rainbow Run” as contrary to Chinese culture; the Goethe-Institut said its venue had been sealed and moved an event online; and the French cultural centre cancelled two days of screenings after police visited."
+   },
+   "s": [
+    [
+     "人权观察",
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2026/06/25/china-social-media-films-censored-around-pride-month"
+    ]
+   ]
+  },
+  {
+   "id": "wechat-2026",
+   "date": "2026-05",
+   "role": "none",
+   "who": "机构",
+   "type": "账号封禁",
+   "group": "整体",
+   "out": "删除或下架",
+   "zh": {
+    "t": "微信停用多个性少数公众号",
+    "x": "据人权观察，多个性少数公众号在报道最高人民法院研究室关于反歧视的答复后被停用。6 月 17 日，一家反暴力公益机构的公众号也被停用，微信称其违规，没有说明细节。"
+   },
+   "en": {
+    "t": "WeChat disables several LGBTQ accounts",
+    "x": "According to Human Rights Watch, several accounts were disabled after reporting a reply on anti-discrimination from the Supreme People's Court's research office. On June 17 the account of an anti-violence charity was also disabled; WeChat said it had broken rules but gave no details."
+   },
+   "s": [
+    [
+     "人权观察",
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2026/06/25/china-social-media-films-censored-around-pride-month"
+    ]
+   ]
   }
  ]
 }
