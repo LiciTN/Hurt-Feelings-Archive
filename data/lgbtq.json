@@ -86,7 +86,7 @@
   {
    "id": "xian-speakout",
    "date": "2017-05-28",
-   "role": "direct",
+   "role": "punished",
    "who": "官方、机构",
    "type": "组织与活动、执法司法",
    "group": "整体",
@@ -482,7 +482,7 @@
   {
    "id": "flags",
    "date": "2022-07",
-   "role": "failed",
+   "role": "punished",
    "who": "机构、官方",
    "type": "校园",
    "group": "整体",
@@ -748,7 +748,7 @@
   {
    "id": "china-southern",
    "date": "2019-10",
-   "role": "failed",
+   "role": "punished",
    "who": "机构、官方",
    "type": "职场",
    "group": "男同性恋",
@@ -1525,7 +1525,7 @@
   {
    "id": "student-dropout-2019",
    "date": "2019-12",
-   "role": "failed",
+   "role": "punished",
    "who": "机构",
    "type": "校园",
    "group": "男同性恋",

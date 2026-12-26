@@ -138,7 +138,7 @@ article.mark{color:var(--mut)}article.mark p{font-size:18px;margin-top:2px}
 const ROLES = [
   {k:"direct",   n:"直接打压",           c:"#f0787a", p:"#fde3e2", d:"官方发文、执法、判决或处罚"},
   {k:"directed", n:"授意施压",           c:"#f7ab62", p:"#feecd8", d:"有出处显示，机构应官方要求行事"},
-  {k:"punished", n:"惩罚受害者或声援者", c:"#f3d650", p:"#fdf6cf", d:"拘留、处分、删帖等"},
+  {k:"punished", n:"惩罚受害者或声援者", c:"#f3d650", p:"#fdf6cf", d:"因发声、组织活动或声援而受罚，或受害者反过来承担后果"},
   {k:"failed",   n:"保护缺位",           c:"#7fc08a", p:"#e1f2e3", d:"有关部门、学校、医院或企业本该保护，却没有做到"},
   {k:"intervened",n:"已介入处理",        c:"#78a5de", p:"#e0ebf9", d:"抓人、立案、问责，如实记录"},
   {k:"unseen",   n:"看不见的手",         c:"#ae88c9", p:"#efe5f5", d:"官方没有露面，背后是谁的决定也没说清"},
@@ -176,7 +176,7 @@ document.querySelectorAll("[data-topics]").forEach(el => el.innerHTML =
 const EN_ROLES = {
   direct:["Direct suppression","Official orders, enforcement, rulings or penalties"],
   directed:["Acting on orders","Sources show an institution acted at officials' request"],
-  punished:["Punished victims or supporters","Detention, discipline, deleted posts and the like"],
+  punished:["Punished victims or supporters","Penalised for speaking up, organising or showing support, or victims made to bear the consequences"],
   failed:["Failed to protect","Authorities, schools, hospitals or companies that should have protected people did not"],
   intervened:["Authorities stepped in","Arrests, cases opened or accountability, recorded as reported"],
   unseen:["The unseen hand","No official steps forward, and who decided is left unclear"],
