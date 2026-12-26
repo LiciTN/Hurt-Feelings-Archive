@@ -1032,18 +1032,18 @@
   {
    "id": "conversion-2014",
    "date": "2014-12",
-   "role": "rise",
-   "who": "官方",
+   "role": "failed",
+   "who": "机构、官方",
    "type": "执法司法、医疗",
    "group": "男同性恋",
-   "out": "医院赔偿",
+   "out": "当事人受伤害、诊所被判道歉并赔偿",
    "zh": {
-    "t": "北京法院判电击「治疗」同性恋的诊所败诉",
-    "x": "海淀区法院认定没有必要实施电击，判诊所赔偿约 560 美元。据原告律师说，对百度刊登广告的起诉被驳回。"
+    "t": "诊所电击「治疗」同性恋者，法院只判赔 3500 元",
+    "x": "一名同性恋者在重庆一家心理咨询中心接受「治疗」时遭到催眠和电击，身心受创。北京海淀区法院认定同性恋不是精神疾病，没有必要电击，诊所是虚假宣传，但只判诊所赔偿 3500 元经济损失，并在自家网站上挂 48 小时道歉。据原告律师说，对百度刊登广告的起诉被驳回。我们查到的报道没有提到有人被处罚或追究刑事责任。"
    },
    "en": {
-    "t": "Beijing court rules against clinic over electroshock “treatment” for being gay",
-    "x": "The Haidian district court found the electric shocks had not been necessary and ordered the clinic to pay about US$560. According to the plaintiff's lawyer, the claim against Baidu for carrying the advert was dismissed."
+    "t": "Clinic gave a gay man electric shocks as “treatment”; court awarded him just 3,500 yuan",
+    "x": "A gay man was hypnotised and given electric shocks as “treatment” at a counselling centre in Chongqing, and said he was harmed physically and emotionally. The Haidian district court in Beijing found that homosexuality is not a mental illness, that the shocks had not been necessary and that the clinic's advertising was false. Yet it only ordered the clinic to pay 3,500 yuan (about US$560) in financial losses and to post an apology on its own website for 48 hours. According to the plaintiff's lawyer, the claim against Baidu for carrying the advert was dismissed. The reports we found mention no one being penalised or prosecuted."
    },
    "s": [
     [
@@ -1055,6 +1055,11 @@
      "人权观察",
      "Human Rights Watch",
      "https://www.hrw.org/news/2014/12/19/dispatches-conversion-therapy-china-ruled-false"
+    ],
+    [
+     "中国发展简报",
+     "China Development Brief",
+     "https://www.chinadevelopmentbrief.org.cn/news/detail/14306.html"
     ]
    ]
   },
@@ -1119,24 +1124,29 @@
   {
    "id": "zhumadian",
    "date": "2017-06",
-   "role": "intervened",
+   "role": "failed",
    "who": "机构、个人或群体",
    "type": "医疗、家庭",
    "group": "男同性恋",
    "out": "当事人受伤害、医院被判道歉并赔偿",
    "zh": {
-    "t": "驻马店精神病院强制「治疗」男同性恋者，法院判赔",
-    "x": "一名男子被妻子和亲属送进河南驻马店一家精神病院，被迫吃药、打针以改变性倾向。法院认定医院违背其意愿收治，侵犯其权利，判医院登报道歉并赔偿 5000 元。人权观察称，判决没有触及扭转治疗本身是否构成歧视。"
+    "t": "男同性恋者被精神病院强制「治疗」19 天，法院只判赔 5000 元",
+    "x": "一名男子被妻子和亲属送进河南驻马店一家精神病院，被迫吃药、打针以改变性倾向，19 天后才出院。法院认定医院侵犯他的人身自由，判医院公开道歉并赔偿 5000 元精神抚慰金，是他索赔数额的一半。人权观察称，判决没有触及扭转治疗本身是否构成歧视。我们查到的报道没有提到有人被处罚或追究刑事责任。"
    },
    "en": {
-    "t": "Hospital in Zhumadian ordered to pay for forced “treatment” of a gay man",
-    "x": "A man was sent by his wife and relatives to a psychiatric hospital in Henan and forced to take pills and injections to change his sexual orientation. A court found the hospital had held him against his will and ordered a published apology and 5,000 yuan. Human Rights Watch said the ruling did not address whether conversion therapy is itself discriminatory."
+    "t": "Gay man held and “treated” in a psychiatric hospital for 19 days; court awarded him just 5,000 yuan",
+    "x": "A man was sent by his wife and relatives to a psychiatric hospital in Zhumadian, Henan, and forced to take pills and injections to change his sexual orientation. He got out after 19 days. A court found the hospital had violated his personal freedom and ordered a public apology and 5,000 yuan for distress, half of what he had asked for. Human Rights Watch said the ruling did not address whether conversion therapy is itself discriminatory. The reports we found mention no one being penalised or prosecuted."
    },
    "s": [
     [
      "人权观察",
      "Human Rights Watch",
      "https://www.hrw.org/news/2017/07/10/china-court-rules-against-forced-conversion-therapy"
+    ],
+    [
+     "凤凰网",
+     "iFeng",
+     "https://news.ifeng.com/c/7faMMg3MSez"
     ]
    ]
   },
@@ -1375,18 +1385,18 @@
   {
    "id": "dangdang-trans-2020",
    "date": "2020-01",
-   "role": "rise",
+   "role": "failed",
    "who": "机构",
    "type": "职场、执法司法",
    "group": "跨性别",
-   "out": "企业败诉、当事人复职",
+   "out": "当事人丢了工作、企业败诉",
    "zh": {
-    "t": "跨性别女性请假做手术被当当网辞退，法院判恢复合同",
-    "x": "她请病假做性别重置手术，被当当以「旷工」为由辞退。法院判当当恢复劳动合同、支付约 12 万元工资，二审维持原判，并认可她使用公司女厕所。法院称要尊重跨性别者的尊严和合法权益，同时说「绝不是鼓励人们变性」。"
+    "t": "跨性别女性请假做手术被当当网辞退，打赢官司也保不住原岗位和薪资",
+    "x": "她原是当当的产品总监，月薪 51259 元，请病假做性别重置手术后被以「旷工」为由辞退。两级法院都判继续履行劳动合同，当当须支付约 12 万元工资，她也有权使用女厕所。但法院同时说，续订合同时可以重新谈岗位和薪酬，她要求原岗位和薪资不得降低的理由「不能成立」，只提醒公司不要大幅降薪。当当称她的岗位已由别人接手。报道没有提到道歉或精神赔偿。"
    },
    "en": {
-    "t": "Court orders Dangdang to reinstate trans woman fired over surgery leave",
-    "x": "She took sick leave for gender-affirming surgery and was dismissed by Dangdang for “absenteeism”. A court ordered the company to restore her contract and pay about 120,000 yuan in wages. The ruling was upheld on appeal, and the court accepted her use of the women's toilets at work. It called for respect for transgender people's dignity and legal rights, while adding that it was not encouraging people to change sex."
+    "t": "Dangdang fires trans woman over surgery leave; she wins in court but with no right to keep her old post or pay",
+    "x": "She was a product director at Dangdang on 51,259 yuan a month, and was dismissed for “absenteeism” after taking sick leave for gender-affirming surgery. Two courts ordered the company to continue her contract and pay about 120,000 yuan in wages, and said she could use the women's toilets. But the court also said her post and pay could be renegotiated when the contract was renewed, and rejected her demand that neither be downgraded, only warning the company against a drastic pay cut. Dangdang said someone else had already taken over her post. Reports mention no apology or damages for distress."
    },
    "s": [
     [
@@ -1398,6 +1408,11 @@
      "财新",
      "Caixin Global",
      "https://www.caixinglobal.com/2020-07-06/chinas-transgender-community-welcomes-court-ruling-on-employment-discrimination-101576201.html"
+    ],
+    [
+     "澎湃号·湃客",
+     "The Paper",
+     "https://m.thepaper.cn/newsDetail_forward_8111682"
     ]
    ]
   },
