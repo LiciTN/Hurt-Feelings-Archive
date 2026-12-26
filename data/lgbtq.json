@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "cases": [
   {
    "id": "mr-gay-china",
@@ -1284,6 +1284,241 @@
      "https://www.hrw.org/news/2026/06/25/china-social-media-films-censored-around-pride-month"
     ]
    ]
+  },
+  {
+   "id": "aymoz-pride-pin-2026",
+   "date": "2026-12",
+   "role": "none",
+   "who": "机构",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "道歉或赔偿",
+   "zh": {
+    "t": "法国花滑选手在重庆被要求摘下骄傲徽章",
+    "x": "公开出柜的法国选手凯文·艾莫兹在国际滑联大奖赛总决赛期间，被一名工作人员多次要求摘下队服上的彩虹徽章，他拒绝了。法国冰协称对方是当地组委会成员，中国花样滑冰协会主席已向他道歉。报道没有说明这一要求是否来自官方。"
+   },
+   "en": {
+    "t": "French skater told to remove Pride pin in Chongqing",
+    "x": "At the ISU Grand Prix Final, openly gay French skater Kévin Aymoz was repeatedly told by a staff member to take a rainbow pin off his team jacket. He refused. The French federation said the person belonged to the local organising committee and that the head of the Chinese Figure Skating Association had apologised to him. Reports do not say whether officials were behind the demand."
+   },
+   "s": [
+    [
+     "PinkNews（12 月 12 日）",
+     "PinkNews (12 December)",
+     "https://www.thepinknews.com/2026/12/12/kevin-aymoz-pride-pin-2026/"
+    ],
+    [
+     "PinkNews（12 月 22 日）",
+     "PinkNews (22 December)",
+     "https://www.thepinknews.com/2026/12/22/kevin-aymoz-pride-pin-china-2026/"
+    ],
+    [
+     "EssentiallySports",
+     "EssentiallySports",
+     "https://www.essentiallysports.com/olympic-news-chinese-figure-skating-president-apologizes-to-gay-athlete-over-lgbtq-pin-at-grand-prix/"
+    ]
+   ]
+  },
+  {
+   "id": "doxxing-lawsuit-2025",
+   "date": "2025-02",
+   "role": "intervened",
+   "who": "个人或群体、机构",
+   "type": "暴力与网暴、执法司法",
+   "group": "整体",
+   "out": "道歉或赔偿、关停或取消",
+   "zh": {
+    "t": "被「开盒」的网友起诉网暴者，获公开道歉",
+    "x": "据当事人自述，他在百度贴吧被人曝光身份信息，随后遭到辱骂、短信轰炸和死亡威胁。他报警后起诉五名网暴者，法院判其中一人公开刊登道歉信。2026 年 1 月，他曝光「屠同吧」的行动后，该吧被封，此后七十余个反同贴吧陆续关停。"
+   },
+   "en": {
+    "t": "Doxxed man sues his harassers and wins a public apology",
+    "x": "By his own account, a man's identity details were exposed on Baidu Tieba, followed by abuse, floods of text messages and death threats. He went to the police and then sued five harassers; a court ordered one to publish an apology. In January 2026, after he exposed a campaign by an anti-gay forum, it was shut down, and more than 70 similar forums were closed afterwards."
+   },
+   "s": [
+    [
+     "华人彩虹联盟（中国数字时代存档）",
+     "Chinese Rainbow Network (archived by China Digital Times)",
+     "https://chinadigitaltimes.net/chinese/?p=725711"
+    ]
+   ]
+  },
+  {
+   "id": "aia-trans-insurance-2025",
+   "date": "2025-07",
+   "role": "rise",
+   "who": "机构",
+   "type": "医疗、执法司法",
+   "group": "跨性别",
+   "out": "道歉或赔偿",
+   "zh": {
+    "t": "跨性别女性更改性别后被友邦保险解约，起诉获赔",
+    "x": "一名上海跨性别女性更改身份证性别后，申请更改保单性别，友邦随即解除合同，此前的就诊费用也没有赔付。黄浦区法院判友邦支付 4426.42 元。她接受判决，但仍希望友邦道歉并作出解释。"
+   },
+   "en": {
+    "t": "Trans woman wins payout after AIA cancels her policy",
+    "x": "After a trans woman in Shanghai changed the gender on her ID and asked AIA to update her policy, the insurer cancelled it and left earlier medical bills unpaid. The Huangpu district court ordered AIA to pay 4,426.42 yuan. She accepted the ruling but still wants an apology and an explanation."
+   },
+   "s": [
+    [
+     "香港01",
+     "HK01",
+     "https://www.hk01.com/大國小事/60262342/01獨家-上海跨性別者狀告友邦保險無故解約-內地首宗判決出爐"
+    ]
+   ]
+  },
+  {
+   "id": "dangdang-trans-2020",
+   "date": "2020-01",
+   "role": "rise",
+   "who": "机构",
+   "type": "职场、执法司法",
+   "group": "跨性别",
+   "out": "改判或恢复",
+   "zh": {
+    "t": "跨性别女性请假做手术被当当网辞退，法院判恢复合同",
+    "x": "她请病假做性别重置手术，被当当以「旷工」为由辞退。法院判当当恢复劳动合同、支付约 12 万元工资，二审维持原判，并认可她使用公司女厕所。法院称要尊重跨性别者的尊严和合法权益，同时说「绝不是鼓励人们变性」。"
+   },
+   "en": {
+    "t": "Court orders Dangdang to reinstate trans woman fired over surgery leave",
+    "x": "She took sick leave for gender-affirming surgery and was dismissed by Dangdang for “absenteeism”. A court ordered the company to restore her contract and pay about 120,000 yuan in wages. The ruling was upheld on appeal, and the court accepted her use of the women's toilets at work. It called for respect for transgender people's dignity and legal rights, while adding that it was not encouraging people to change sex."
+   },
+   "s": [
+    [
+     "The China Project",
+     "The China Project",
+     "https://thechinaproject.com/2020/07/06/chinese-trans-woman-wins-sex-discrimination-lawsuit-against-employer-in-landmark-victory"
+    ],
+    [
+     "财新",
+     "Caixin Global",
+     "https://www.caixinglobal.com/2020-07-06/chinas-transgender-community-welcomes-court-ruling-on-employment-discrimination-101576201.html"
+    ]
+   ]
+  },
+  {
+   "id": "two-mothers-visitation-2024",
+   "date": "2024-05",
+   "role": "rise",
+   "who": "官方",
+   "type": "家庭、执法司法",
+   "group": "女同性恋",
+   "out": "无已知后果",
+   "zh": {
+    "t": "同性伴侣分手后，北京法院准许一方探望女儿",
+    "x": "两名女性在美国结婚，各生下一个孩子，分开后一方带走了两个孩子。北京一家法院准许另一方每月探望自己生下的女儿，但不能接触儿子。GCN 称这是中国法院首次承认孩子可以有两位法律意义上的母亲；Radii 说得较保守，称判决承认了这种可能。"
+   },
+   "en": {
+    "t": "Beijing court lets a mother visit her daughter after same-sex couple separate",
+    "x": "Two women married in the United States and each gave birth to a child; after they separated, one took both children. A Beijing court allowed the other to visit the daughter she had given birth to once a month, but not the son. GCN called it the first time a Chinese court had recognised that a child can have two legal mothers; Radii put it more cautiously, saying the ruling acknowledged the possibility."
+   },
+   "s": [
+    [
+     "Radii",
+     "Radii",
+     "https://radii.co/article/custody-ruling-represents-step-forward-for-lgbtq-rights-in-china"
+    ],
+    [
+     "GCN（转述《卫报》）",
+     "GCN (citing The Guardian)",
+     "https://gcn.ie/custody-ruling-same-sex-parents-china/"
+    ]
+   ]
+  },
+  {
+   "id": "chengdu-panda-ai-2026",
+   "date": "2026-01",
+   "role": "direct",
+   "who": "官方",
+   "type": "执法司法、内容审查",
+   "group": "整体",
+   "out": "羁押或判刑、删除或下架",
+   "zh": {
+    "t": "成都两人转发 AI 雄性熊猫交配图，被行政拘留",
+    "x": "图片配文仿照新闻，称两只雄性大熊猫首次在无人工干预下交配成功。警方以散布谣言为由拘留两人，称其行为「恶意」，两人的社交账号被封。有酷儿活动人士认为警方反应过度。"
+   },
+   "en": {
+    "t": "Two men in Chengdu detained over AI image of male pandas mating",
+    "x": "The image carried a mock news caption claiming two male pandas had mated for the first time without human help. Police detained the two men for spreading rumours, calling their actions malicious, and their social media accounts were blocked. A queer activist said the police had overreacted."
+   },
+   "s": [
+    [
+     "《华盛顿刀锋报》",
+     "Washington Blade",
+     "https://www.washingtonblade.com/2026/01/30/two-chinese-men-detained-over-ai-generated-picture-of-pandas-engaging-in-same-sex-behavior/"
+    ]
+   ]
+  },
+  {
+   "id": "hunan-ngo-registration-2014",
+   "date": "2014-02",
+   "role": "direct",
+   "who": "官方",
+   "type": "组织与活动、执法司法",
+   "group": "整体",
+   "out": "无已知后果",
+   "zh": {
+    "t": "湖南民政厅拒绝登记同志组织，活动人士起诉被驳回",
+    "x": "一名长沙活动人士申请登记同志权益组织，民政厅拒绝，称同性恋在中国传统文化中没有位置。他起诉民政厅名誉侵权，要求书面道歉。法院以不认为政府诋毁了同性恋群体为由驳回，他表示要上诉。"
+   },
+   "en": {
+    "t": "Hunan refuses to register a gay rights group; activist's lawsuit rejected",
+    "x": "An activist in Changsha applied to register a gay rights organisation. The provincial civil affairs department refused, saying homosexuality had no place in traditional Chinese culture. He sued it for defamation and asked for a written apology. The court rejected the case, saying it did not consider that the government had defamed gay people. He said he would appeal."
+   },
+   "s": [
+    [
+     "Fridae",
+     "Fridae",
+     "https://www.fridae.asia/gay-news/2014/03/31/12596.china-state-media-acknowledges-gay-youth-who-challenged-govt"
+    ]
+   ]
+  },
+  {
+   "id": "changsha-marriage-suit-2016",
+   "date": "2016-04",
+   "role": "failed",
+   "who": "官方",
+   "type": "执法司法、政策法规",
+   "group": "男同性恋",
+   "out": "无已知后果",
+   "zh": {
+    "t": "长沙一对男性伴侣申请结婚被拒，起诉民政局被驳回",
+    "x": "民政局以法律没有规定同性可以结婚为由拒绝登记。据协助此案的活动人士说，起诉后警方上门要求谈话，还找到当事人的祖母。据人权观察，法院驳回诉讼，没有说明理由，当时有数百名支持者聚集在法院外。"
+   },
+   "en": {
+    "t": "Changsha court rejects a male couple's suit over marriage registration",
+    "x": "The civil affairs bureau refused to register them, saying the law made no provision for same-sex marriage. An activist helping with the case said police came to their door after the suit was filed and also approached the plaintiff's grandmother. According to Human Rights Watch, the court dismissed the case without giving reasons as hundreds of supporters gathered outside."
+   },
+   "s": [
+    [
+     "自由亚洲电台",
+     "Radio Free Asia",
+     "https://www.rfa.org/english/news/china/chinese-court-to-consider-gay-marriage-complaint-law-01062016101248.html"
+    ],
+    [
+     "人权观察",
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2016/04/14/dispatches-swimming-against-lgbt-tide-china"
+    ]
+   ]
+  },
+  {
+   "id": "student-dropout-2019",
+   "date": "2019-12",
+   "role": "none",
+   "who": "机构",
+   "type": "校园",
+   "group": "男同性恋",
+   "out": "处分或失业",
+   "zh": {
+    "t": "北京一名未成年学生公开谈同性恋歧视后被劝退",
+    "x": "一名十六七岁的学生在公开活动上谈到对男同性恋者的歧视，视频流传后，学校通知家长并劝其「自愿」退学。学校据报称其言论涉及「宣扬同性恋」。该学生说自己此后被诊断抑郁，又被另外三所学校拒收。"
+   },
+   "en": {
+    "t": "Student under 18 in Beijing pushed out of school after speaking about anti-gay discrimination",
+    "x": "A student aged 16 or 17 spoke at a public event about discrimination against gay men. After the video spread, the school contacted the parents and urged the student to withdraw “voluntarily”. The school reportedly said the talk had promoted homosexuality. The student reported being diagnosed with depression afterwards and turned away by three other schools."
+   },
+   "s": []
   }
  ]
 }
