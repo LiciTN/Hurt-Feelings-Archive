@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=ZCOOL+KuaiLe&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=ZCOOL+KuaiLe&family=Long+Cang&family=Caveat+Brush&display=swap">
 <style>
   :root{
     --bg:#ffffff; --ink:#1f1f1f; --text:#2b2b2b; --muted:#6f6f6f; --faint:#a3a3a3; --soft:#f5f5f3;
@@ -256,12 +256,14 @@
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
   }
+  .topics{display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap}.topics a{text-decoration:none;line-height:1.2;white-space:nowrap}.t-hurt{font-size:21px;color:var(--ink);text-decoration:underline wavy var(--red)!important;text-underline-offset:6px}.t-rain{font-family:"Long Cang",cursive;font-size:29px;letter-spacing:0}.t-rain i{font-style:normal;color:#e0585b}.t-rain i:nth-child(2){color:#e58a35}.t-rain i:nth-child(3){color:#c9a21a}.t-rain i:nth-child(4){color:#4f9e5d}.t-rain i:nth-child(5){color:#4d82c4}.t-rain:hover{background:var(--yellow)}
+  .topics .e,html[lang=en] .topics .z{display:none}html[lang=en] .topics .e{display:inline}html[lang=en] .t-rain{font-family:"Caveat Brush",cursive;font-size:25px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="topbar">
-    <span data-i18n="kicker"></span>
+    <nav class="topics" aria-label="主题"><a class="t-hurt" href="./" aria-current="page"><span class="z">伤害感情</span><span class="e">Hurt Feelings</span></a><a class="t-rain" href="rainbow/"><span class="z"><i>褪</i><i>色</i><i>的</i><i>彩</i><i>虹</i></span><span class="e"><i>Fa</i><i>ded</i><i> Ra</i><i>in</i><i>bow</i></span></a></nav>
     <div class="top-r">
       <a class="coffee" id="coffee" href="https://buymeacoffee.com/visenyan" target="_blank" rel="noopener"><span class="l" data-i18n="coffee"></span><span class="s" data-i18n="coffee_s"></span></a>
       <button class="lang" id="langBtn" type="button">EN</button>

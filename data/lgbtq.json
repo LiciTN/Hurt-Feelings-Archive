@@ -1,0 +1,749 @@
+{
+ "updated": "2026-12-25",
+ "cases": [
+  {
+   "id": "mr-gay-china",
+   "date": "2010-01-15",
+   "role": "direct",
+   "who": "官方",
+   "type": "组织与活动",
+   "group": "男同性恋",
+   "out": "关停或取消",
+   "zh": {
+    "t": "首届「中国同志先生」开场前被警方叫停",
+    "x": "开场前约一小时，北京警方以没有办理相应许可为由，叫停了在一家夜店举办的首届「中国同志先生」评选。观众和记者已经到场，活动当场取消。"
+   },
+   "en": {
+    "t": "Police stop the first Mr Gay China pageant",
+    "x": "About an hour before the pageant was due to start at a Beijing nightclub, police told organisers it was “not properly licensed.” It was called off in front of the audience and the press."
+   },
+   "s": [
+    [
+     "美国广播公司",
+     "ABC News",
+     "https://abcnews.go.com/International/mr-gay-china-pageant-faces-police-crackdown/story?id=9570465"
+    ]
+   ]
+  },
+  {
+   "id": "addicted",
+   "date": "2016-02",
+   "role": "directed",
+   "who": "官方、机构",
+   "type": "政策法规、内容审查",
+   "group": "整体",
+   "out": "删除或下架",
+   "zh": {
+    "t": "电视剧新规禁止表现同性关系，《上瘾》下架",
+    "x": "行业组织发布的电视剧内容通则，把同性恋列入不得表现的「非正常」性关系。据全球之声，广电总局电视剧负责人要求业内遵守。同一时期，讲述高中男生恋情的网剧《上瘾》在第一季剩三集时下架，报道没有说明是谁下令。"
+   },
+   "en": {
+    "t": "TV rules bar same-sex relationships as “Addicted” is taken down",
+    "x": "Industry guidelines for television drama listed homosexuality among the “abnormal” sexual relationships that must not be shown. According to Global Voices, the regulator's head of TV drama told the industry to follow them. Around the same time the web series “Addicted,” about two high-school boys in love, was removed with three episodes left in its first season. Reports do not say who ordered it."
+   },
+   "s": [
+    [
+     "SBS",
+     "SBS News",
+     "https://www.sbs.com.au/news/article/sex-gays-and-witches-banned-from-chinese-television/ytmwqus6k"
+    ],
+    [
+     "全球之声",
+     "Global Voices",
+     "https://globalvoices.org/2016/03/07/there-are-many-many-things-the-chinese-communist-party-doesnt-want-shown-on-tv/"
+    ]
+   ]
+  },
+  {
+   "id": "rela",
+   "date": "2017-05",
+   "role": "none",
+   "who": "机构",
+   "type": "内容审查",
+   "group": "女同性恋",
+   "out": "关停或取消",
+   "zh": {
+    "t": "女同性恋交友软件「热拉」突然停用",
+    "x": "拥有约 500 万注册用户的热拉停用，网站和微博账号也无法访问。公司称是「服务重要调整」导致的暂停。停用原因不明，网信部门没有回应路透社的询问。"
+   },
+   "en": {
+    "t": "Lesbian dating app Rela goes dark",
+    "x": "Rela, which had about 5 million registered users, stopped working, and its website and Weibo account became inaccessible. The company called it a temporary suspension for an “important adjustment in service.” The reason is not known, and the internet regulator did not respond to Reuters."
+   },
+   "s": [
+    [
+     "路透（美国之音转载）",
+     "Reuters (via VOA)",
+     "https://www.voanews.com/a/chinese-lesbian-dating-app/3875422.html"
+    ],
+    [
+     "自由亚洲电台",
+     "Radio Free Asia",
+     "https://www.rfa.org/english/news/china/lesbian-05302017115704.html"
+    ]
+   ]
+  },
+  {
+   "id": "xian-speakout",
+   "date": "2017-05-28",
+   "role": "direct",
+   "who": "官方、机构",
+   "type": "组织与活动、执法司法",
+   "group": "整体",
+   "out": "关停或取消、羁押或判刑",
+   "zh": {
+    "t": "西安性少数大会取消，主办方称九人被扣约八小时",
+    "x": "主办方称，五个场地接受预订后又先后取消，九名组织者在活动当天被警方扣留约八小时，并被要求交出手机、账号密码和嘉宾名单。他们称对方表示，西安今后不能举办性少数活动。没有见到官方说明。"
+   },
+   "en": {
+    "t": "LGBT conference in Xi'an cancelled; organisers say nine were held for about eight hours",
+    "x": "Organisers said five venues accepted and then cancelled bookings, and that police held nine of them for about eight hours on the day, making them hand over phones, passwords and the speaker list. They said they were told that LGBT events could never be held in Xi'an. We found no official account."
+   },
+   "s": [
+    [
+     "PinkNews",
+     "PinkNews",
+     "https://thepinknews.com/2017/05/31/lgbt-event-in-china-cancelled-after-organisers-detained-and-told-you-are-not-welcome"
+    ],
+    [
+     "中国数字时代（主办方说明存档）",
+     "China Digital Times (organisers' statement, in Chinese)",
+     "https://chinadigitaltimes.net/chinese/560185.html"
+    ]
+   ]
+  },
+  {
+   "id": "cnsa",
+   "date": "2017-06-30",
+   "role": "none",
+   "who": "机构",
+   "type": "政策法规、内容审查",
+   "group": "整体",
+   "out": "无已知后果",
+   "zh": {
+    "t": "网络视听行业规则把同性恋列为「非正常」性行为",
+    "x": "中国网络视听节目服务协会要求网络剧、纪录片等原创节目先审后播，并把同性恋与乱伦、性暴力并列，不得表现。这份规则没有法律效力，违反者会受到协会批评或被取消会员资格。"
+   },
+   "en": {
+    "t": "Online video rules list homosexuality as “abnormal sexual behavior”",
+    "x": "The China Netcasting Services Association required original online programmes to be reviewed before release and barred depictions of homosexuality, listing it alongside incest and sexual violence. The rules do not have the force of law; members who break them face criticism or loss of membership."
+   },
+   "s": [
+    [
+     "第六声",
+     "Sixth Tone",
+     "https://www.sixthtone.com/news/1000440"
+    ],
+    [
+     "布鲁金斯学会",
+     "Brookings Institution",
+     "https://www.brookings.edu/articles/online-regulations-and-lgbt-rights-a-test-for-chinas-legal-system/"
+    ]
+   ]
+  },
+  {
+   "id": "cmbyn",
+   "date": "2018-03-26",
+   "role": "directed",
+   "who": "官方、机构",
+   "type": "内容审查、组织与活动",
+   "group": "整体",
+   "out": "关停或取消",
+   "zh": {
+    "t": "北京国际电影节撤下《请以你的名字呼唤我》",
+    "x": "发行方索尼影业证实影片被撤出四月的展映，没有说明原因。一名知情人士称，放映申请没有获得监管部门批准。主办方拒绝置评。"
+   },
+   "en": {
+    "t": "Beijing film festival drops “Call Me by Your Name”",
+    "x": "The distributor, Sony Pictures, confirmed the film had been pulled from the April programme and gave no reason. A person with knowledge of the matter said regulators had not approved the screening. The organisers declined to comment."
+   },
+   "s": [
+    [
+     "NBC 新闻",
+     "NBC News",
+     "https://www.nbcnews.com/feature/nbc-out/chinese-film-festival-pulls-oscar-winning-gay-film-amid-content-n860041"
+    ],
+    [
+     "《时代》",
+     "TIME",
+     "https://time.com/5215236/beijing-film-festival-call-me-by-your-name"
+    ]
+   ]
+  },
+  {
+   "id": "weibo-2018",
+   "date": "2018-04-13",
+   "role": "none",
+   "who": "机构",
+   "type": "内容审查、账号封禁",
+   "group": "整体",
+   "out": "删除或下架、改判或恢复",
+   "zh": {
+    "t": "微博宣布清理同性恋内容，三天后撤回",
+    "x": "新浪微博宣布，为期三个月的清理行动包括暴力、低俗和同性恋内容，并称依据国家网络安全法规。用户大量发帖抗议后，微博在 4 月 16 日表示，动漫游戏清理不再涉及同性恋内容。"
+   },
+   "en": {
+    "t": "Weibo announces a purge of gay content, then backs down in three days",
+    "x": "Sina Weibo said a three-month clean-up would cover violent, vulgar and gay content, citing national cybersecurity laws. After a wave of protest posts, it said on April 16 that the clean-up of games and animation would no longer target gay content."
+   },
+   "s": [
+    [
+     "第六声",
+     "Sixth Tone",
+     "https://www.sixthtone.com/news/1002105"
+    ]
+   ]
+  },
+  {
+   "id": "eurovision",
+   "date": "2018-05",
+   "role": "none",
+   "who": "机构",
+   "type": "内容审查",
+   "group": "整体",
+   "out": "删除或下架",
+   "zh": {
+    "t": "芒果TV 删改欧洲歌唱大赛，失去转播权",
+    "x": "芒果TV 转播首场半决赛时，没有播出有两名男舞者的爱尔兰节目，并模糊了现场的彩虹旗。欧洲广播联盟随即终止合作，第二场半决赛和决赛不再由它转播。尚不清楚删改是否出于监管部门要求。"
+   },
+   "en": {
+    "t": "Mango TV loses Eurovision after censoring it",
+    "x": "Mango TV left out Ireland's entry, which featured two male dancers, from the first semi-final and blurred rainbow flags in the crowd. The European Broadcasting Union ended the partnership at once, before the second semi-final and the final. It is unclear whether regulators ordered the cuts."
+   },
+   "s": [
+    [
+     "《爱尔兰时报》",
+     "The Irish Times",
+     "https://www.irishtimes.com/culture/music/eurovision-bans-chinese-broadcaster-after-it-censors-lgbti-content-1.3491625"
+    ],
+    [
+     "中国数字时代",
+     "China Digital Times",
+     "https://chinadigitaltimes.net/2018/05/mango-tv-loses-eurovision-rights-over-lgbt-censorship/"
+    ]
+   ]
+  },
+  {
+   "id": "bohemian",
+   "date": "2019-03-22",
+   "role": "direct",
+   "who": "官方",
+   "type": "内容审查",
+   "group": "整体",
+   "out": "删除或下架",
+   "zh": {
+    "t": "《波希米亚狂想曲》在华上映，同性恋情节被剪",
+    "x": "影片在中国上映时少了两分钟以上，被剪的包括两名男子接吻的画面和「gay」一词。各家报道的删减时长不一。国家电影局没有回应路透社的询问。"
+   },
+   "en": {
+    "t": "Gay scenes cut from “Bohemian Rhapsody” in China",
+    "x": "The film opened in China more than two minutes shorter. The cuts included two men kissing and the word “gay.” Reports differ on how much was removed. The China Film Administration did not reply to Reuters."
+   },
+   "s": [
+    [
+     "《时代》",
+     "TIME",
+     "https://time.com/5541656/china-bohemian-rhapsody-censor-lgbtq/"
+    ],
+    [
+     "路透（NBC 转载）",
+     "Reuters (via NBC News)",
+     "https://www.nbcnews.com/feature/nbc-out/china-s-censors-drop-gay-scenes-bohemian-rhapsody-film-n987891"
+    ]
+   ]
+  },
+  {
+   "id": "weibo-les",
+   "date": "2019-04-13",
+   "role": "none",
+   "who": "机构",
+   "type": "内容审查",
+   "group": "女同性恋",
+   "out": "删除或下架、改判或恢复",
+   "zh": {
+    "t": "微博关闭「les」超话，抗议后部分恢复",
+    "x": "有 14 万多名成员的「les」超话在没有预告的情况下关闭。用户抗议后，微博恢复了这个社区，但另一个同类超话仍打不开。无法确认是谁下令关闭。"
+   },
+   "en": {
+    "t": "Weibo closes its “les” community, then partly restores it",
+    "x": "A “les” community with more than 140,000 members was closed without warning. Weibo restored it after protests, but another page of the same kind stayed blocked. Who ordered the closure could not be established."
+   },
+   "s": [
+    [
+     "中国数字时代",
+     "China Digital Times",
+     "https://chinadigitaltimes.net/2019/04/weibo-reverses-ban-on-lesbian-content-amid-uproar/"
+    ],
+    [
+     "《环球时报》英文版",
+     "Global Times",
+     "https://www.globaltimes.cn/page/201904/1145991.shtml"
+    ]
+   ]
+  },
+  {
+   "id": "shanghaipride",
+   "date": "2020-08-13",
+   "role": "none",
+   "who": "机构",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "关停或取消",
+   "zh": {
+    "t": "上海骄傲节宣布停办",
+    "x": "上海骄傲节取消所有后续活动，也不再安排新的活动。声明没有说明原因，一名创办人在社交媒体上提到了「安全」。报道没有确认是否与当局有关。"
+   },
+   "en": {
+    "t": "ShanghaiPRIDE calls an end to its events",
+    "x": "ShanghaiPRIDE cancelled all upcoming activities and stopped scheduling new ones. Its statement gave no reason; a co-founder mentioned “safety” on social media. Reports did not establish whether the authorities were involved."
+   },
+   "s": [
+    [
+     "第六声",
+     "Sixth Tone",
+     "https://www.sixthtone.com/news/1006058"
+    ],
+    [
+     "The World",
+     "The World",
+     "https://theworld.org/stories/2020/08/27/abruptly-canceled-shanghaipride-could-be-harbinger-china-s-civil-society"
+    ]
+   ]
+  },
+  {
+   "id": "wechat",
+   "date": "2021-07-06",
+   "role": "none",
+   "who": "机构",
+   "type": "账号封禁",
+   "group": "整体",
+   "out": "删除或下架",
+   "zh": {
+    "t": "微信集中删除高校性少数社团账号",
+    "x": "微信删除数十个高校学生运营的性少数公众号，提示称其违反互联网公众账号管理规定。报道称微信没有解释原因。"
+   },
+   "en": {
+    "t": "WeChat deletes university LGBTQ accounts en masse",
+    "x": "WeChat deleted dozens of LGBTQ public accounts run by university students. A notice said they had violated rules on public accounts on the Chinese internet. Reports say WeChat did not explain its decision."
+   },
+   "s": [
+    [
+     "路透（Euronews 转载）",
+     "Reuters (via Euronews)",
+     "https://www.euronews.com/next/2021/07/07/us-china-rights-lgbt"
+    ],
+    [
+     "泰晤士高等教育",
+     "Times Higher Education",
+     "https://www.timeshighereducation.com/news/lgbt-groups-chinese-universities-silenced-on-social-media"
+    ]
+   ]
+  },
+  {
+   "id": "nrta",
+   "date": "2021-09-02",
+   "role": "direct",
+   "who": "官方",
+   "type": "政策法规、内容审查",
+   "group": "性别表达",
+   "out": "无已知后果",
+   "zh": {
+    "t": "广电总局要求杜绝「娘炮」审美",
+    "x": "国家广播电视总局办公厅发出通知，要求节目在演员选用、表演风格、服饰妆容等方面「坚决杜绝『娘炮』等畸形审美」。"
+   },
+   "en": {
+    "t": "Broadcasting regulator orders an end to “sissy” aesthetics",
+    "x": "The general office of the National Radio and Television Administration issued a notice on casting, performance style, costume and make-up, telling programmes to “resolutely put an end to ‘sissy men’ (niangpao) and other abnormal aesthetics.”"
+   },
+   "s": [
+    [
+     "中国政府网（原文）",
+     "Chinese government website (original, in Chinese)",
+     "https://www.gov.cn/zhengce/zhengceku/2021-09/02/content_5635019.htm"
+    ],
+    [
+     "新华网",
+     "Xinhua (in Chinese)",
+     "https://www.news.cn/culture/20210903/628cc5acf37b47f3b2e3d8d7061a5ac4/c.html"
+    ]
+   ]
+  },
+  {
+   "id": "advocacy-china",
+   "date": "2021-11-04",
+   "role": "none",
+   "who": "机构",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "关停或取消",
+   "zh": {
+    "t": "「同志平等权益促进会」停止运作",
+    "x": "这家以诉讼推动性少数权益的机构宣布无限期停止所有工作，并关闭微信和微博账号，没有说明原因。美联社称，尚不清楚是否与政府整治社会组织的行动有关。"
+   },
+   "en": {
+    "t": "LGBT Rights Advocacy China shuts down",
+    "x": "The group, known for using lawsuits to advance LGBT rights, said it was stopping all work indefinitely and closed its WeChat and Weibo accounts. It gave no reason. The Associated Press said it was unclear whether this was part of a government campaign against social organisations."
+   },
+   "s": [
+    [
+     "美联社（NBC 转载）",
+     "Associated Press (via NBC News)",
+     "https://www.nbcnews.com/news/world/china-lgbt-rights-group-shuts-down-amid-hostile-environment-n1283306"
+    ],
+    [
+     "美联社（美国之音转载）",
+     "Associated Press (via VOA)",
+     "https://www.voanews.com/a/china-lgbt-rights-group-shuts-down-amid-hostile-environment/6301256.html"
+    ]
+   ]
+  },
+  {
+   "id": "friends",
+   "date": "2022-02-11",
+   "role": "none",
+   "who": "机构",
+   "type": "内容审查",
+   "group": "女同性恋",
+   "out": "删除或下架",
+   "zh": {
+    "t": "《老友记》重新上线，女同性恋情节被删",
+    "x": "腾讯视频、爱奇艺、优酷和哔哩哔哩上线的版本，删去了罗斯前妻卡罗尔是女同性恋的情节和对白，部分字幕也被改动。观众的抗议话题后来搜不到了。报道没有说明是谁决定删改。"
+   },
+   "en": {
+    "t": "“Friends” returns to China without its lesbian storyline",
+    "x": "The version released on Tencent, iQiyi, Youku and Bilibili removed scenes and dialogue about Ross's ex-wife Carol being a lesbian, and changed some subtitles. A protest hashtag later vanished from search results. The report does not say who decided on the cuts."
+   },
+   "s": [
+    [
+     "NBC 新闻",
+     "NBC News",
+     "https://www.nbcnews.com/news/china/friends-fans-china-complain-censorship-lgbtq-plotline-axed-rcna16453"
+    ]
+   ]
+  },
+  {
+   "id": "fantastic-beasts",
+   "date": "2022-04-08",
+   "role": "directed",
+   "who": "官方、机构",
+   "type": "内容审查",
+   "group": "男同性恋",
+   "out": "删除或下架",
+   "zh": {
+    "t": "《神奇动物：邓布利多之谜》删去同性恋情对白",
+    "x": "中国上映版少了约六秒，被删的两句对白点明邓布利多与格林德沃相爱。业内媒体报道是中国审查方要求删减；华纳兄弟只说「按当地要求」接受了修改。"
+   },
+   "en": {
+    "t": "Gay dialogue cut from “Fantastic Beasts” in China",
+    "x": "About six seconds were removed from the Chinese release: two lines making clear that Dumbledore and Grindelwald had been in love. Trade press reported that Chinese censors asked for the cut. Warner Bros. said only that it accepted changes “to comply with local requirements.”"
+   },
+   "s": [
+    [
+     "Screen Daily",
+     "Screen Daily",
+     "https://www.screendaily.com/news/fantastic-beasts-3-gay-reference-cut-for-china-release-warner-bros-confirms/5169526.article"
+    ],
+    [
+     "TheWrap",
+     "TheWrap",
+     "https://thewrap.com/fantastic-beasts-3-china-cuts-gay-dialogue-dumbledore"
+    ]
+   ]
+  },
+  {
+   "id": "shock",
+   "date": "2022-07",
+   "role": "none",
+   "who": "机构、个人或群体",
+   "type": "医疗、家庭",
+   "group": "跨性别",
+   "out": "人身伤害、道歉或赔偿",
+   "zh": {
+    "t": "跨性别女性遭电击「扭转治疗」后获赔",
+    "x": "一名跨性别女性向家人出柜后，被父母送进河北一家精神病院，住院 97 天，接受七次电击。她起诉医院，2024 年以和解获赔 6 万元。据《纽约时报》，医院没有承认过错。"
+   },
+   "en": {
+    "t": "Transgender woman compensated after electroshock “conversion” treatment",
+    "x": "After she came out to her family, a transgender woman was sent by her parents to a psychiatric hospital in Hebei, where she was held for 97 days and given seven electroshock sessions. She sued the hospital and received 60,000 yuan in a 2024 settlement. According to The New York Times, the hospital has not acknowledged wrongdoing."
+   },
+   "s": [
+    [
+     "自由亚洲电台（含更正）",
+     "Radio Free Asia (with correction)",
+     "https://rfa.org/english/china/2024/12/03/china-trans-woman-compensation-electroshock/"
+    ],
+    [
+     "《纽约时报》（MCLC 转载）",
+     "The New York Times (via MCLC)",
+     "https://u.osu.edu/mclc/2024/12/09/she-sued-over-conversion-therapy"
+    ]
+   ]
+  },
+  {
+   "id": "flags",
+   "date": "2022-07",
+   "role": "failed",
+   "who": "机构、官方",
+   "type": "校园",
+   "group": "整体",
+   "out": "处分或失业",
+   "zh": {
+    "t": "清华学生因摆放彩虹旗受处分",
+    "x": "两名学生在校园超市放了 10 面彩虹旗供人取用，被校方以散发违禁宣传品为由给予「严重警告」。向学校和北京市教委申诉均未成功，教育部不受理复议。"
+   },
+   "en": {
+    "t": "Tsinghua students disciplined over rainbow flags",
+    "x": "Two students left 10 rainbow flags in a campus supermarket for people to take. The university gave them a “severe warning” for distributing prohibited promotional material. Appeals to the university and the Beijing education commission failed, and the Ministry of Education declined to review the case."
+   },
+   "s": [
+    [
+     "自由亚洲电台",
+     "Radio Free Asia",
+     "https://www.rfa.org/english/news/china/lgbtq-03312023131243.html"
+    ],
+    [
+     "中国数字时代",
+     "China Digital Times",
+     "https://chinadigitaltimes.net/2023/02/tsinghua-university-students-sue-ministry-of-education-over-rainbow-pride-flag-case/"
+    ]
+   ]
+  },
+  {
+   "id": "beijing-center",
+   "date": "2023-05-15",
+   "role": "none",
+   "who": "机构",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "关停或取消",
+   "zh": {
+    "t": "北京同志中心以「不可抗力」为由关闭",
+    "x": "北京同志中心在微信公告中宣布即日起停止运营，理由是「不可抗力」。中心和民政部没有回应美联社。NBC 称，尚不清楚是否由官方下令关闭。"
+   },
+   "en": {
+    "t": "Beijing LGBT Center closes, citing “force majeure”",
+    "x": "The Beijing LGBT Center announced on WeChat that it was ceasing operations that day, citing “force majeure.” Neither the center nor the Ministry of Civil Affairs responded to the Associated Press. NBC said it was not clear whether officials had ordered the closure."
+   },
+   "s": [
+    [
+     "美联社（PBS 转载）",
+     "Associated Press (via PBS NewsHour)",
+     "https://www.pbs.org/newshour/world/beijing-lgbtq-center-shuttered-amid-crackdown-in-china"
+    ],
+    [
+     "NBC 新闻",
+     "NBC News",
+     "https://www.nbcnews.com/news/world/china-beijing-lgbt-center-rcna85528"
+    ]
+   ]
+  },
+  {
+   "id": "amei",
+   "date": "2023-08-05",
+   "role": "none",
+   "who": "机构",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "无已知后果",
+   "zh": {
+    "t": "张惠妹北京演唱会，歌迷被要求换下彩虹服饰",
+    "x": "歌迷称，凯迪拉克中心的保安要求他们换下彩虹图案的衣服，改穿场馆提供的黑色衣服，也不解释原因。场馆、主办方和歌手团队都没有回应。北京市文旅局一名官员称，该局只审核主办方资质。"
+   },
+   "en": {
+    "t": "Fans told to change out of rainbow clothes at A-Mei's Beijing concert",
+    "x": "Concertgoers said guards at the Cadillac Arena made them swap rainbow-patterned clothes for plain black ones and would not say why. The venue, organiser and singer's management did not respond. An official at Beijing's culture and tourism bureau said it only vets organisers' eligibility."
+   },
+   "s": [
+    [
+     "彭博（《时代》转载）",
+     "Bloomberg (via TIME)",
+     "https://time.com/6302212/china-lgbtq-concert-rainbow-ban"
+    ],
+    [
+     "自由亚洲电台",
+     "Radio Free Asia",
+     "https://www.rfa.org/english/news/china/taiwan-singer-lgbtq-08092023122225.html"
+    ]
+   ]
+  },
+  {
+   "id": "jin-xing",
+   "date": "2024-10",
+   "role": "direct",
+   "who": "官方、机构",
+   "type": "组织与活动",
+   "group": "跨性别",
+   "out": "关停或取消",
+   "zh": {
+    "t": "金星舞团演出在多地被取消",
+    "x": "舞蹈家金星公开质疑广州文旅部门不批准她执导的话剧《日出》。据澎湃新闻，广州方面称是材料不全。佛山、苏州和上海的演出随后也被场馆取消，没有给出解释。有网民猜测与她在演出中展示彩虹旗有关，这一点没有得到证实。"
+   },
+   "en": {
+    "t": "Jin Xing's shows cancelled in several cities",
+    "x": "The dancer Jin Xing publicly challenged Guangzhou's culture bureau for refusing to approve her production of the play “Sunrise.” The city said the paperwork was incomplete, The Paper reported. Venues in Foshan, Suzhou and Shanghai then cancelled her shows without explanation. Some internet users linked this to a rainbow flag she displayed on stage; that has not been confirmed."
+   },
+   "s": [
+    [
+     "CNN（Yahoo 转载）",
+     "CNN (via Yahoo)",
+     "https://www.yahoo.com/news/famed-transgender-dancer-shows-canceled-012017868.html"
+    ],
+    [
+     "自由亚洲电台",
+     "Radio Free Asia",
+     "https://rfa.org/english/china/2024/10/29/china-lgbt-transgender-director-play-ban/"
+    ]
+   ]
+  },
+  {
+   "id": "danmei",
+   "date": "2025-03",
+   "role": "direct",
+   "who": "官方",
+   "type": "执法司法、内容审查",
+   "group": "整体",
+   "out": "羁押或判刑",
+   "zh": {
+    "t": "兰州警方拘留耽美作者",
+    "x": "兰州警方以涉嫌制作、传播淫秽物品为由，调查和拘留多名耽美小说作者，多为年轻女性。各家报道的人数不一。也有学者认为，把它称作打压「同性情色」并不准确。"
+   },
+   "en": {
+    "t": "Lanzhou police detain danmei authors",
+    "x": "Police in Lanzhou investigated and detained a number of authors of danmei (boys' love) fiction, most of them young women, on suspicion of producing and distributing obscene material. Reports differ on how many. One scholar argues that describing the cases as a crackdown on “gay erotica” is not accurate."
+   },
+   "s": [
+    [
+     "路透（Yahoo 转载）",
+     "Reuters (via Yahoo)",
+     "https://www.yahoo.com/news/china-detains-female-erotica-writers-090652574.html"
+    ],
+    [
+     "财新国际",
+     "Caixin Global",
+     "https://www.caixinglobal.com/2025-06-09/police-in-northwest-china-detain-writers-of-gay-erotic-fiction-102328679.html"
+    ],
+    [
+     "不同看法：The Conversation",
+     "Another view: The Conversation",
+     "https://www.yahoo.com/news/articles/china-arrests-boys-love-authors-123152452.html"
+    ]
+   ]
+  },
+  {
+   "id": "zhengzhou",
+   "date": "2025-06",
+   "role": "intervened",
+   "who": "个人或群体",
+   "type": "暴力与网暴、执法司法",
+   "group": "男同性恋",
+   "out": "人身伤害、羁押或判刑",
+   "zh": {
+    "t": "郑州人民公园围殴事件",
+    "x": "据报道，多人在交友软件上假扮同性恋者，约人到公园殴打并拍摄视频。警方抓获 17 人。"
+   },
+   "en": {
+    "t": "Group beatings at Zhengzhou People's Park",
+    "x": "Attackers reportedly posed as gay men on dating apps, lured people to the park, beat them and filmed it. Police caught 17 people."
+   },
+   "s": [
+    [
+     "中国数字时代（转载）",
+     "China Digital Times (repost, in Chinese)",
+     "https://chinadigitaltimes.net/chinese/723903.html"
+    ],
+    [
+     "新浪专栏",
+     "Sina column (in Chinese)",
+     "https://news.sina.com.cn/zx/2025-07-10/doc-infezcyh8247734.shtml"
+    ]
+   ]
+  },
+  {
+   "id": "together",
+   "date": "2025-09-12",
+   "role": "none",
+   "who": "机构",
+   "type": "内容审查",
+   "group": "男同性恋",
+   "out": "删除或下架",
+   "zh": {
+    "t": "电影《Together》中的同性伴侣被改成一男一女",
+    "x": "这部恐怖片在中国点映时，观众发现同性婚礼场面里的一名男子被换成了女性，据信用了 AI。全球发行方 Neon 称修改未经授权，要求停止放映。中影集团以「发行计划有变」为由推迟公映。没有见到官方对修改的说明。"
+   },
+   "en": {
+    "t": "Gay couple in “Together” altered into a man and a woman",
+    "x": "At preview screenings of the horror film in China, viewers noticed that one of the men in a same-sex wedding scene had been changed into a woman, reportedly with AI. The global distributor, Neon, said the edit was unauthorised and demanded that it stop. China Film Group postponed the wide release, citing a change in “distribution plan.” No official explanation of the edit has been reported."
+   },
+   "s": [
+    [
+     "NBC 新闻",
+     "NBC News",
+     "https://www.nbcnews.com/world/asia/chinese-studio-criticized-using-ai-make-gay-couple-straight-together-rcna233605"
+    ],
+    [
+     "PinkNews",
+     "PinkNews",
+     "https://www.thepinknews.com/2025/09/25/together-film-pulled-china-cinemas-unauthorised-editing-gay-couple-ai"
+    ]
+   ]
+  },
+  {
+   "id": "blued",
+   "date": "2025-11",
+   "role": "directed",
+   "who": "官方、机构",
+   "type": "内容审查",
+   "group": "整体",
+   "out": "删除或下架",
+   "zh": {
+    "t": "苹果应按网信办命令下架 Blued 和翻咔",
+    "x": "苹果称，根据国家网信办的命令，在中国区应用商店下架两款同性交友软件。美联社 11 月 11 日查询时，Blued 的「极速版」仍可下载。"
+   },
+   "en": {
+    "t": "Apple removes Blued and Finka on order of China's internet regulator",
+    "x": "Apple said it removed the two gay dating apps from its China App Store on an order from the Cyberspace Administration of China. When the Associated Press checked on November 11, an “express” version of Blued could still be downloaded."
+   },
+   "s": [
+    [
+     "美联社（KSAT 转载）",
+     "Associated Press (via KSAT)",
+     "https://www.ksat.com/tech/2025/11/11/apple-pulls-two-gay-dating-apps-in-china-under-government-order/"
+    ],
+    [
+     "Engadget",
+     "Engadget",
+     "https://www.engadget.com/apps/apple-told-to-remove-lgbtq-dating-apps-by-china-130022336.html"
+    ]
+   ]
+  },
+  {
+   "id": "queer-film-week",
+   "date": "2026-10-29",
+   "role": "direct",
+   "who": "官方",
+   "type": "组织与活动",
+   "group": "整体",
+   "out": "关停或取消",
+   "zh": {
+    "t": "北京酷儿影展「爱酷电影周」开幕前一天取消",
+    "x": "影展原定 10 月 30 日开幕，主办方前一天宣布取消，没有公开说明原因。据《卫报》，此前几周警方多次打电话施压。北京市公安局没有回应。"
+   },
+   "en": {
+    "t": "Beijing queer film festival cancelled the day before opening",
+    "x": "Love Queer Film Week was due to open on October 30. The organisers announced its cancellation the day before and did not publicly give a reason. The Guardian reported that police had applied pressure through repeated phone calls in the preceding weeks. Beijing's public security bureau did not respond."
+   },
+   "s": [
+    [
+     "《独立报》（Newswav 转载）",
+     "The Independent (via Newswav)",
+     "https://newswav.com/article/beijing-queer-film-festival-cancelled-amid-intensifying-scrutiny-and-harass-A2610_MwfvRZ"
+    ],
+    [
+     "Gay Express（引述《卫报》）",
+     "Gay Express (citing The Guardian)",
+     "https://gayexpress.co.nz/2026/10/beijing-queer-film-festival-cancelled-following-alleged-police-harassment-in-china/"
+    ]
+   ]
+  }
+ ]
+}
