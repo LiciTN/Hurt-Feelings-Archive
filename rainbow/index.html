@@ -83,7 +83,7 @@ article h2{font:700 22px/1.35 var(--kai);margin:2px 0 4px}
 .tag{padding:2px 11px;min-height:32px;font-size:15.5px;margin-left:8px;vertical-align:5px}
 .tag::before{opacity:.62;border-radius:8px}
 .tag:hover::before{opacity:1}
-/* 上升的事：六种颜色都在 */
+/* 浮现的事：六种颜色都在 */
 .tag.up::before,.chips button.up::before{background:linear-gradient(to right,#f0787a,#f7ab62,#f3d650,#7fc08a,#78a5de,#ae88c9)}
 /* 年代分界，不算案例 */
 article.mark{color:var(--mut)}article.mark p{font-size:18px;margin-top:2px}
@@ -135,9 +135,9 @@ const ROLES = [
   {k:"failed",   n:"保护缺位",           c:"#7fc08a", p:"#e1f2e3", d:"不作为、迟延、申诉被驳回"},
   {k:"intervened",n:"已介入处理",        c:"#78a5de", p:"#e0ebf9", d:"抓人、立案、问责，如实记录"},
   {k:"none",     n:"未见官方角色",       c:"#ae88c9", p:"#efe5f5", d:"现有出处里没有提到"},
-  {k:"rise",     n:"上升",               c:"#e0a13c", p:"#fff", d:"公开露面、限制松动、获得支持的时刻"}
+  {k:"rise",     n:"浮现",               c:"#e0a13c", p:"#fff", d:"公开露面、限制松动、获得支持的时刻"}
 ];
-const STRANDS = ROLES.slice(0, 6);   // 彩虹只有六道，「上升」是六道都亮
+const STRANDS = ROLES.slice(0, 6);   // 彩虹只有六道，「浮现」是六道都亮
 
 const role = k => ROLES.find(r => r.k === k);
 
@@ -173,7 +173,7 @@ const EN_ROLES = {
   failed:["Failed to protect","Inaction, delay, or appeals turned down"],
   intervened:["Authorities stepped in","Arrests, cases opened or accountability, recorded as reported"],
   none:["No official role reported","Not mentioned in the sources we have"],
-  rise:["On the rise","Moments of visibility, support, or restrictions easing"]
+  rise:["Coming into view","Moments of visibility, support, or restrictions easing"]
 };
 const EN_V = {
   "官方":"Officials","机构":"Institutions","个人或群体":"Individuals or groups",
@@ -186,11 +186,11 @@ const UI = {
   zh:{doc:"褪色的彩虹 · Faded Rainbow", h1:"褪色的<br>彩虹", intro:"2008 年 2 月，北京同志中心成立，彩虹从最底下亮起来。往上走，一次次封禁、取消和处分，让它慢慢褪了色。",
     ph:"搜索事件、机构、地点……", search:"搜索", who:"谁做的", type:"类型", group:"群体", time:"时间", from:"从哪一年", to:"到哪一年", all:"全部", groupL:"针对的群体", out:"后果",
     role:"官方起了什么作用", sep:"、", colon:"：", num:n => `（${n}）`, total:n => `共 ${n} 条`, shown:(n, t) => `显示 ${n} / ${t} 条`, reset:"清除筛选", none:"没有符合条件的案例。",
-    mark:"习近平出任中共中央总书记。<br>从这里往上，彩虹开始褪色。", origin:"<b>2008.2.14</b>彩虹从这里开始", nav:"主题", btn:"EN", held:"出处因保护当事人未公开", help:'如果你正在难过，或有伤害自己的念头，请告诉一个你信任的人，或拨打全国统一心理援助热线 <a href="tel:12356">12356</a>。遇到紧急危险，请打 120 或 110。其他国家和地区的热线可在 <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> 查找。', fail:"数据没有加载出来，请刷新页面再试。", note:'<b>收什么。</b>从 2008 年 2 月北京同志中心成立算起，两种事都收：一种是公开露面、限制松动、获得支持的「上升」时刻；另一种是发生在中国大陆，因性倾向、性别认同、性别表达或相关内容而受到限制、惩罚、暴力或贬损的具体事件，每条附出处；出处印有普通当事人真名的，只注明，不放链接。<br><b>颜色的意思。</b>背景彩虹的浓淡跟着年代走：2012 年 11 月以前最鲜艳，之后逐年变灰，这是本站的画法，不是统计。标签上的六种颜色表示官方在事件中起的作用，只依据出处标注；「未见官方角色」是说现有出处没有提到，不等于没有。<br><b>隐私。</b>普通当事人一律匿名。<br><b>补充和纠错。</b>请在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处。数据公开在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>。'},
+    mark:"习近平出任中共中央总书记。<br>从这里往上，彩虹开始褪色。", origin:"<b>2008.2.14</b>彩虹从这里开始", nav:"主题", btn:"EN", held:"出处因保护当事人未公开", help:'如果你正在难过，或有伤害自己的念头，请告诉一个你信任的人，或拨打全国统一心理援助热线 <a href="tel:12356">12356</a>。遇到紧急危险，请打 120 或 110。其他国家和地区的热线可在 <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> 查找。', fail:"数据没有加载出来，请刷新页面再试。", note:'<b>收什么。</b>从 2008 年 2 月北京同志中心成立算起，两种事都收：一种是公开露面、限制松动、获得支持的「浮现」时刻；另一种是发生在中国大陆，因性倾向、性别认同、性别表达或相关内容而受到限制、惩罚、暴力或贬损的具体事件，每条附出处；出处印有普通当事人真名的，只注明，不放链接。<br><b>颜色的意思。</b>背景彩虹的浓淡跟着年代走：2012 年 11 月以前最鲜艳，之后逐年变灰，这是本站的画法，不是统计。标签上的六种颜色表示官方在事件中起的作用，只依据出处标注；「未见官方角色」是说现有出处没有提到，不等于没有。<br><b>隐私。</b>普通当事人一律匿名。<br><b>补充和纠错。</b>请在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处。数据公开在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>。'},
   en:{doc:"Faded Rainbow · 褪色的彩虹", h1:"Faded<br>Rainbow", intro:"In February 2008 the Beijing LGBT Center opened, and at the very bottom of this page a rainbow lights up. On the way up, ban by ban and cancellation by cancellation, it loses its colour.",
     ph:"Search cases…", search:"Search", who:"Who did it", type:"Type", group:"Group", time:"Time range", from:"From year", to:"To year", all:"all", groupL:"Group targeted", out:"Outcome",
     role:"What role officials played", sep:", ", colon:": ", num:n => ` (${n})`, total:n => `${n} cases`, shown:(n, t) => `Showing ${n} of ${t}`, reset:"Clear filters", none:"No cases match these filters.",
-    mark:"Xi Jinping becomes General Secretary of the Communist Party.<br>From here up, the rainbow begins to fade.", origin:"<b>14 February 2008</b>The rainbow starts here", nav:"Topics", btn:"中文", held:"Sources withheld to protect the person", help:'If you are struggling or thinking of hurting yourself, please tell someone you trust. In mainland China, call the national psychological support hotline on <a href="tel:12356">12356</a>, or 120 or 110 in an emergency. Elsewhere, find a helpline at <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a>.', fail:"The data did not load. Please refresh the page.", note:'<b>What is included.</b> Two kinds of event since the Beijing LGBT Center was founded in February 2008: moments “on the rise”, when people were visible, supported or less restricted; and specific events in mainland China in which people, groups or works were restricted, punished, attacked or disparaged because of sexual orientation, gender identity, gender expression or related content. Every case cites its sources, except where they print a private individual’s real name; those are marked but not linked.<br><b>What the colours mean.</b> The rainbow in the background follows the years: brightest up to November 2012, then greyer each year. That is an artistic choice, not a statistic. The six label colours show the role officials played, based only on the sources. “No official role reported” means the sources do not mention one, not that there was none.<br><b>Privacy.</b> Private individuals are not named.<br><b>Additions and corrections.</b> Open an Issue in the <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub repository</a> with a source. The data is public in <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>.'}
+    mark:"Xi Jinping becomes General Secretary of the Communist Party.<br>From here up, the rainbow begins to fade.", origin:"<b>14 February 2008</b>The rainbow starts here", nav:"Topics", btn:"中文", held:"Sources withheld to protect the person", help:'If you are struggling or thinking of hurting yourself, please tell someone you trust. In mainland China, call the national psychological support hotline on <a href="tel:12356">12356</a>, or 120 or 110 in an emergency. Elsewhere, find a helpline at <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a>.', fail:"The data did not load. Please refresh the page.", note:'<b>What is included.</b> Two kinds of event since the Beijing LGBT Center was founded in February 2008: moments of “coming into view”, when people were visible, supported or less restricted; and specific events in mainland China in which people, groups or works were restricted, punished, attacked or disparaged because of sexual orientation, gender identity, gender expression or related content. Every case cites its sources, except where they print a private individual’s real name; those are marked but not linked.<br><b>What the colours mean.</b> The rainbow in the background follows the years: brightest up to November 2012, then greyer each year. That is an artistic choice, not a statistic. The six label colours show the role officials played, based only on the sources. “No official role reported” means the sources do not mention one, not that there was none.<br><b>Privacy.</b> Private individuals are not named.<br><b>Additions and corrections.</b> Open an Issue in the <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub repository</a> with a source. The data is public in <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>.'}
 };
 
 {
