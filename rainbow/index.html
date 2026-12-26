@@ -31,6 +31,9 @@ h1{font:400 clamp(58px,8.4vw,104px)/1 "Zhi Mang Xing",var(--kai);filter:url(#cra
 .intro{font-size:20px;margin-top:14px}
 #rib{position:fixed;left:0;top:0;width:100%;z-index:0;pointer-events:none;will-change:transform,opacity}
 .note{position:relative;z-index:1}
+.held{font-size:14.5px;color:var(--mut)}
+.help{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:#f3f0f6;font-size:15px;line-height:1.7}
+.help a{color:inherit;font-weight:700}
 /* 底部彩虹最浓，给说明文字垫一层纸，免得被盖住 */
 .note::before{content:"";position:absolute;z-index:-1;top:-50px;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(to bottom,rgba(255,254,251,0),rgba(255,254,251,.93) 70px)}
 
@@ -158,18 +161,18 @@ const EN_V = {
   "官方":"Officials","机构":"Institutions","个人或群体":"Individuals or groups",
   "账号封禁":"Account bans","政策法规":"Policy","内容审查":"Censorship","医疗":"Medical","家庭":"Family","校园":"Campus","执法司法":"Police and courts","暴力与网暴":"Violence and online abuse",
   "整体":"Community as a whole","性别表达":"Gender expression","跨性别":"Transgender people","男同性恋":"Gay men",
-  "删除或下架":"Deleted or removed","人身伤害":"Physical harm","羁押或判刑":"Detention or sentence","道歉或赔偿":"Apology or compensation","处分或失业":"Discipline or job loss","无已知后果":"No known consequence","组织与活动":"Groups and events","女同性恋":"Lesbians","关停或取消":"Shut down or cancelled","改判或恢复":"Reversed or restored"
+  "删除或下架":"Deleted or removed","人身伤害":"Physical harm","羁押或判刑":"Detention or sentence","道歉或赔偿":"Apology or compensation","处分或失业":"Discipline or job loss","无已知后果":"No known consequence","组织与活动":"Groups and events","女同性恋":"Lesbians","关停或取消":"Shut down or cancelled","改判或恢复":"Reversed or restored","职场":"Workplace","自杀个案":"Suicide","死亡":"Death"
 };
 
 const UI = {
   zh:{doc:"褪色的彩虹 · Faded Rainbow", h1:"褪色的<br>彩虹", intro:"彩虹原本有颜色，在最底下还看得见。往上走，每一次封禁、取消和处分，都让它淡一点。",
     ph:"搜索事件、机构、地点……", search:"搜索", who:"谁做的", type:"类型", group:"群体", year:"年份", all:"全部", groupL:"针对的群体", out:"后果",
     role:"官方起了什么作用", sep:"、", colon:"：", num:n => `（${n}）`, total:n => `共 ${n} 条`, shown:(n, t) => `显示 ${n} / ${t} 条`, reset:"清除筛选", none:"没有符合条件的案例。",
-    nav:"主题", btn:"EN", fail:"数据没有加载出来，请刷新页面再试。", note:'<b>收什么。</b>发生在中国大陆，因性倾向、性别认同、性别表达或相关内容而受到限制、惩罚、暴力或贬损的具体事件，每条附出处。<br><b>颜色的意思。</b>六种颜色表示官方在事件中起的作用，只依据出处标注；「未见官方角色」是说现有出处没有提到，不等于没有。<br><b>隐私。</b>普通当事人一律匿名。<br><b>补充和纠错。</b>请在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处。数据公开在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>。'},
+    nav:"主题", btn:"EN", held:"出处因保护当事人未公开", help:'如果你正在难过，或有伤害自己的念头，请告诉一个你信任的人，或拨打全国统一心理援助热线 <a href="tel:12356">12356</a>。遇到紧急危险，请打 120 或 110。其他国家和地区的热线可在 <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> 查找。', fail:"数据没有加载出来，请刷新页面再试。", note:'<b>收什么。</b>发生在中国大陆，因性倾向、性别认同、性别表达或相关内容而受到限制、惩罚、暴力或贬损的具体事件，每条附出处；出处印有普通当事人真名的，只注明，不放链接。<br><b>颜色的意思。</b>六种颜色表示官方在事件中起的作用，只依据出处标注；「未见官方角色」是说现有出处没有提到，不等于没有。<br><b>隐私。</b>普通当事人一律匿名。<br><b>补充和纠错。</b>请在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub 仓库</a>提交 Issue，附上出处。数据公开在 <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>。'},
   en:{doc:"Faded Rainbow · 褪色的彩虹", h1:"Faded<br>Rainbow", intro:"The rainbow had its colours once; you can still see them at the very bottom. On the way up, each ban, cancellation and punishment leaves it a little paler.",
     ph:"Search cases…", search:"Search", who:"Who did it", type:"Type", group:"Group", year:"Year", all:"all", groupL:"Group targeted", out:"Outcome",
     role:"What role officials played", sep:", ", colon:": ", num:n => ` (${n})`, total:n => `${n} cases`, shown:(n, t) => `Showing ${n} of ${t}`, reset:"Clear filters", none:"No cases match these filters.",
-    nav:"Topics", btn:"中文", fail:"The data did not load. Please refresh the page.", note:'<b>What is included.</b> Specific events in mainland China in which people, groups or works were restricted, punished, attacked or disparaged because of sexual orientation, gender identity, gender expression or related content. Every case cites its sources.<br><b>What the colours mean.</b> The six colours show the role officials played, based only on the sources. “No official role reported” means the sources do not mention one, not that there was none.<br><b>Privacy.</b> Private individuals are not named.<br><b>Additions and corrections.</b> Open an Issue in the <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub repository</a> with a source. The data is public in <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>.'}
+    nav:"Topics", btn:"中文", held:"Sources withheld to protect the person", help:'If you are struggling or thinking of hurting yourself, please tell someone you trust. In mainland China, call the national psychological support hotline on <a href="tel:12356">12356</a>, or 120 or 110 in an emergency. Elsewhere, find a helpline at <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a>.', fail:"The data did not load. Please refresh the page.", note:'<b>What is included.</b> Specific events in mainland China in which people, groups or works were restricted, punished, attacked or disparaged because of sexual orientation, gender identity, gender expression or related content. Every case cites its sources, except where they print a private individual’s real name; those are marked but not linked.<br><b>What the colours mean.</b> The six colours show the role officials played, based only on the sources. “No official role reported” means the sources do not mention one, not that there was none.<br><b>Privacy.</b> Private individuals are not named.<br><b>Additions and corrections.</b> Open an Issue in the <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/issues" target="_blank" rel="noopener">GitHub repository</a> with a source. The data is public in <a href="https://github.com/LiciTN/Hurt-Feelings-Archive/blob/main/data/lgbtq.json" target="_blank" rel="noopener">data/lgbtq.json</a>.'}
 };
 
 {
@@ -181,7 +184,8 @@ let lang = (() => { try { return localStorage.getItem("hfa-lang") === "en" ? "en
 const L = () => UI[lang], en = () => lang === "en";
 const V = v => en() ? EN_V[v] || v : v, rn = o => en() ? EN_ROLES[o.k][0] : o.n, rd = o => en() ? EN_ROLES[o.k][1] : o.d;
 const T = (c, k) => c[lang][k];
-const srcLinks = c => c.s.map(([z, e, u]) => `<a href="${u}" target="_blank" rel="noopener">${en() ? e : z}</a>`).join("");
+// 出处印有当事人真名时不放链接，只说明原因
+const srcLinks = c => !c.s.length ? `<span class="held">${L().held}</span>` : c.s.map(([z, e, u]) => `<a href="${u}" target="_blank" rel="noopener">${en() ? e : z}</a>`).join("");
 function chrome(){
   const u = L(); document.documentElement.lang = en() ? "en" : "zh-Hans"; document.title = u.doc;
   $("h1").innerHTML = u.h1; $("intro").textContent = u.intro; $("note").innerHTML = u.note; $("lang").textContent = u.btn; $("reset").textContent = u.reset;
@@ -214,7 +218,7 @@ function render(){
   $("count").textContent = any ? u.shown(cs.length, CASES.length) : u.total(CASES.length);
   $("reset").hidden = !any;
   $("list").innerHTML = cs.map(c => { const o = role(c.role);
-    return `<article><time>${c.date.slice(0, 7).replace("-", ".")}</time><button class="tag" type="button" data-f="role" data-v="${o.k}" title="${rd(o)}" style="--c:${o.c}">${rn(o)}</button><h2>${T(c, "t")}</h2><p>${T(c, "x")}</p><dl><dt>${u.who}</dt><dd>${link("who", c.who)}</dd><dt>${u.type}</dt><dd>${link("type", c.type)}</dd><dt>${u.groupL}</dt><dd>${link("group", c.group)}</dd><dt>${u.out}</dt><dd>${split(c.out).map(V).join(u.sep)}</dd></dl><div class="src">${srcLinks(c)}</div></article>`; }).join("")
+    return `<article><time>${c.date.slice(0, 7).replace("-", ".")}</time><button class="tag" type="button" data-f="role" data-v="${o.k}" title="${rd(o)}" style="--c:${o.c}">${rn(o)}</button><h2>${T(c, "t")}</h2><p>${T(c, "x")}</p><dl><dt>${u.who}</dt><dd>${link("who", c.who)}</dd><dt>${u.type}</dt><dd>${link("type", c.type)}</dd><dt>${u.groupL}</dt><dd>${link("group", c.group)}</dd><dt>${u.out}</dt><dd>${split(c.out).map(V).join(u.sep)}</dd></dl><div class="src">${srcLinks(c)}</div>${c.help ? `<p class="help">${u.help}</p>` : ""}</article>`; }).join("")
     || `<p class="empty">${u.none}</p>`;
   paint();
 }

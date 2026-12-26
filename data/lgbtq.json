@@ -744,6 +744,49 @@
      "https://gayexpress.co.nz/2026/10/beijing-queer-film-festival-cancelled-following-alleged-police-harassment-in-china/"
     ]
    ]
+  },
+  {
+   "id": "china-southern",
+   "date": "2019-10",
+   "role": "failed",
+   "who": "机构、官方",
+   "type": "职场",
+   "group": "男同性恋",
+   "out": "处分或失业",
+   "zh": {
+    "t": "南航空少因同性亲吻视频被停飞、不再续约",
+    "x": "一名空少与男同事亲吻的监控视频流传后，他被停飞约半年，只领基本工资；据他说，2020 年 4 月被告知合同到期不再续签。深圳劳动仲裁认定停飞不是处罚，而是合理的工作安排，南航也这样主张。他随后起诉；据性少数组织同语披露，法院 2022 年 3 月驳回了起诉。"
+   },
+   "en": {
+    "t": "China Southern grounds flight attendant over same-sex kiss video, then lets contract lapse",
+    "x": "After surveillance footage of him kissing a male colleague spread online, a flight attendant was grounded for about six months on basic pay. He says he was told in April 2020 that his expiring contract would not be renewed. Labour arbitrators in Shenzhen found the grounding was a reasonable work arrangement, not a penalty, as the airline had argued. He then sued; according to the LGBTQ group Tongyu, the court dismissed the case in March 2022."
+   },
+   "s": [
+    [
+     "澎湃新闻",
+     "The Paper (in Chinese)",
+     "https://www.thepaper.cn/newsDetail_forward_9819629"
+    ]
+   ]
+  },
+  {
+   "id": "photographer-2021",
+   "date": "2021-12",
+   "role": "none",
+   "who": "个人或群体",
+   "type": "自杀个案、校园",
+   "group": "性别表达",
+   "out": "死亡",
+   "help": true,
+   "zh": {
+    "t": "摄影师「鹿道森」离世",
+    "x": "一名 26 岁摄影师离世，警方排除他杀。据报道，他生前公开发文，自述小时候因看起来像女孩，在学校被叫「娘娘腔」，遭到排挤和威胁；他也提到留守经历和家庭矛盾。"
+   },
+   "en": {
+    "t": "Death of the photographer known as Lu Daosen",
+    "x": "A 26-year-old photographer died; police ruled out foul play. According to news reports, he had written publicly that as a child he was called a “sissy” at school for seeming like a girl, and was shut out and threatened. He also wrote of being left behind by parents working away from home, and of conflict in his family."
+   },
+   "s": []
   }
  ]
 }
