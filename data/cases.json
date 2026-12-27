@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "schema_version": 1
   },
   "cases": [
@@ -560,10 +560,31 @@
           "date": "2026-12-19",
           "role": "report",
           "format": "article"
+        },
+        {
+          "publisher": "The Standard（星岛）",
+          "title": "Major Chinese brands quietly pull Eileen Gu ads amid mounting backlash over New York killing remarks",
+          "url": "https://www.thestandard.com.hk/china/article/352359/Major-Chinese-brands-quietly-pull-Eileen-Gu-ads-amid-mounting-backlash-over-New-York-killing-remarks",
+          "date": "2026-12-26",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "SnowBrains",
+          "title": "Chinese Brand Swaps Out Eileen Gu Ads as Boycott Grows Over Her Response to NYC Chef's Death",
+          "url": "https://snowbrains.com/eileen-gu-boycott-china-bosideng/",
+          "date": "2026-12-26",
+          "role": "report",
+          "format": "article"
         }
       ],
       "added": "2026-12-26",
-      "review_note": "【有疑点】①是否属于收录范围存疑：网民指责的是她对华人遇害「表态迟、态度差」，未见把她定性为冒犯中国或中国人、辱华、伤害中国人民感情的说法，也未见官方或官媒表态；②她代表中国参赛，是否算「中国大陆以外的公众人物」需判断（报道只称其生于旧金山，未说明国籍）；③目前品牌只是撤下宣传物料，未解约，安踏称「缺货」，outcome 记 removed/boycott 请复核；④date 拿不准：据腾讯新闻，约 12 月 7 日起网民到其账号留言，12 月 8–11 日涌入品牌评论区，12 月 11 日波司登撤物料，故只写到月；⑤未打开她本人 12 月 8 日声明及 Instagram 回应原帖（trigger 缺失），观察者网报道打开为空页未采用；⑥topic_tags 无合适标签，建议新增议题（如「海外华人 / 华裔受害事件」）；⑦与审核中的 2026-12-azealia-banks（梁杰财言论）同属一事件链。wording「换人」取自腾讯新闻转述的网民留言。另据 IBTimes 澳洲版 12 月 19 日报道（已补入出处）。〔2026-12-26 用户批准〕"
+      "review_note": "【有疑点】①是否属于收录范围存疑：网民指责的是她对华人遇害「表态迟、态度差」，未见把她定性为冒犯中国或中国人、辱华、伤害中国人民感情的说法，也未见官方或官媒表态；②她代表中国参赛，是否算「中国大陆以外的公众人物」需判断（报道只称其生于旧金山，未说明国籍）；③目前品牌只是撤下宣传物料，未解约，安踏称「缺货」，outcome 记 removed/boycott 请复核；④date 拿不准：据腾讯新闻，约 12 月 7 日起网民到其账号留言，12 月 8–11 日涌入品牌评论区，12 月 11 日波司登撤物料，故只写到月；⑤未打开她本人 12 月 8 日声明及 Instagram 回应原帖（trigger 缺失），观察者网报道打开为空页未采用；⑥topic_tags 无合适标签，建议新增议题（如「海外华人 / 华裔受害事件」）；⑦与审核中的 2026-12-azealia-banks（梁杰财言论）同属一事件链。wording「换人」取自腾讯新闻转述的网民留言。另据 IBTimes 澳洲版 12 月 19 日报道（已补入出处）。〔2026-12-26 用户批准〕",
+      "updated": "2026-12-27",
+      "update_note": {
+        "zh": "据《星岛》英文版 The Standard 12 月 26 日报道，上海南京东路地铁站的波司登广告已把她的海报换成郭晶晶，蒙牛也撤下了相关产品宣传；波司登称已知悉情况、会把反馈转给相关部门。截至该日各品牌均未正式宣布与她解约。",
+        "en": "According to The Standard on Dec 26, Bosideng ads at Shanghai's East Nanjing Road metro station replaced her posters with ones of Guo Jingjing, and Mengniu also took down related product campaigns; Bosideng said it was aware of the situation and would pass the feedback to relevant departments. As of that day no brand had formally announced ending its deal with her."
+      }
     },
     {
       "id": "2026-12-jk-rowling",
@@ -11428,6 +11449,461 @@
       ],
       "added": "2026-12-26",
       "review_note": "【有疑点】历史回填。只有合众国际社一家可信媒体报道到指称：报道称刘大年在全国人大常委会会议上的发言经新华社报道，并说明这不是中国政府的正式表态；新华社称与会委员对日本「歪曲历史」表示愤慨。中国社科网2025年文章称刘大年的批判在1989年2月20日，date 据此取2月20日，UPI 报道日为2月21日。wording 是 UPI 引述刘大年话的英译，未找到新华社、人民日报中文原文。线索所说中国外交部当时的反应，只在一份日本修正主义团体的英文小册子（sdh-fact.com）中见到转述（「日本军国主义发动了侵略战争……」），不属可信来源，未列入，也未在外交部或人民日报找到原文。竹下登国会答辩的具体日期（2月14日至18日之间）和日文原话没有核实。据维基百科引用，《纽约时报》1989年3月7日报道竹下登改口承认侵略，但该页面未能打开，未列入。没有找到原始答辩视频或会议录。需要查人民日报1989年2月下旬的版面和外交部发言人记录后再决定。\n〔2026-12-22 复查〕找到：①国会会议录原件（国立国会图书馆 API，会议录检索页面需 JS，标题按会议录字段著录）核实了被指称言行：竹下登1989-02-14众议院全体会议称「さきの大戦が侵略戦争であったかどうか。この問題は、いつも申し上げますように、後世の史家がこれを評価すべき問題であると考えます」，1989-02-18众议院预算委员会答复日共不破哲三质询时称「これを総括して侵略戦争だ、こういうことはやはり私は、これは後世の史家そのものが評価すべき問題であろう」，trigger 已据此改写并列入两处原件；②日方回应：1989-02-27众议院预算委员会竹下称答辩「舌足らず」、对「他の国々で批判的な反応を招く」表示遗憾、「侵略的事実を否定することはできない」，03-03（明确提到「アジアの国々等で批判的反応を招く」）、03-06参议院预算委员会重申，已补入 consequences 与 response 出处（《纽约时报》1989-03-07 报道应即指此改口，但 nytimes.com 仍无法打开，未列入）；③张海鹏文（中华文史网，原载《抗日战争研究》2000年第1期）称刘大年1989年2月20日在七届全国人大常委会第六次会议上就此发言，与中国社科网一致，date 维持02-20；但 UPI 称新华社转述的是「Tuesday」的发言，1989-02-21 为星期二，日期仍有一天出入；④再次打开 UPI 原文，确认 wording 是 UPI 引号内原话，另有引语「Nobody could ever change the nature of the Japanese military's aggression against China.」。仍缺：新华社/人民日报中文原文（据检索摘要和学习强国转载，发言题为《日本当局为什么在侵华战争性质问题上倒退？》且次日《人民日报》全文刊发，但未打开任何能证实人民日报刊发的页面，未写入 accusers）；外交部发言人当时表态（检索摘要称德文《China aktuell》1989年4月号提到外交部发言人回应，但该 PDF 被反爬拦截未能打开，未采用）；仍只有 UPI 一家可信媒体报道指称。暂不建议批准或驳回：被指称言行、日期、日方回应已由一手会议录坐实，属收录范围的可能性较大（官媒报道人大常委会委员公开谴责、日方首相被迫在国会更正）；但指称方原文与第二家独立可信出处仍缺，需补到人民日报1989-02-21版面或外交部记录后可建议批准。另：竹下登更正并对引起批评表示遗憾，outcome_tags 是否仍取 none 请审核人判断（该更正非正式道歉，暂未改）。〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "2026-04-lemaire-braid-scissors",
+      "date": "2026-04-25",
+      "target": {
+        "zh": "LEMAIRE「Objets Senteur」香氛器物宣传照",
+        "en": "LEMAIRE 'Objets Senteur' fragrance-object campaign photos"
+      },
+      "target_type": "ad",
+      "region": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "trigger": {
+        "zh": "宣传照中长辫造型的编织香氛器物「Tresse」与剪刀同框，被网民指称影射清末剪辫",
+        "en": "Campaign images showed the braid-shaped woven diffuser 'Tresse' beside scissors, which netizens said alluded to late-Qing queue cutting"
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国大陆网民",
+            "en": "Mainland Chinese netizens"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "挑衅中国文化",
+      "consequences": {
+        "zh": "品牌一度关闭全部帖子评论，4月26日在官方微博/微信公众号发声明道歉，并从Instagram、小红书等平台撤下相关内容",
+        "en": "The brand disabled comments, issued an apology on its official Weibo/WeChat on April 26, and removed the campaign content from Instagram, Xiaohongshu and other platforms"
+      },
+      "topic_tags": [
+        "history",
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "apology",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "星岛头条",
+          "title": "宣传照玩「长辫剪刀」 法国名牌LEMAIRE被轰辱华致歉",
+          "url": "https://www.stheadline.com/zh-hans/realtime-china/3566128/宣传照玩长辫剪刀-法国名牌LEMAIRE被轰辱华致歉",
+          "date": "2026-04-26",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "法国名牌Lemaire广告玩“长辫剪刀”被指辱华　遭网民围攻后道歉",
+          "url": "https://global.hk01.com/即时中国/60344054/法国名牌lemaire广告玩-长辫剪刀-被指辱华-遭网民围攻后道歉",
+          "date": "2026-04-26",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Chinese netizens find French fashion brand Lemaire's Qing Dynasty-style braid campaign offensive, apology lacks sincerity",
+          "url": "https://www.globaltimes.cn/page/202604/1359828.shtml",
+          "date": "2026-04-26",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Shanghai Daily (City News Service)",
+          "title": "French Fashion Brand Lemaire Apologizes for Controversial Campaign Accused of Insulting China",
+          "url": "https://www.citynewsservice.cn/articles/shanghaidaily/news/french-fashion-brand-lemaire-apologizes-for-controversial-campaign-accused-of-insulting-china-3n70z7ym",
+          "date": "2026-04-27",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Inside Retail Asia",
+          "title": "Lemaire apologises after olfactory campaign sparks controversy in China",
+          "url": "https://insideretail.asia/2026/04/30/lemaire-apologises-after-olfactory-campaign-sparks-controversy-in-china/",
+          "date": "2026-04-30",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-27",
+      "review_note": "历史回填。日期取上海日报所称争议起始日 4/25，道歉与最早报道在 4/26。wording 节录自香港01 所引网民原话「对品牌挑衅中国文化感觉到很愤怒」。环球时报只报道网民批评，未自行定性，故 accuser_tier 为 online。品牌微博/微信道歉原帖未打开，道歉与撤图据上海日报、Inside Retail 报道；未找到宣传照原帖。"
+    },
+    {
+      "id": "2026-04-devil-wears-prada-2-asian-assistant",
+      "date": "2026-04-20",
+      "target": {
+        "zh": "《穿普拉达的女王2》",
+        "en": "The Devil Wears Prada 2"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "片中华裔助理角色的名字与书呆子式形象，被网民指称近似歧视性称呼「Ching Chong」并强化亚裔刻板印象",
+        "en": "An Asian assistant character's name and nerdy portrayal were said by netizens to echo the slur 'Ching Chong' and reinforce Asian stereotypes"
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国大陆网民",
+            "en": "Mainland Chinese netizens"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "赤裸裸就是歧视",
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "香港01",
+          "title": "穿PRADA的恶魔2｜亚裔助理名字、书呆子形象辱华？网民扬言抵制",
+          "url": "https://global.hk01.com/大国小事/60341952/穿prada的恶魔2-亚裔助理名字-书呆子形象辱华-网民扬言抵制",
+          "date": "2026-04-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Star（转载 South China Morning Post）",
+          "title": "The Devil Wears Prada 2 criticised for offending China with nerdy 'Chin Chou' character",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/23/the-devil-wears-prada-2-criticised-for-offending-china-with-nerdy-chin-chou-character",
+          "date": "2026-04-23",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-27",
+      "review_note": "历史回填。SCMP 原文 403 未能打开，用 The Star 转载版（作者 Fran Lu）。角色名各报道写法不一（Jin Chao / Chin Chou）。截至报道时片方与演员未回应；boycott 仅为网民呼吁抵制，影片 4 月 30 日照常在内地上映。未找到预告或正片原始片段，缺原始言行出处；无官方或官媒指称。wording 据香港01 转述的网民评论。"
+    },
+    {
+      "id": "2026-02-dean-huijsen-repost",
+      "date": "2026-02-22",
+      "target": {
+        "zh": "迪恩·豪森（Dean Huijsen，皇家马德里后卫，西班牙国脚）",
+        "en": "Dean Huijsen (Real Madrid defender, Spain international)"
+      },
+      "target_type": "sport",
+      "region": {
+        "zh": "西班牙",
+        "en": "Spain"
+      },
+      "trigger": {
+        "zh": "在个人 Instagram 转发一组图文，截图评论含「Even Chinese call him Chinese」及嘲讽亚洲人眼型的语句，随后删帖",
+        "en": "Reposted a multi-image Instagram post whose screenshotted comments included \"Even Chinese call him Chinese\" and a line mocking Asian eye shapes; he later deleted it"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "Huijsen's racist repost",
+      "consequences": {
+        "zh": "2月22日晚皇马官方微博以豪森名义致歉，称「纯属无心之过」；网民批评道歉只发在中文平台、看不到诚意",
+        "en": "On the night of 22 February Real Madrid's official Weibo posted an apology in Huijsen's name calling it \"purely unintentional\"; netizens criticised it as Weibo-only and insincere"
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "Global Times",
+          "title": "Chinese fans express discontent with Real Madrid's Weibo-only 'apology' for Huijsen's racist repost",
+          "url": "https://www.globaltimes.cn/page/202602/1355594.shtml",
+          "date": "2026-02-23",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "紫牛新闻（扬子晚报）",
+          "title": "皇马球员涉辱华言论 俱乐部仅中文平台致歉引舆论热议",
+          "url": "https://www.yzwb.net/news/ty/202602/t20260223_324818.html",
+          "date": "2026-02-23",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "皇马中坚胡积臣转发辱华帖文　微博致歉被批“内地限定”没诚意",
+          "url": "https://global.hk01.com/大国小事/60324354/皇马中坚胡积臣转发辱华帖文-微博致歉被批“内地限定”没诚意",
+          "date": "2026-02-23",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "世界日報",
+          "title": "歐洲足球明星豪森「辱華」皇馬道歉 中國網友不買帳",
+          "url": "https://www.worldjournal.com/wj/story/121339/9339283",
+          "date": "2026-02-23",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Football España",
+          "title": "Real Madrid apologise to Chinese fans on behalf of defender after sharing racist memes",
+          "url": "https://www.football-espana.net/2026/02/24/real-madrid-apologise-to-chinese-fans-on-behalf-of-defender-after-sharing-racist-memes",
+          "date": "2026-02-24",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-27",
+      "review_note": "历史回填。据紫牛新闻，转发在 2 月 21 日晚，网民批评集中在 2 月 22 日，date 记 2 月 22 日。原帖已删；皇马微博道歉原帖未打开，内容据环球时报、紫牛、香港01、Football España 转述。"
+    },
+    {
+      "id": "2026-01-detective-conan-my-hero-academia-collab",
+      "date": "2026-01-31",
+      "target": {
+        "zh": "《名侦探柯南》与《我的英雄学院》周年联动",
+        "en": "Detective Conan anniversary crossover with My Hero Academia"
+      },
+      "target_type": "tv",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "为纪念柯南动画 30 周年与《我的英雄学院》动画 10 周年，两位作者互绘对方角色推出联动；后者曾因反派名「志贺丸太」被指影射 731 部队",
+        "en": "To mark Conan's 30th and My Hero Academia's 10th anime anniversaries, the two authors drew each other's characters in a crossover; MHA had earlier been accused of alluding to Unit 731 with a villain named \"Maruta Shiga\""
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国军网",
+            "en": "China Military Online"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "依然阴魂不散",
+      "consequences": {
+        "zh": "1月31日中国大陆版权代理上海新创华发声明称联动「无任何立场上的含义」；北京 IJOY、沈阳 SSCA、西安 ACC 等多地漫展禁止柯南相关 cosplay、展示及售卖",
+        "en": "On 31 January the mainland licensing agent said the tie-up \"carries no stance or implication\"; comic cons including IJOY (Beijing), SSCA (Shenyang) and ACC (Xi'an) banned Conan cosplay, displays and merchandise sales"
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "中国日报网（来源：中国军网）",
+          "title": "他们的勾当——警惕日本军国主义在文体领域的渗透",
+          "url": "https://cn.chinadaily.com.cn/a/202602/08/WS698850c9a310942cc499ecd7.html",
+          "date": "2026-02-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "《名侦探柯南》联乘《我的英雄学院》陷辱华争议：不尊重中国观众",
+          "url": "https://global.hk01.com/大国小事/60318168/名侦探柯南-联乘-我的英雄学院-陷辱华争议-不尊重中国观众",
+          "date": "2026-02-01",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Detective Conan's China agent responds to backlash over collaboration with boycotted Japanese manga",
+          "url": "https://www.globaltimes.cn/page/202602/1354600.shtml",
+          "date": "2026-02-01",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "光明网（转载中国新闻周刊）",
+          "title": "《名侦探柯南》与辱华漫画联动，紧急声明：无任何立场上的含义",
+          "url": "https://m.gmw.cn/2026-02/01/content_1304327543.htm",
+          "date": "2026-02-01",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Comic-con organizers across regions ban 'Detective Conan' cosplay over tie-up with boycotted Japanese manga",
+          "url": "https://www.globaltimes.cn/page/202602/1355032.shtml",
+          "date": "2026-02-08",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "紫牛新闻（扬子晚报）",
+          "title": "因联名争议柯南IP遭漫展行业抵制，深耕中国市场三十年《名侦探柯南》不该犯下如此错误",
+          "url": "https://www.yzwb.net/news/wy/202602/t20260206_319446.html",
+          "date": "2026-02-06",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "The Star (Kyodo)",
+          "title": "'No more investigations here' Japanese anime Detective Conan cosplays banned at China events",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/02/08/039no-more-investigations-here039-japanese-anime-detective-conan-cosplays-banned-at-china-events",
+          "date": "2026-02-08",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-27",
+      "review_note": "历史回填。日期取网民批评与版权代理声明的 1 月 31 日。wording 取自中国军网原句「日本军国主义在文体领域，依然阴魂不散」（该句同时指宝可梦事件）。柯南官方微博声明原件与漫展公告原件未打开，据环球时报、紫牛、共同社转述。与已收录的 2026-09-wego-my-hero-academia-collab 相关。"
+    },
+    {
+      "id": "2026-01-pokemon-card-yasukuni-event",
+      "date": "2026-01-30",
+      "target": {
+        "zh": "宝可梦集换式卡牌游戏靖国神社活动（宝可梦公司）",
+        "en": "Pokémon Trading Card Game event at Yasukuni Shrine (The Pokémon Company)"
+      },
+      "target_type": "game",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "宝可梦卡牌官方训练家网站刊登一场定于 1 月 31 日在靖国神社举办的卡牌体验活动（由持官方认证的个人申请、经网站审核上架）",
+        "en": "The official Pokémon Card Game Trainers website listed a card-play event set for 31 January at Yasukuni Shrine, submitted by a certified individual and approved for posting"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《人民日报》",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "CGTN",
+            "en": "CGTN"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "will ultimately be abandoned by the market",
+      "consequences": {
+        "zh": "1月30日宝可梦公司以中日双语致歉，称活动「本就不应举办」，删除信息并取消活动；西安 ACC 漫展将宝可梦列入禁止 cosplay 的作品之列；据南都报道，优衣库、李宁的宝可梦联名商品已下架（品牌未说明原因）",
+        "en": "On 30 January The Pokémon Company apologised in Japanese and Chinese, saying the event \"should not have been held to begin with\", and removed the listing and cancelled it; the ACC comic con in Xi'an listed Pokémon among works whose cosplay was banned; per Nandu, Uniqlo and Li-Ning Pokémon collaboration products were taken off sale (the brands gave no reason)"
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "apology",
+        "cancelled",
+        "ban",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "Global Times",
+          "title": "Pokémon apologizes after Yasukuni Shrine listing incident triggers public outcry, vows to prevent recurrence",
+          "url": "https://www.globaltimes.cn/page/202601/1354529.shtml",
+          "date": "2026-01-30",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "CGTN",
+          "title": "Pokémon card game event linked to Yasukuni Shrine sparks backlash",
+          "url": "https://news.cgtn.com/news/2026-01-30/Pok-mon-card-game-event-linked-to-Yasukuni-Shrine-sparks-backlash-1Km8AykSIdq/share_amp.html",
+          "date": "2026-01-30",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "澎湃新闻（环球时报客户端）",
+          "title": "运营网站出现以靖国神社为举办地的活动信息，宝可梦公开致歉",
+          "url": "https://www.thepaper.cn/newsDetail_forward_32500584",
+          "date": "2026-01-30",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "DoNews（引南都·湾财社）",
+          "title": "宝可梦致歉，联名商品遭多家品牌下架",
+          "url": "https://www.donews.com/news/detail/1/6410964.html",
+          "date": "2026-02-03",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Comic-con organizers across regions ban 'Detective Conan' cosplay over tie-up with boycotted Japanese manga",
+          "url": "https://www.globaltimes.cn/page/202602/1355032.shtml",
+          "date": "2026-02-08",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Associated Press（经 Yahoo News）",
+          "title": "Pokemon card event at controversial shrine to Japanese war dead canceled after China protests",
+          "url": "https://www.yahoo.com/news/articles/pokemon-card-event-controversial-shrine-064309146.html",
+          "date": "2026-01-31",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Tokyo Weekender",
+          "title": "Pokemon Cancels Card Event at Controversial Yasukuni Shrine After Backlash",
+          "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/pokemon-cancels-event-at-controversial-shrine/",
+          "date": "2026-02-02",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-27",
+      "review_note": "历史回填。未找到《人民日报》微博中文原帖，wording 据美联社英译（称冒犯中国人的品牌「will ultimately be abandoned by the market」），宜补中文原文后改为照录。宝可梦官方道歉公告原页未打开，据澎湃、美联社转述。优衣库、李宁下架只有南都一个来源，归因偏弱。"
     }
   ]
 }
