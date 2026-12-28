@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "schema_version": 1
   },
   "cases": [
@@ -11904,6 +11904,89 @@
       ],
       "added": "2026-12-27",
       "review_note": "历史回填。未找到《人民日报》微博中文原帖，wording 据美联社英译（称冒犯中国人的品牌「will ultimately be abandoned by the market」），宜补中文原文后改为照录。宝可梦官方道歉公告原页未打开，据澎湃、美联社转述。优衣库、李宁下架只有南都一个来源，归因偏弱。"
+    },
+    {
+      "id": "1999-04-shintaro-ishihara",
+      "date": "1999-04-18",
+      "target": {
+        "zh": "石原慎太郎（新当选东京都知事）",
+        "en": "Shintaro Ishihara (newly elected Governor of Tokyo)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "1999 年 4 月当选东京都知事后，12 日接受日本媒体采访时攻击中国政府、称西藏遭「兼并」并就台湾问题发言；竞选期间称日本发动的战争「从白人的殖民统治中拯救了亚洲各国」，并以「支那」称呼中国。",
+        "en": "After winning the Tokyo governorship in April 1999, he attacked the Chinese government in Japanese media interviews on April 12, described Tibet as \"annexed\" and spoke on the Taiwan question; during the campaign he said Japan's war had \"saved Asian countries from white colonial rule\" and referred to China as \"Shina\"."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人孙玉玺",
+            "en": "MFA spokesperson Sun Yuxi"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《人民日报》（古平署名评论）",
+            "en": "People's Daily (commentary signed Gu Ping)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "肆无忌惮地发表伤害中国人民感情",
+      "topic_tags": [
+        "history",
+        "taiwan",
+        "tibet",
+        "regime"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社电",
+          "title": "外交部发言人发表评论　中国对石原慎太郎言论表示愤慨",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/04/1999-04-19.htm#1205689",
+          "date": "1999-04-19",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 3 版",
+          "title": "不得人心的狂言",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/04/1999-04-18.htm#1205649",
+          "date": "1999-04-18",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），本报东京电",
+          "title": "就中方批判石原错误言论做出反应　日政府表示对华政策不变",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/04/1999-04-20.htm#1205671",
+          "date": "1999-04-20",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "The Christian Science Monitor",
+          "title": "Tokyo dynamo may rock Japan",
+          "url": "https://www.csmonitor.com/1999/0412/p6s1.html",
+          "date": "1999-04-12",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-28",
+      "review_note": "历史回填。指称原文：《人民日报》1999 年 4 月 19 日第 4 版载新华社北京 4 月 18 日电，外交部发言人孙玉玺答记者问称「我们对石原慎太郎肆无忌惮地发表伤害中国人民感情和有损中日关系的言论感到愤慨」，称其「公然散布美化侵略历史和极其荒谬的反华论调」；同日（4 月 18 日）《人民日报》第 3 版古平评论《不得人心的狂言》点名批评其 12 日言论，并称若其以都知事身份搞「一中一台」「将严重伤害十二亿五千万中国人民的感情」。date 取外交部表态与评论同日的 4 月 18 日。缺口：未找到石原 4 月 12 日采访原文或日本媒体原始报道，trigger 中 12 日言论内容据《人民日报》评论转述；「支那」称呼据 CSM 1999-04-12 报道及《人民日报》4 月 20 日所载日本官房长官野中广务记者会（野中承认石原竞选时使用了「支那」）。未找到外交部记者会实录原件。人民日报镜像页经 curl 下载、GB18030 解码核读。无惩罚性后果。与回填清单中 1999-11 访台、2000-05「中国的希特勒」言论不是同一事件。"
     }
   ]
 }
