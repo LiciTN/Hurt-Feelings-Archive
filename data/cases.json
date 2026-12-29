@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "schema_version": 1
   },
   "cases": [
@@ -11987,6 +11987,307 @@
       ],
       "added": "2026-12-28",
       "review_note": "历史回填。指称原文：《人民日报》1999 年 4 月 19 日第 4 版载新华社北京 4 月 18 日电，外交部发言人孙玉玺答记者问称「我们对石原慎太郎肆无忌惮地发表伤害中国人民感情和有损中日关系的言论感到愤慨」，称其「公然散布美化侵略历史和极其荒谬的反华论调」；同日（4 月 18 日）《人民日报》第 3 版古平评论《不得人心的狂言》点名批评其 12 日言论，并称若其以都知事身份搞「一中一台」「将严重伤害十二亿五千万中国人民的感情」。date 取外交部表态与评论同日的 4 月 18 日。缺口：未找到石原 4 月 12 日采访原文或日本媒体原始报道，trigger 中 12 日言论内容据《人民日报》评论转述；「支那」称呼据 CSM 1999-04-12 报道及《人民日报》4 月 20 日所载日本官房长官野中广务记者会（野中承认石原竞选时使用了「支那」）。未找到外交部记者会实录原件。人民日报镜像页经 curl 下载、GB18030 解码核读。无惩罚性后果。与回填清单中 1999-11 访台、2000-05「中国的希特勒」言论不是同一事件。"
+    },
+    {
+      "id": "2025-12-shigeru-iwasaki",
+      "date": "2025-12-15",
+      "target": {
+        "zh": "岩崎茂（日本自卫队前统合幕僚长，台湾行政院政务顾问）",
+        "en": "Shigeru Iwasaki (former Chief of Staff, Joint Staff of Japan's Self-Defense Forces; political affairs consultant to Taiwan's Executive Yuan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "2025 年 3 月出任台湾行政院无给职「政务顾问」，任期一年；行政院 3 月 21 日证实。",
+        "en": "In March 2025 he became an unpaid \"political affairs consultant\" to Taiwan's Executive Yuan for a one-year term; the Executive Yuan confirmed the appointment on 21 March."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中华人民共和国外交部（外交部令第18号）",
+            "en": "Ministry of Foreign Affairs of the PRC (MFA Decree No. 18)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人郭嘉昆",
+            "en": "MFA spokesperson Guo Jiakun"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "公然同“台独”分裂势力勾连",
+      "consequences": {
+        "zh": "2025 年 12 月 15 日外交部依据《反外国制裁法》发布外交部令，即日起冻结其在中国境内的动产、不动产和其它各类财产，禁止境内组织、个人与其进行交易、合作等活动，对其不予签发签证、不准入境（包括香港、澳门）。发言人郭嘉昆称制裁是为「惩戒其同“台独”分裂势力勾连挑衅」。据南华早报报道，日本内阁官房长官木原稔称此举「令人遗憾」，看起来是在恐吓持不同立场和观点的人。",
+        "en": "On 15 December 2025 the MFA issued a decree under the Anti-Foreign Sanctions Law, effective the same day, freezing his movable, immovable and other property in China, barring Chinese organisations and individuals from transactions or cooperation with him, and denying him visas and entry (including Hong Kong and Macao). Spokesperson Guo Jiakun said the measures were to \"punish\" his \"collusion and provocation\" with \"Taiwan independence\" separatist forces. According to the SCMP, Japan's Chief Cabinet Secretary Minoru Kihara called the measures \"regrettable\", saying they appeared to intimidate people holding differing positions and views."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "Focus Taiwan（中央社）",
+          "title": "Cabinet appoints ex-Japan Self-Defense Forces head as unpaid adviser",
+          "url": "https://focustaiwan.tw/politics/202503210019",
+          "date": "2025-03-21",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "关于对岩崎茂采取反制措施的决定",
+          "url": "https://www.mfa.gov.cn/web/wjb_673085/zfxxgk_674865/gknrlb/fzcqdcs/202512/t20251215_11772517.shtml",
+          "date": "2025-12-15",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2025年12月15日外交部发言人郭嘉昆主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202512/t20251215_11772954.shtml",
+          "date": "2025-12-15",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "香港01",
+          "title": "外交部对日本自卫队前统合幕僚长岩崎茂采取反制　包括禁入港澳",
+          "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60303620/",
+          "date": "2025-12-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "China Daily",
+          "title": "China announces countermeasures against former Japanese senior official",
+          "url": "https://www.chinadaily.com.cn/a/202512/15/WS69402827a310d6866eb2ec0b.html",
+          "date": "2025-12-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Star（South China Morning Post 稿）",
+          "title": "Beijing sanctions former Japanese military chief for ‘colluding with Taiwan separatists’",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/16/beijing-sanctions-former-japanese-military-chief-for-colluding-with-taiwan-separatists",
+          "date": "2025-12-16",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "1999-05-christopher-cox-report",
+      "date": "1999-05-25",
+      "target": {
+        "zh": "克里斯托弗·考克斯（美国共和党众议员，众议院调查委员会主席）及《考克斯报告》",
+        "en": "Christopher Cox (Republican U.S. Representative, chairman of the House select committee) and the Cox Report"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "1999 年 5 月 25 日，考克斯牵头的众议院调查委员会公布报告，指称中国在约 20 年间窃取美国七种核弹头等军事技术机密。",
+        "en": "On May 25, 1999, the House select committee led by Cox released a report alleging that China had stolen secret information on U.S. military technology, including seven types of nuclear warheads, over some 20 years."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人朱邦造",
+            "en": "MFA spokesperson Zhu Bangzao"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "国务院新闻办公室主任赵启正",
+            "en": "Zhao Qizheng, director of the State Council Information Office"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "驻美大使李肇星",
+            "en": "Ambassador to the U.S. Li Zhaoxing"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《人民日报》（本报评论员、古平署名评论等）",
+            "en": "People's Daily (commentator's article, commentary signed Gu Ping, etc.)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "考克斯等美国一些反华政客",
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社电",
+          "title": "外交部发言人发表评论　美方公布的“考克斯报告”极其荒谬",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/05/1999-05-26.htm#1198008",
+          "date": "1999-05-26",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 4 版",
+          "title": "国务院新闻办举行记者招待会列举事实批驳《考克斯报告》　煽动反华情绪破坏中美关系的一出闹剧",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/06/1999-06-01.htm#1210255",
+          "date": "1999-06-01",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 4 版，本报评论员",
+          "title": "卑劣的反华闹剧",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/06/1999-06-04.htm#1210329",
+          "date": "1999-06-04",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 6 版",
+          "title": "我驻美大使严正指出　考克斯报告旨在破坏中美关系",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/05/1999-05-27.htm#1209502",
+          "date": "1999-05-27",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Reuters（Federation of American Scientists 转载）",
+          "title": "China Says U.S. Nuclear 'Secrets' On Internet",
+          "url": "https://sgp.fas.org/news/1999/06/re060199.html",
+          "date": "1999-06-01",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-29",
+      "review_note": "历史回填。指称原文：《人民日报》1999 年 5 月 26 日第 4 版载新华社北京 5 月 25 日电，外交部发言人朱邦造称报告「极其荒谬」，指「美国国内一些反华势力」「借炮制‘考克斯报告’，演出了一幕幕反华闹剧」，「充分暴露了反华议员的险恶用心」；6 月 1 日第 4 版载国务院新闻办主任赵启正 5 月 31 日记者招待会，点名「以考克斯为代表的美国一些反华政客」「考克斯等美国一些反华政客」，称报告断言中国科学家、学生、商人等威胁美国安全「是对中华民族的极大污蔑，是典型的种族偏见」；路透 6 月 1 日稿独立报道了赵启正该表态（\"a great slander against the Chinese nation and is typical racial prejudice\"）。6 月 4 日本报评论员文章称「考克斯之流」「表演一场卑劣的反华闹剧」。date 取外交部首次表态与报告公布同日的 5 月 25 日；首次点名考克斯本人的官方表态为 5 月 31 日赵启正记者会。按人物（考克斯）收录，非以国会名义。topic_tags 的 stereotype 依据赵启正「种族偏见」说法。缺口：未打开报告原文或考克斯本人的发布讲话，trigger 内容据《人民日报》与路透转述；未找到外交部记者会实录原件。未见惩罚性后果。人民日报镜像页经 curl 下载、GB18030 解码核读。"
+    },
+    {
+      "id": "1999-11-shintaro-ishihara-taiwan-visit",
+      "date": "1999-11-15",
+      "target": {
+        "zh": "石原慎太郎（东京都知事）",
+        "en": "Shintaro Ishihara (Governor of Tokyo)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "1999 年 11 月 13 日起应李登辉邀请以慰问「9·21」地震灾情名义访台三天，14 日出席李登辉家宴，会谈中称台湾（中华民国）是日本的「邻国」。",
+        "en": "From Nov 13, 1999, he made a three-day visit to Taiwan at Lee Teng-hui's invitation, billed as showing concern for victims of the Sept 21 earthquake; he attended a banquet at Lee's home on Nov 14 and, in their meeting, called Taiwan (the Republic of China) Japan's \"neighboring country\"."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人孙玉玺",
+            "en": "MFA spokesperson Sun Yuxi"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《人民日报》（张祝基署名评论）",
+            "en": "People's Daily (commentary signed Zhang Zhuji)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "再次暴露了其反华的政治本质",
+      "consequences": {
+        "zh": "据《读卖新闻》英文版（经 NAPSNet 摘要）报道，外交部副部长召见日本驻华大使谷野作太郎提出抗议；北京方面退出东京—北京结为友好城市 20 周年纪念活动。",
+        "en": "According to the Daily Yomiuri (as summarised by NAPSNet), China's deputy foreign minister summoned Japanese Ambassador Sakutaro Tanino to protest, and Beijing pulled out of an event marking 20 years of Tokyo–Beijing sister-city ties."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "boycott"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社电",
+          "title": "就日本东京都知事石原慎太郎访台破坏中国统一的言论外交部发言人表示强烈愤慨要求日本政府采取有效措施，消除石原给两国关系带来的恶劣影响",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/11/1999-11-16.htm#1190935",
+          "date": "1999-11-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 6 版",
+          "title": "石原的丑恶表演",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/11/1999-11-17.htm#1191483",
+          "date": "1999-11-17",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中华民国总统府",
+          "title": "President Lee Gives a Banquet in Honor of Tokyo Gov. Ishihara",
+          "url": "https://english.president.gov.tw/NEWS/1266",
+          "date": "1999-11-14",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Tokyo visitor causes stir",
+          "url": "https://www.taipeitimes.com/News/front/archives/1999/11/14/0000010619",
+          "date": "1999-11-14",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Nautilus Institute（NAPSNet）",
+          "title": "NAPSNet Daily Report 19 November, 1999",
+          "url": "https://nautilus.org/napsnet/napsnet-daily-report/napsnet-daily-report-19-november-1999/",
+          "date": "1999-11-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），第 6 版",
+          "title": "小渊会见中日经济讨论会中方代表",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/11/1999-11-18.htm#1191271",
+          "date": "1999-11-18",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-29",
+      "review_note": "历史回填。指称原文：《人民日报》1999 年 11 月 16 日第 4 版载新华社北京 11 月 15 日电，外交部发言人孙玉玺称石原「在台湾却大放厥词，甚至称台湾为‘国家’，再次暴露了其反华的政治本质和破坏中国统一大业的险恶用心，我们对此表示强烈愤慨」，要求日本政府消除恶劣影响；11 月 17 日第 6 版张祝基评论《石原的丑恶表演》称其「典型的右翼政客」「一贯持反华立场」。「称台湾为国家」的触发言论另见 NAPSNet 摘要的共同社稿（Ishihara: \"The Republic of China is Japan's neighboring country\"）；台湾总统府 11 月 14 日英文新闻稿亦载其把台湾称作邻国（该稿经 WebFetch 摘要读取，未逐字照录）。回应：小渊惠三会见人民日报社长邵华泽时称石原讲话「只是他个人的见解，不是政府的立场」（《人民日报》11 月 18 日）。后果缺口：外交部副部长召见谷野大使、北京退出友好城市 20 周年活动两点只见 NAPSNet 对《读卖新闻》英文版的二手摘要（副部长名在摘要中拼作「Wang Wi」，未核）；《日本时报》1999-11-18《Beijing boycotts sister-city celebrations》仅读到标题、正文未能打开，故未列为出处。日期细节：台北时报与总统府稿显示 13 日抵台、14 日李登辉家宴，NAPSNet 所摘共同社稿称 15 日会见，存在一日出入。与已收录 1999-04-shintaro-ishihara（当选后 4 月 12 日采访言论、外交部 4 月 18 日表态）不是同一事件；与 2000-05 出席陈水扁就职访台亦非同一事件。人民日报镜像页经 curl 下载、GB18030 解码核读。"
     }
   ]
 }
