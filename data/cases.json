@@ -1,9 +1,161 @@
 {
   "meta": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "schema_version": 1
   },
   "cases": [
+    {
+      "id": "2026-12-kenshi-yonezu-taipei",
+      "date": "2026-12-28",
+      "target": {
+        "zh": "米津玄师（日本歌手）",
+        "en": "Kenshi Yonezu (Japanese singer)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "12 月 26、27 日在台北大巨蛋举办世界巡演「GHOST」，据台湾媒体报道，他在台上称「台湾这个国家」是其海外巡演的第一站，网传译文另作「能够以台湾为起点，再前往其他国家演出」。",
+        "en": "Held his GHOST world tour shows at the Taipei Dome on Dec 26–27; according to Taiwanese media he said on stage that 'the country of Taiwan' was the first stop of his overseas tour, while another circulated translation reads 'starting from Taiwan and then going on to perform in other countries'."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国大陆微博网民",
+            "en": "Mainland Chinese Weibo users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "米津玄师疑似发表不当言论",
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "新浪新闻（微博用户柊迩帖文）",
+          "title": "米津玄师风波下，有人把抵制票投给了他的演唱会",
+          "url": "https://sina.cn/weibo/detail/5381111448603343.html",
+          "date": "2026-12-28",
+          "role": "accusation",
+          "format": "post"
+        },
+        {
+          "publisher": "新浪新闻（微博博主达克鸭唐）",
+          "title": "米津玄师台北演唱会争议言论，原话是“以台湾为起点”？",
+          "url": "https://sina.cn/news/detail/5381064218643600.html",
+          "date": "2026-12-28",
+          "role": "report",
+          "format": "post"
+        },
+        {
+          "publisher": "镜周刊（转载三立新闻网）",
+          "title": "米津玄師遭小粉紅出征　稱台灣國家踩地雷",
+          "url": "https://www.mirrormedia.mg/external/setn_1962935",
+          "date": "2026-12-28",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Record China",
+          "title": "米津玄師、台湾ライブでの発言が中国で「不適切」と物議",
+          "url": "https://www.recordchina.co.jp/b1003619-s25-c30-d0052.html",
+          "date": "2026-12-28",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "自由时报",
+          "title": "「#米津玄師疑似發表不當言論」衝熱搜！小粉紅氣炸嗆將失14億市場",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5686910",
+          "date": "2026-12-29",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】近期检索（48 小时内）。①原话核实不了：演出全程禁止摄影录音，没有现场录像或日文原话；「台湾这个国家」出自台湾媒体转述，Record China 明说不清楚他是否真的说过，另有博主称是媒体把两句感言拼接，原意可能只是巡演从台北开始。②指称方只有微博网民：话题「#米津玄师疑似发表不当言论」上微博热搜（Record China 称最高第 12 位），网民称他将失去「14 亿人口的市场」、要求禁止其来华演出；未见官方、官媒表态，也没有惩罚性后果（其巡演本就未安排中国大陆场次）；报道网民指称的是自由时报、三立（镜周刊转载）和 Record China，不在规则所列可信媒体名单内。③本人和团队未回应；他 12 月 27 日在 X 发文「台湾2日目ありがとうございました！また会いましょう。」（据镜周刊、自由时报转述，原帖未打开，未列入 sources）。④wording 取热搜话题名。若后续出现官媒表态、原话录音或演出、合作取消，可补证后发布。〔2026-12-30 用户批准〕"
+    },
+    {
+      "id": "2026-12-hamilton-china-hong-kong-tour",
+      "date": "2026-12-26",
+      "target": {
+        "zh": "音乐剧《汉密尔顿》（林-曼努尔·米兰达创作，百老汇巡演版）",
+        "en": "Hamilton (musical by Lin-Manuel Miranda, touring production)"
+      },
+      "target_type": "other",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "讲述北美殖民地推翻英国统治、建立民主共和国的音乐剧，原定 2027 年 4–7 月在上海、北京巡演，11 月在香港 WestK 演艺中心演出。",
+        "en": "A musical about American colonists overthrowing British rule and founding a democratic republic, scheduled to tour Shanghai and Beijing from April to July 2027 and to play Hong Kong's WestK Performing Arts Centre in November 2027."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国文化和旅游部（据《纽约时报》，撤回初步审批，未说明原因）",
+            "en": "Ministry of Culture and Tourism (per The New York Times; withdrew preliminary approvals without explanation)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "香港特区政府（据《纽约时报》，向场馆称「政策改变」）",
+            "en": "Hong Kong SAR government (per The New York Times; told the venue there had been a policy change)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "",
+      "consequences": {
+        "zh": "据制作人杰弗里·塞勒声明及《纽约时报》报道，上海（2027 年 4 月 5 日至 5 月 24 日）、北京（5 月 31 日至 7 月 12 日）的演出许可未获批，香港 11 月 8 日至 29 日的演期被取消，文化和旅游部此前列出的深圳、成都、南京初步审批被撤回；香港场馆称特区政府告知「政策改变」，要求释出档期。制作方称未获任何具体理由。12 月 28 日外交部发言人毛宁被问及时称「我不了解你提到的情况」。",
+        "en": "According to lead producer Jeffrey Seller's statement and The New York Times, permits for Shanghai (Apr 5–May 24, 2027) and Beijing (May 31–Jul 12) were not granted, the Hong Kong run (Nov 8–29) was scrapped, and preliminary approvals for Shenzhen, Chengdu and Nanjing listed by the Ministry of Culture and Tourism were withdrawn; the Hong Kong venue was told by the SAR government there had been a 'policy change' and to release the dates. Producers said they were given no specific reason. Asked on Dec 28, MFA spokesperson Mao Ning said she was 'not aware of the situation'."
+      },
+      "topic_tags": [
+        "regime"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "The Philadelphia Inquirer（转载《纽约时报》，Michael Paulson）",
+          "title": "'Hamilton' says it's not going to get its shot to tour China",
+          "url": "https://www.inquirer.com/news/nation-world/hamilton-touring-production-china-permission-withdrawn-miranda-20261226.html",
+          "date": "2026-12-26",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Yahoo Entertainment（转载 Variety，Naman Ramachandran）",
+          "title": "'Hamilton' China and Hong Kong Tour Dates Canceled After Approvals Fall Through",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/hamilton-china-hong-kong-tour-121023906.html",
+          "date": "2026-12-28",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2026年12月28日外交部发言人毛宁主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261228_12087380.shtml",
+          "date": "2026-12-28",
+          "tier": "official",
+          "role": "report",
+          "format": "transcript"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】近期检索（48 小时内）。惩罚性后果明确（内地审批未获批或被撤回、香港演期取消），但没有任何来源把原因归于该剧涉华的言行或内容：制作方称未获具体理由，塞勒称不认为剧组有人发表过涉华言论；《纽约时报》只引学者推测（剧中推翻专制政府、建立民主的主题可能令中国政府不快，或因该剧是美国革命的「化身」），并提到此前《沙丘3》点映取消。未见官方、官媒或网民把该剧当作冒犯中国的一方来批评；外交部发言人只称「不了解」。按第二节触发要件 2，需要报道把原因归于涉华内容，目前只有推测，是否收录请人工判断；topic_tags 暂按学者推测记为 regime，若收录需复核。缺口：Variety 原页（tollbit 跳转）、南华早报报道（403）未能打开；制作方声明原件未找到，据 Variety 转引；文化和旅游部审批撤回、香港「政策改变」均只见《纽约时报》一家报道。〔2026-12-30 用户批准〕"
+    },
     {
       "id": "2026-12-dune-part-three",
       "date": "2026-12-19",
@@ -205,14 +357,30 @@
           "date": "2026-12-23",
           "role": "response",
           "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "沙丘瀚战3｜中宣部旗下平台预告　《沙丘3》除夕如期公映",
+          "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60427113/%E6%B2%99%E4%B8%98%E7%80%9A%E6%88%983-%E4%B8%AD%E5%AE%A3%E9%83%A8%E6%97%97%E4%B8%8B%E5%B9%B3%E5%8F%B0%E9%A2%84%E5%91%8A-%E6%B2%99%E4%B8%983-%E9%99%A4%E5%A4%95%E5%A6%82%E6%9C%9F%E5%85%AC%E6%98%A0",
+          "date": "2026-12-29",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "第一财经（同花顺 7x24 快讯转载）",
+          "title": "《沙丘3》12月31日如期上映",
+          "url": "http://stock.10jqka.com.cn/20261230/c683435220.shtml",
+          "date": "2026-12-30",
+          "role": "response",
+          "format": "article"
         }
       ],
       "added": "2026-12-21",
       "review_note": "是否属收录范围存疑：后果（点映、首映取消）明确，但截至目前未找到任何官方、官媒或网民使用「辱华」「伤害中国人民感情」等说法的可核查出处，报道只称「触及红线」；监管部门下令取消仅为《好莱坞报道》匿名消息，BBC 未能证实。网传发行商传奇东方致歉信真实性未证实（BBC 已撤回相关内容）。建议观察后续是否有官媒表态或 12 月 31 日能否上映，再决定是否收录。〔2026-12-21 补全出处〕找到《W》杂志原始采访（12 月 10 日刊出，非 11 日）和《环球时报》报道与社评：社评称其「stepped directly onto China's political red line」，并呼吁好莱坞「respect the feelings of the Chinese people」，故级别由官方（匿名）改为官媒，date 改为《环球时报》首篇报道日。仍未找到「辱华」「伤害中国人民感情」原话，也未找到外交部表态；监管部门下令一说仍只有匿名消息；未找到相关视频。〔2026-12-21 用户批准〕",
-      "updated": "2026-12-26",
+      "updated": "2026-12-30",
       "update_note": {
-        "zh": "据中央社 12 月 23 日报道（引新加坡《联合早报》），央视电影频道原定 12 月 26、27 日重播《沙丘》《沙丘：第二部》，节目在媒体报道后被撤换为法国电影《尼基塔》；截至该日猫眼上《沙丘3》12 月 31 日起的场次仍在售。",
-        "en": "According to CNA on Dec 23 (citing Singapore's Lianhe Zaobao), CCTV's movie channel had planned to rebroadcast Dune and Dune: Part Two on Dec 26–27 but replaced them with the French film Nikita after media reports; as of that day Maoyan still listed Dune: Part Three screenings from Dec 31."
+        "zh": "据香港 01 报道，中宣部旗下的中国电影数据信息网 12 月 29 日发布的新片上映预告将《沙丘3》列为 12 月 31 日上映；据第一财经报道（同花顺转载），多位影院经理与发行业内人士称该片将于 12 月 31 日如期上映，影院已拿到放映密钥。此前央视电影频道撤换《沙丘》前两部的重播（中央社 12 月 23 日报道）。",
+        "en": "According to HK01, a Dec 29 release notice from the China Film Data Information Network, run under the Central Propaganda Department, listed Dune: Part Three for release on Dec 31; Yicai (via Tonghuashun) reported that several cinema managers and distribution sources said the film would open on Dec 31 as scheduled and that cinemas had received the screening keys. Earlier, CCTV's movie channel had replaced planned reruns of the first two Dune films (CNA, Dec 23)."
       }
     },
     {
@@ -375,6 +543,105 @@
       ],
       "added": "2026-12-26",
       "review_note": "【有疑点】①事件在 12 月 5 日，早于本次 7 天检索窗口，是检索中顺带发现、未见已收录；②只有台湾媒体报道网民反应，三立称话题短暂上微博热搜，未见大陆官媒、官方或国际可信媒体报道；「台独」指控只见 X 账号帖文搜索摘要（未打开），已打开报道中网民原话只有「好了傷疤忘了疼」；③后果不明：有报道提到 6 名中国籍偶像缺席颁奖礼、她次日「未登舞台」，但均未说明与此有关，未写入 consequences；④未找到颁奖礼原视频链接（trigger 缺失）；民视新闻页面打开返回 403。〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "2026-12-yuriko-koike-anti-japanese-films",
+      "date": "2026-12-05",
+      "target": {
+        "zh": "小池百合子（东京都知事）",
+        "en": "Yuriko Koike (Governor of Tokyo)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "12 月 4 日东京都知事记者会上，被问及一名中国籍男子涉嫌在车站把人推下站台致死一事时，称「那个国家从早到晚在播抗日电影」，被问是否构成歧视时称这是「事实」；12 月 11 日记者会上仍称自己只是如实转达事实。",
+        "en": "At a Dec 4 press conference, asked about a fatal station platform push in which a Chinese national was the suspect, she said 'in that country they show anti-Japanese films from morning to night', and when asked whether that was discriminatory said it was 'fact'; at her Dec 11 press conference she said she had simply conveyed the facts."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》快评",
+            "en": "Global Times commentary"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "公开鼓噪",
+      "topic_tags": [
+        "history",
+        "regime"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "东京都",
+          "title": "小池知事「知事の部屋」／記者会見（令和8年12月4日）",
+          "url": "https://www.metro.tokyo.lg.jp/ja/governor/kishakaiken/2026/12/04",
+          "date": "2026-12-04",
+          "role": "trigger",
+          "format": "transcript"
+        },
+        {
+          "publisher": "环球时报（新浪财经转载）",
+          "title": "环球时报快评：中国只有历史教育，没有“反日教育”",
+          "url": "https://cj.sina.com.cn/articles/view/5044281310/12ca99fde02002m8zh",
+          "date": "2026-12-05",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "环球时报（英文版）",
+          "title": "China has only historical education, not 'anti-Japanese education'",
+          "url": "https://www.globaltimes.cn/page/202612/1375663.shtml",
+          "date": "2026-12-05",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "东京都",
+          "title": "小池知事「知事の部屋」／記者会見（令和8年12月11日）",
+          "url": "https://www.metro.tokyo.lg.jp/ja/governor/kishakaiken/2026/12/11",
+          "date": "2026-12-11",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2026年12月7日外交部发言人毛宁主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261207_12074540.shtml",
+          "date": "2026-12-07",
+          "tier": "official",
+          "role": "report",
+          "format": "transcript"
+        },
+        {
+          "publisher": "美洲中央日报（中央日报稿）",
+          "title": "日여대생 피살 분노…도쿄도지사 \"中, 온종일 항일 영화 튼다\"",
+          "url": "https://www.koreadaily.com/article/20261205214634185",
+          "date": "2026-12-05",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国日报香港版",
+          "title": "Xenophobic remarks draw criticism in Japan",
+          "url": "https://www.chinadailyhk.com/article/643911",
+          "date": "2026-12-08",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "【有疑点】①是否属于收录范围存疑：唯一点名批评她的中方表态是《环球时报》12 月 5 日快评（称她在记者会上「公开鼓噪」，并称「首都一级的地方行政长官还在大庭广众之下煽动事态」）；外交部发言人毛宁 12 月 7 日只回答记者提问，称中国不存在所谓「仇日教育」、批评「日方个别人」以偏概全、操弄舆论，没有点名小池（小池之名只出现在提问中），未见网民成规模动员，也没有惩罚性后果，可能只属一般性的外交、舆论交锋。②《中国日报》香港版 12 月 8 日报道只引述日本国内人士的批评。③南华早报报道（china rejects tokyo governors anti japan education claim）打不开，未列入。④date 取《环球时报》快评发布日；原始言行为 12 月 4 日东京都记者会实录（实录原话为「かの国では朝から晩まで抗日の映画やってますしね」「ファクトだと思います」）。wording「公开鼓噪」取自环球时报快评中文原文。topic_tags：她的说法涉及中国的抗日影视和所谓「反日教育」，环球时报以「历史教育」定性 → history + regime，请复核。来自 2026-12-26 近期检索。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
     },
     {
       "id": "2026-12-grand-theft-auto-vi",
@@ -648,6 +915,143 @@
       ],
       "added": "2026-12-26",
       "review_note": "【有疑点】①是否属于范围存疑：已打开的报道只见网民抱怨（「JK羅琳何時能學會閉嘴」「別搞到兩大作品都沒得看」），担心腾讯视频 12 月 25 日独播的 HBO《哈利·波特》剧集受影响，未见官方、官媒表态，也未见「辱华」等定性；「被指辱华」的说法仅见 X 账号「李老师不是你老师」帖文（搜索摘要，未打开），不是可信媒体；②报道均为台湾媒体，未见大陆或国际可信媒体报道；③转发日期不明：李老师帖称 12 月 2 日，其他摘要有 12 月 6 日之说，自由时报只说原帖为 12 月 1 日发布，故 date 只写到月；④新浪页标题称推文「被屏蔽」，但未说明平台和主体，未写入后果；⑤未打开罗琳转发原帖（trigger 缺失）。建议观察 12 月 25 日剧集能否如期在腾讯视频上线再定。〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "2026-11-francesco-totti-belve",
+      "date": "2026-11-28",
+      "target": {
+        "zh": "弗朗切斯科·托蒂（意大利前足球运动员，罗马队名宿）",
+        "en": "Francesco Totti (former Italian footballer, AS Roma legend)"
+      },
+      "target_type": "sport",
+      "region": {
+        "zh": "意大利",
+        "en": "Italy"
+      },
+      "trigger": {
+        "zh": "在意大利国家电视台 Rai 2 访谈节目《Belve》中，被主持人请示范女友所说「像中国人那样」的眼神时做出拉眼角动作，谈及前列腺检查时又称要找「像中国人那样」手小的医生。",
+        "en": "On the Rai 2 interview show Belve, when asked by the host to demonstrate the 'like a Chinese person' look his girlfriend had described, he pulled at the corners of his eyes, and when discussing prostate exams he said one should find a doctor with small hands 'like the Chinese'."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国大陆社交媒体网民及体育自媒体",
+            "en": "Mainland Chinese social media users and sports self-media accounts"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "必须道歉，对托蒂彻底失去尊重",
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "腾讯新闻（自媒体「我爱英超」）",
+          "title": "50岁意大利传奇巨星疑辱华！做眯眼手势，嘲讽中国人“手都很小”",
+          "url": "https://news.qq.com/rain/a/20261128A01OA700",
+          "date": "2026-11-28",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "微博（英国足球那点事）",
+          "title": "托蒂参加节目时发表涉华刻板印象言论 做眯眯眼手势",
+          "url": "https://weibo.com/2/detail/5370176800559359",
+          "date": "2026-11-28",
+          "role": "report",
+          "format": "post"
+        },
+        {
+          "publisher": "网易号（就一点）",
+          "title": "50岁意大利传奇巨星疑辱华！做眯眼手势，嘲讽中国人“手都很小”",
+          "url": "https://www.163.com/dy/article/LCS2G2G80517WUN0.html",
+          "date": "2026-11-29",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】近期检索（30 天补漏）。①只有自媒体报道：网民批评（要求道歉、要求封杀）只见于腾讯新闻、网易号、微博上的体育自媒体，没有找到可信媒体报道网民指称，也没有官方、官媒表态；网民规模无法核实。②原始言行未核实：没有打开节目片段；意大利媒体（affaritaliani、dilei 等搜索摘要）称该期《Belve》于 11 月 24 日在 Rai 2 播出，报道焦点是他与前妻离婚的话题，未见意大利媒体提到拉眼角一段；中文自媒体称采访在北京时间 11 月 28 日，日期有出入。date 暂取中文网民批评集中出现的 11 月 28 日。③截至报道时托蒂本人与罗马俱乐部均未回应，无后果。wording 照录腾讯新闻文所引网民评论。〔2026-12-30 用户批准〕"
+    },
+    {
+      "id": "2026-11-lamine-yamal",
+      "date": "2026-11-16",
+      "target": {
+        "zh": "拉明·亚马尔（Lamine Yamal，西班牙足球运动员，巴塞罗那前锋）",
+        "en": "Lamine Yamal (Spanish footballer, FC Barcelona forward)"
+      },
+      "target_type": "sport",
+      "region": {
+        "zh": "西班牙",
+        "en": "Spain"
+      },
+      "trigger": {
+        "zh": "11月16日网传截图称其 Instagram 转发了一段改编自《南方公园》、含「ching chong」等针对亚裔的嘲讽内容的二创动画视频，约三小时后删除；西甲联盟称该截图系伪造",
+        "en": "On 16 November screenshots circulated claiming his Instagram had reposted a South Park-style fan animation mocking Asians, including the slur \"ching chong\", and deleted it about three hours later; La Liga said the screenshots were fabricated"
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国社交媒体网民及体育自媒体（懂球帝、虎扑等报道）",
+            "en": "Chinese social media users and sports outlets (Dongqiudi, Hupu reports)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "",
+      "consequences": {
+        "zh": "网民要求其公开道歉、要求其代言品牌解约；央视体育青少中心就此向西甲联盟求证，西甲当日书面复函称截图系「恶意伪造的虚假截图，并非亚马尔本人发布」，并对传播账号启动调查；截至报道时亚马尔本人及巴萨未单独回应",
+        "en": "Users demanded a public apology and called on his sponsors to drop him; CMG/CCTV Sports' youth centre asked La Liga to verify, and La Liga replied in writing the same day that the images were \"maliciously fabricated fake screenshots, not posted by Yamal\" and opened an investigation into the spreading accounts; Yamal and Barcelona had not commented separately as of the reports"
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "香港01",
+          "title": "巴塞新星耶马疑转发辱华片惹议？央视：西甲澄清该内容是伪造",
+          "url": "https://global.hk01.com/大国小事/60411144/巴塞新星耶马疑转发辱华片惹议-央视-西甲澄清该内容是伪造",
+          "date": "2026-11-16",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "La Nouvelle Tribune",
+          "title": "Après Mbappé, les supporters chinois s'en prennent à Lamine Yamal pour une vidéo controversée",
+          "url": "https://lanouvelletribune.info/2026/11/apres-mbappe-les-supporters-chinois-sen-prennent-a-lamine-yamal-pour-une-video-controversee/",
+          "date": "2026-11-16",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "光明网（转载上游新闻，综合央视体育、每日经济新闻）",
+          "title": "西甲联盟正式复函中央广播电视总台：涉亚马尔种族歧视内容系伪造",
+          "url": "https://m.gmw.cn/2026-11/16/content_1304586814.htm",
+          "date": "2026-11-16",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Viral screenshots implicating Yamal in anti-Asian controversy are fake: La Liga",
+          "url": "https://www.globaltimes.cn/page/202611/1374391.shtml",
+          "date": "2026-11-16",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "待审：关键事实矛盾——香港01、La Nouvelle Tribune 称其转发后约三小时删除，但西甲联盟复函央视称截图系伪造、从未出现在其官方账号，环球时报、光明网均报道为伪造。若触发言行本身是伪造，是否收录需人工判断。网民指称仅见于媒体转述（要求道歉、要求品牌解约），未找到网民原帖或可照录的指称原话，故 wording 留空；未见热搜具体数据（搜索摘要曾提及微博热搜，但已打开的页面中未见）。央视方面只是求证，未指称。未找到原始 Instagram 帖或截图出处。官媒未把他当作冒犯方批评，outcome 为 none。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
     },
     {
       "id": "2026-10-kylian-mbappe",
@@ -954,6 +1358,214 @@
       "added": "2026-12-26"
     },
     {
+      "id": "2026-10-sanae-takaichi-yasukuni-offering",
+      "date": "2026-10-17",
+      "target": {
+        "zh": "高市早苗（日本首相）",
+        "en": "Sanae Takaichi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "10月17日靖国神社秋季例大祭首日以「内阁总理大臣 高市早苗」名义供奉「真榊」祭品，19日供奉祭祀费，未亲自参拜",
+        "en": "On 17 October, the first day of Yasukuni Shrine's autumn festival, she sent a masakaki offering in the name of \"Prime Minister Sanae Takaichi\", and on 19 October an offering fee, without visiting in person"
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国驻日本大使馆发言人",
+            "en": "Spokesperson of the Chinese Embassy in Japan"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人毛宁",
+            "en": "Foreign Ministry spokesperson Mao Ning"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "为战犯脱罪、为侵略翻案",
+      "consequences": {
+        "zh": "外交部称已向日方提出严正交涉、强烈抗议",
+        "en": "The Foreign Ministry said it had lodged stern representations and a strong protest with Japan"
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "熊本日日新闻（共同社）",
+          "title": "高市首相、靖国神社に真榊奉納　秋季例大祭、城内氏参拝",
+          "url": "https://kumanichi.com/articles/2047590",
+          "date": "2026-10-17",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "联合新闻网",
+          "title": "高市早苗向靖國神社供奉祭品 陸駐日使館：強烈譴責日方「消極動向」",
+          "url": "https://udn.com/news/story/7331/9821830",
+          "date": "2026-10-18",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2026年10月19日外交部发言人毛宁主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202610/t20261019_12042878.shtml",
+          "date": "2026-10-19",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "光明网（转载新华社）",
+          "title": "外交部：严厉谴责日方涉靖国神社消极动向",
+          "url": "https://m.gmw.cn/2026-10/19/content_1304577088.htm",
+          "date": "2026-10-19",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "联合新闻网",
+          "title": "高市向靖國神社供奉祭品 中韓齊譴責",
+          "url": "https://udn.com/news/story/6809/9822863",
+          "date": "2026-10-19",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "待审（范围存疑）：事实清楚——高市10月17日以首相名义供奉真榊、19日供奉祭祀费，未参拜；驻日使馆10月17日晚、外交部毛宁10月19日均点名表态「坚决反对、严厉谴责」并「提出严正交涉、强烈抗议」。但这是首相每逢春秋例大祭的例行供奉与中方例行外交抗议，已打开出处中未见官媒或网民的民族情绪动员、抵制或惩罚后果，可能属于规则中「外交上一般性的抗议」而不收录；本库已收录的靖国神社案例均为亲自参拜。日期取供奉及使馆首次表态之日（10月17日）。与已收录的 2025-11-sanae-takaichi（台湾有事言论）不是同一事件。同年4月春季例大祭的供奉亦曾遭外交部谴责，未核实。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "2026-10-kevin-tsai",
+      "date": "2026-10-04",
+      "target": {
+        "zh": "蔡康永（台湾电视节目主持人）",
+        "en": "Kevin Tsai (Taiwanese TV host)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "10 月 4 日出席民进党台北市长参选人沈伯洋的竞选总部成立大会；沈伯洋被大陆列为「台独」顽固分子。",
+        "en": "On Oct 4 he attended the campaign headquarters launch of Puma Shen, the DPP's Taipei mayoral candidate, whom Beijing has designated a 'diehard Taiwan independence separatist'."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国务院台湾事务办公室发言人陈斌华",
+            "en": "Taiwan Affairs Office spokesperson Chen Binhua"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "大陆网民",
+            "en": "Mainland internet users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "在大是大非问题上没有任何模糊空间",
+      "consequences": {
+        "zh": "据联合报，零跑汽车 10 月 4 日深夜在官方微博声明，称蔡康永「並非零跑代言人」，已下线与其相关的全部内容，并保留追究法律责任的权利；零跑 9 月曾以「D99品牌挚友」名义宣传他。据 Taiwan Insight 和凤凰网科技（自媒体稿），《时尚芭莎》等合作方删除相关内容，其微博内容被清空。10 月 25 日他在微博、小红书发文称「从未支持台独」，并为「误会」给合作方和支持者带来困扰致歉（中央社）。10 月 28 日国台办答问时再称「在大是大非问题上，不存在任何模糊空间」。",
+        "en": "According to United Daily News, Leapmotor said on its official Weibo late on Oct 4 that Tsai was 'not a Leapmotor spokesperson', that it had taken down all content related to him and reserved the right to pursue legal liability; in September Leapmotor had promoted him as a 'D99 brand friend'. Taiwan Insight and an ifeng tech (self-media) post said Harper's Bazaar and other partners removed related content and his Weibo account was emptied. On Oct 25 he posted on Weibo and Xiaohongshu that he had 'never supported Taiwan independence' and apologised for 'misunderstandings' that had caused trouble for collaborators and supporters (CNA). On Oct 28 the TAO again said there is 'no room for ambiguity' on matters of principle."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "apology",
+        "removed",
+        "endorsement_lost"
+      ],
+      "sources": [
+        {
+          "publisher": "香港01",
+          "title": "国台办回应蔡康永“站台”沈伯洋：尊重言论自由但不能做两面人",
+          "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60399457/%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E8%94%A1%E5%BA%B7%E6%B0%B8-%E7%AB%99%E5%8F%B0-%E6%B2%88%E4%BC%AF%E6%B4%8B-%E5%B0%8A%E9%87%8D%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1%E4%BD%86%E4%B8%8D%E8%83%BD%E5%81%9A%E4%B8%A4%E9%9D%A2%E4%BA%BA",
+          "date": "2026-10-14",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新华网",
+          "title": "国台办：大是大非问题上没有任何模糊空间",
+          "url": "https://www.news.cn/tw/20261014/47674f4021404a43a2b74f6036663018/c.html",
+          "date": "2026-10-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "联合报（经济日报网）",
+          "title": "蔡康永現身沈伯洋造勢遭陸品牌切割 北京門市未見相關宣傳",
+          "url": "https://money.udn.com/money/story/5603/9795658",
+          "date": "2026-10-05",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "凤凰网科技（鞭牛士自媒体稿）",
+          "title": "零跑紧急发声明切割!蔡康永两面人身份被全网抵制,微博已清空",
+          "url": "https://tech.ifeng.com/c/8wy1CiG7Jgm",
+          "date": "2026-10-05",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Focus Taiwan（中央社）",
+          "title": "Chiang, Shen speak out after entertainer's 'Taiwan independence' statement",
+          "url": "https://focustaiwan.tw/politics/202610260009",
+          "date": "2026-10-26",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "风传媒",
+          "title": "Taipei Mayoral Race: Taiwan Warns China After TV Star Kevin Tsai Says He Never Backed Independence",
+          "url": "https://world.storm.mg/articles/1176016",
+          "date": "2026-10-27",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新华网",
+          "title": "国台办：在大是大非问题上，不存在任何模糊空间",
+          "url": "https://www.news.cn/tw/20261028/d68ebe02bf3c4d59b8ddc38fe9b0759e/c.html",
+          "date": "2026-10-28",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Taiwan Insight",
+          "title": "Trapped Between Competing Red Lines: Political Signalling and the Governance of Taiwanese Celebrities",
+          "url": "https://taiwaninsight.org/2026/12/17/trapped-between-competing-red-lines-political-signalling-and-the-governance-of-taiwanese-celebrities/",
+          "date": "2026-12-17",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "【有疑点】1）国台办两次答复都是回应针对蔡康永的提问，但答复原文没有直接点名蔡康永，只泛指「任何人、任何势力」「做两面人」，所以是否按 official 级认定需要人工判断；现有出处里看不到官媒直接点名他。2）国台办发布会原始实录没有打开（观察者网页面为空），用的是新华网和香港01的报道。3）蔡康永 10 月 25 日的原帖和零跑的原始微博声明都没有打开，用的是中央社和联合报的转述。4）《时尚芭莎》删除内容只见于 Taiwan Insight 和自媒体稿；零跑称他「并非代言人」，是否算 endorsement_lost 需要斟酌。5）大陆网民批评的具体原话没有找到，目前只有概述。6）本案发生在 2026-10，不在本次检索窗口内，是顺带发现的，建议确认库中是否已处理过。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
+    },
+    {
       "id": "2026-09-wego-my-hero-academia-collab",
       "date": "2026-09-11",
       "target": {
@@ -1173,6 +1785,356 @@
       "added": "2026-12-26"
     },
     {
+      "id": "2026-08-shinjiro-koizumi-yasukuni",
+      "date": "2026-08-15",
+      "target": {
+        "zh": "小泉进次郎（日本防卫大臣）",
+        "en": "Shinjiro Koizumi (Japanese Defense Minister)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "8月15日日本战败投降日，以现任防卫大臣身份参拜靖国神社（首相高市早苗以自民党总裁名义供奉祭祀费，其他数名阁僚及自民党高层亦参拜）",
+        "en": "On 15 August, the anniversary of Japan's surrender, he visited Yasukuni Shrine as sitting defense minister (Prime Minister Sanae Takaichi sent a ritual offering as LDP president; several other ministers and LDP executives also visited)"
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国国防部新闻发言人蒋斌",
+            "en": "Jiang Bin, spokesperson of China's Ministry of National Defense"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国外交部发言人",
+            "en": "Chinese Foreign Ministry spokesperson"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "严重伤害亚太受害国人民感情",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Japanese minister visits shrine to war dead, angering China, South Korea",
+          "url": "https://www.aljazeera.com/news/2026/8/15/japanese-minister-visits-shrine-to-war-dead-angering-china-south-korea",
+          "date": "2026-08-15",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "外交部发言人就日本政要参拜供奉甲级战犯的靖国神社答记者问",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/dhdw_673027/202608/t20260815_12004727.shtml",
+          "date": "2026-08-15",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中国共产党新闻网（新华社电）",
+          "title": "国防部新闻发言人就日本政要参拜靖国神社答记者问",
+          "url": "https://cpc.people.com.cn/n1/2026/0816/c64387-40780304.html",
+          "date": "2026-08-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "Japanese right-wing forces' stubborn course will inevitably face reckoning: Global Times editorial",
+          "url": "https://www.globaltimes.cn/page/202608/1368347.shtml",
+          "date": "2026-08-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Global Times",
+          "title": "China blasts Japanese politicians paying respects to Yasukuni war shrine on 81st anniversary of its unconditional surrender",
+          "url": "https://www.globaltimes.cn/page/202608/1368263.shtml",
+          "date": "2026-08-15",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "熊本日日新聞（共同社电）",
+          "title": "中国国防省、小泉防衛相らの靖国参拝を批判",
+          "url": "https://kumanichi.com/articles/2025622",
+          "date": "2026-08-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "新华网",
+          "title": "综合消息丨日政要参拜靖国神社遭国际社会强烈反对",
+          "url": "https://www.news.cn/world/20260816/fd6cea77d7dd4bf5a158848e3c77cc5d/c.html",
+          "date": "2026-08-16",
+          "tier": "state_media",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "疑点：外交部8月15日答问只提「日本首相高市早苗」和「个别内阁成员」，未点名小泉；国防部答问中记者提问点名「日本防卫大臣小泉进次郎等前往参拜」，蒋斌答复只称「日本政客有关行径……严重伤害亚太受害国人民感情」，未直接点名；《环球时报》8月16日社论则点名称小泉参拜是「the height of absurdity, hypocrisy, and shamelessness」。按规则「指称方点名」可收录，但也可视为针对日本政府整体的一般性外交抗议，请人工裁定。accuser_tier 暂按国防部答问记为 official；若认定官方未点名，应降为 state_media（环球时报）。中国外交部同日亦有表态（Al Jazeera 引「strongly condemns」）。无惩罚性后果。小泉2025年8月15日（时任农林水产大臣）亦曾参拜，外交部当年答问据搜索摘要曾点名，未打开核实，可另立线索。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "2026-08-tomasz-fornal-ningbo",
+      "date": "2026-08-07",
+      "target": {
+        "zh": "托马什·弗纳尔（Tomasz Fornal，波兰男排主攻）",
+        "en": "Tomasz Fornal (Polish volleyball outside hitter)"
+      },
+      "target_type": "sport",
+      "region": {
+        "zh": "波兰",
+        "en": "Poland"
+      },
+      "trigger": {
+        "zh": "2026年世界男排联赛宁波北仑总决赛夺冠并获MVP后，8月6日发布vlog，称酒店附近一处停业改造中的商业街区为「中国的贫民窟」，并称中国「名不副实」、日本更好，抱怨移动支付和有人吐痰",
+        "en": "After winning the 2026 Volleyball Nations League final in Beilun, Ningbo, and being named MVP, he posted a vlog on 6 August calling a commercial block near his hotel (closed for renovation) \"Chinese slums\", calling China overrated compared with Japan, and complaining about mobile payments and spitting"
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国社交媒体网民及自媒体",
+            "en": "Chinese social media users and self-media accounts"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "表面一套背面一套",
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "网易号（范瞼舍长）",
+          "title": "男排世联赛MVP福纳尔，发vlog成宁波为“贫民窟”，评论区彻底爆了！",
+          "url": "https://www.163.com/dy/article/L3O1B98A0556DLU7.html",
+          "date": "2026-08-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "网易号（观星娱记）",
+          "title": "白毛刚在北仑捧起冠军奖杯，转头就把宁波叫\"贫民窟\"",
+          "url": "https://c.m.163.com/news/a/L3SN5D7E0556M9CS.html",
+          "date": "2026-08-09",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Eska.pl",
+          "title": "Tomasz Fornal wywołał międzynarodowy skandal swoimi słowami o Chinach",
+          "url": "https://www.eska.pl/news/sport/tomasz-fornal-wywolal-miedzynarodowy-skandal-swoimi-slowami-o-chinach-aa-JFtg-oTeu-CN9S.html",
+          "date": "2026-08-10",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "网易号（懂球帝）",
+          "title": "波兰男排主帅谈福纳尔宁波言论：哪怕只是开个玩笑，都可能被用来攻击你",
+          "url": "https://www.163.com/dy/article/L4A5QHN00549BAP0.html",
+          "date": "2026-08-14",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪体育（杨华评论）",
+          "title": "太嚣张！波兰男排名将社媒晒回国购物照片，暗有所指硬刚中国网友",
+          "url": "https://sports.sina.cn/others/2026-08-15/detail-ininmhuf2018552.d.html?vt=4",
+          "date": "2026-08-15",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "缺原始vlog（据报道发布于海外平台个人频道，未找到链接）。指称方只有网民和自媒体评论文章，未见官方或央级官媒表态；唯一外媒为波兰Eska（称中国球迷和媒体批评其傲慢、不尊重、有偏见，但未点名具体中国媒体），不在可信媒体名单内。主帅格尔比奇（Grbić）称「哪怕只是开个玩笑，都可能被用来攻击你」；未见弗纳尔道歉，新浪自媒体称其拒绝删帖道歉。线索中的名字「Kamil」有误，应为 Tomasz Fornal。是否构成「成规模网民指称」及是否属于范围（针对城市环境的贬损）需人工判断。wording 为自媒体文章所引网民评论。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "2026-08-cheng-li-wun-kumamoto-donation",
+      "date": "2026-08",
+      "target": {
+        "zh": "郑丽文（中国国民党主席）",
+        "en": "Cheng Li-wun (Chairwoman of the Kuomintang)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "7月28日日本熊本7.1级地震后，以个人名义捐款新台币100万元，7月31日赴日本台湾交流协会台北事务所递交慰问函；被大陆网民指日期影射731部队，并质问为何不捐广西水灾",
+        "en": "After the magnitude 7.1 Kumamoto earthquake on 28 July, she personally donated NT$1 million and on 31 July delivered a condolence letter at the Japan-Taiwan Exchange Association's Taipei office; mainland netizens claimed the date alluded to Unit 731 and asked why she had not donated for the Guangxi floods"
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国大陆社交媒体网民（微博、抖音、小红书）",
+            "en": "Mainland Chinese social media users (Weibo, Douyin, Xiaohongshu)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "令祖國人心寒",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Focus Taiwan（中央社）",
+          "title": "KMT chair donates NT$1 million to Kumamoto earthquake relief",
+          "url": "https://focustaiwan.tw/politics/202607310017",
+          "date": "2026-07-31",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "KMT chairwoman donates NT$1m to quake-hit Japan",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/08/01/2003861758",
+          "date": "2026-08-01",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "自由时报",
+          "title": "捐款熊本=媚日辱華？ 中國小粉紅怒轟國民黨「支持731部隊」",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5529441",
+          "date": "2026-08-05",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "镜周刊（镜新闻）",
+          "title": "熊本震災鄭麗文自掏百萬捐款　小粉紅見日期怒槓辱華：廣西水災怎不捐",
+          "url": "https://www.mirrormedia.mg/external/mnews_20260806nm005",
+          "date": "2026-08-06",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "网易号（趣味八卦）",
+          "title": "日本地震，郑丽文捐款数额是赖清德五倍，日方给了她一项特别待遇",
+          "url": "https://www.163.com/dy/article/L3HCSMC505566B5L.html",
+          "date": "2026-08-05",
+          "role": "accusation",
+          "format": "article"
+        }
+      ],
+      "review_note": "待审：1) 捐款事实（7月31日、新台币100万元）已由中央社、台北时报证实，但台媒报道里没有批评。2) 大陆网民批评只有自由时报、镜周刊两家台媒报道，都转述日本 YouTuber「小郑」的说法，加上镜周刊引了郑丽文脸书下的简体留言（「敌我不分」「卖国求荣」「不配当中国人」），网民批评有多大规模没法独立核实；wording「令祖國人心寒」取自自由时报转述。3) 网易号文章称参考了环球网「郑丽文“731”当天捐日百万被批 忘了父是抗战远征军」，但在 huanqiu.com 没搜到原文，未确认有官媒报道。4) 未见官方表态，也没有惩罚性后果；郑丽文本人没有回应，只有侯友宜在受访时间接回应。5) 线索写的是 2026-08：捐款在7月31日，批评报道见于8月5–6日，date 暂记 2026-08。另外要判断：对象是统派政党主席，批评来自民间网民而非官方动员，是否符合「官方或官方默许下煽动民族主义」这一实质要求，请审核。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "2026-07-andrea-kiewel-zdf",
+      "date": "2026-07-12",
+      "target": {
+        "zh": "安德里亚·基韦尔（Andrea Kiewel，德国电视二台《电视花园》主持人）",
+        "en": "Andrea Kiewel (presenter of ZDF's Fernsehgarten)"
+      },
+      "target_type": "tv",
+      "region": {
+        "zh": "德国",
+        "en": "Germany"
+      },
+      "trigger": {
+        "zh": "7月12日《电视花园》直播中把一张日文宝可梦卡片称作中文卡片，随后笑着说「Ching Chong Chang」模仿读字",
+        "en": "During the 12 July live broadcast of Fernsehgarten she called a Japanese Pokémon card Chinese, then laughed and said \"Ching Chong Chang\" as if reading the characters"
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "德国社交媒体用户（含东亚裔）",
+            "en": "German social media users (including people of East Asian descent)"
+          },
+          "tier": "online"
+        },
+        {
+          "name": {
+            "zh": "观察者网",
+            "en": "Guancha.cn (Observer)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "日常生活中的种族主义",
+      "consequences": {
+        "zh": "ZDF发表声明称该言论系直播中脱口而出、「绝无种族歧视之意」，并称基韦尔对此表示遗憾并道歉；柏林社民党议员马塞尔·霍普要求ZDF责令其参加反种族主义培训（未见ZDF回应）",
+        "en": "ZDF issued a statement saying the spontaneous remark was \"in no way meant to be racist\" and that Kiewel \"regrets her words and apologises for them\"; SPD Berlin legislator Marcel Hopp demanded that ZDF require her to attend anti-racism training (no ZDF response reported)"
+      },
+      "topic_tags": [
+        "stereotype"
+      ],
+      "outcome_tags": [
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "weekend.at",
+          "title": "\"Ching Chong Chang\": Kiewel sorgt für Rassismus-Eklat im ZDF",
+          "url": "https://www.weekend.at/promitalk/andrea-kiewel-ching-chong-chang-zdf-fernsehgarten-entschuldigung",
+          "date": "2026-07-13",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "澎湃新闻·澎湃号（观察者网）",
+          "title": "德国主持人节目中脱口而出辱华词语\"ching chong\"",
+          "url": "https://www.thepaper.cn/newsDetail_forward_33594036",
+          "date": "2026-07-15",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "凤凰网（观察者网）",
+          "title": "德国主持人节目中脱口而出辱华词语“ching chong”",
+          "url": "https://news.ifeng.com/c/8unbF8MfE8o",
+          "date": "2026-07-16",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "kino.de",
+          "title": "Nach Skandal-Aussage beim „ZDF-Fernsehgarten“: Andrea Kiewel soll eine Antirassismus-Weiterbildung machen",
+          "url": "https://www.kino.de/news/nach-skandal-aussage-beim-zdf-fernsehgarten-andrea-kiewel-soll-eine-antirassismus-weiterbildung-machen--01KY55HV07SKXK855AX1TE0BWA",
+          "date": "2026-07-30",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "疑点：批评与道歉均发生在德国国内反种族主义语境，指称方不是中国官方、官媒或成规模中国网民；中文报道只有观察者网（标题称「辱华词语」，经澎湃号、凤凰大风号转载），未见微博热搜或央级官媒报道。按「实质」条款（官方或官方默许下的民族主义动员）倾向 out_of_scope；若档案收录由外国舆论促成的涉华道歉，可改 publish。缺原始节目片段链接（据报道回放仍在ZDF Mediathek）和ZDF声明原帖（据报道发在Instagram Reel评论区）。wording 为德国网民原话的中文转述（澎湃号文）。〔2026-12-30 用户批准〕",
+      "added": "2026-12-30"
+    },
+    {
       "id": "2026-06-lululemon-great-wall-drum",
       "date": "2026-06",
       "target": {
@@ -1263,6 +2225,235 @@
       ],
       "review_note": "收录依据：《环球时报》报道批评者认为在中国地标使用日本鼓「inappropriate and even insulting」，乐手许洋称其「stirred national historical memories」，微博话题6月15日阅读超5000万；CNN报道部分网民将其与日本帝国主义和战争暴行联系。品牌营销活动中的表演内容，按「广告营销」收录。日期：争议约始于6月初（具体日期未在已打开出处中核实），定为2026-06；活动本身为5月30日，致歉为6月16日。《环球时报》主要转述网民和乐手批评，本身未直接定性。缺lululemon微博致歉原帖与朱一龙工作室声明原帖（据腾讯/新黄河转述）。SCMP、Malay Mail 报道打开失败（403），未引用。",
       "added": "2026-12-26"
+    },
+    {
+      "id": "2026-04-sanae-takaichi-yasukuni-offering",
+      "date": "2026-04-21",
+      "target": {
+        "zh": "高市早苗（日本首相）",
+        "en": "Sanae Takaichi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "春季例大祭期间以「内阁总理大臣」名义向靖国神社供奉「真榊」祭品，本人未参拜",
+        "en": "Sent a 'masakaki' offering to Yasukuni Shrine in her capacity as Prime Minister during the spring festival, without visiting in person"
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人郭嘉昆",
+            "en": "MFA spokesperson Guo Jiakun"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "坚决反对、严厉谴责",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2026年4月21日外交部发言人郭嘉昆主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202604/t20260421_11896396.shtml",
+          "date": "2026-04-21",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2026年4月22日外交部发言人郭嘉昆主持例行记者会",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/202604/t20260422_11897449.shtml",
+          "date": "2026-04-22",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新华网",
+          "title": "日方有关靖国神社的消极动向引发广泛批评",
+          "url": "https://www.news.cn/20260422/92edc7b0d35243589f0ec22707842028/c.html",
+          "date": "2026-04-22",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "星岛头条",
+          "title": "高市早苗向靖国神社供奉祭品 外交部：严厉谴责日方消极动向",
+          "url": "https://www.stheadline.com/zh-hans/realtime-world/3564152/高市早苗向靖国神社供奉祭品-外交部严厉谴责日方消极动向",
+          "date": "2026-04-21",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。与待审中的 2026-10-sanae-takaichi-yasukuni-offering（秋季供奉）同一疑点：例行供奉加例行外交抗议，可能属一般性外交抗议。外交部 4/21 实录原话为「中方坚决反对、严厉谴责日方有关靖国神社的消极动向，已向日方提出严正交涉、强烈抗议」，答复对象是「日方」，高市之名只出现在记者提问中；4/22 实录点了「高市」，但指的是其涉台言论，不是供奉。新华社 4/22 报道借日本评论人之口批评她本人，但导语称她 4/22 又供奉「玉串料」、正文又称由有村治子代为供奉，前后矛盾。无惩罚性后果，未见网民动员报道。未打开供奉的原始报道（trigger 缺）。建议与秋季那条一并决定。〔2026-12-30 用户批准〕"
+    },
+    {
+      "id": "2026-02-the-rampage-soldier-love",
+      "date": "2026-02-08",
+      "target": {
+        "zh": "THE RAMPAGE from EXILE TRIBE（日本男子舞蹈演唱组合）",
+        "en": "THE RAMPAGE from EXILE TRIBE (Japanese dance and vocal group)"
+      },
+      "target_type": "music",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "2023 年 12 月 22 日该组合在电视节目中表演〈SOLDIER LOVE〉，舞蹈中有一个敬礼动作",
+        "en": "On 22 December 2023 the group performed \"SOLDIER LOVE\" on a TV programme; the choreography included a salute gesture"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国军网",
+            "en": "China Military Online"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "敬礼动作让人想起纳粹礼",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "中国日报网（来源：中国军网）",
+          "title": "他们的勾当——警惕日本军国主义在文体领域的渗透",
+          "url": "https://cn.chinadaily.com.cn/a/202602/08/WS698850c9a310942cc499ecd7.html",
+          "date": "2026-02-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "北京日报客户端（京报网）",
+          "title": "宝可梦、柯南、张本智和，被中国军网点名",
+          "url": "https://news.bjd.com.cn/2026/02/08/11572935.shtml",
+          "date": "2026-02-08",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "点名张本智和参拜风波　中国军网：日本军国主义借偶像渗透青少年",
+          "url": "https://global.hk01.com/即时中国/60320515/点名张本智和参拜风波-中国军网-日本军国主义借偶像渗透青少年",
+          "date": "2026-02-09",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。范围存疑：中国军网 2026-02-08 评论把该组合放在「日本军国主义在文体领域的渗透」框架下列举，指称内容是动作「让人想起纳粹礼」，并未说它冒犯中国或中国人；2023 年原争议据搜索摘要来自日韩网民（相关报道未打开）。未找到中国网民针对该组合的成规模批评，也没有后果。未打开原表演视频，缺原始言行出处。〔2026-12-30 用户批准〕"
+    },
+    {
+      "id": "2026-01-tomokazu-harimoto-togo-shrine",
+      "date": "2026-01-02",
+      "target": {
+        "zh": "张本智和（日本乒乓球运动员）",
+        "en": "Tomokazu Harimoto (Japanese table tennis player)"
+      },
+      "target_type": "sport",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "2024 年巴黎奥运会前，网传张本智和与石川佳纯参拜供奉东乡平八郎的东乡神社（照片真伪未证实）",
+        "en": "Before the 2024 Paris Olympics, images circulated online purporting to show Harimoto and Kasumi Ishikawa visiting Togo Shrine, dedicated to Admiral Togo Heihachiro (authenticity unverified)"
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《学习时报》（许恒兵署名文章）",
+            "en": "Study Times (article by Xu Hengbing)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国军网",
+            "en": "China Military Online"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国社交媒体网民",
+            "en": "Chinese social media users"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "参拜供奉侵略战争战犯的东乡神社",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "新浪财经（转载《学习时报》2026年1月2日第2版）",
+          "title": "警惕日本军国主义在文体领域的渗透",
+          "url": "https://cj.sina.com.cn/articles/view/1887344341/707e96d502001pi4c",
+          "date": "2026-01-02",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国日报网（来源：中国军网）",
+          "title": "他们的勾当——警惕日本军国主义在文体领域的渗透",
+          "url": "https://cn.chinadaily.com.cn/a/202602/08/WS698850c9a310942cc499ecd7.html",
+          "date": "2026-02-08",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "点名张本智和参拜风波　中国军网：日本军国主义借偶像渗透青少年",
+          "url": "https://global.hk01.com/即时中国/60320515/点名张本智和参拜风波-中国军网-日本军国主义借偶像渗透青少年",
+          "date": "2026-02-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "NOWnews今日新聞",
+          "title": "早田希娜奧運後要去「特攻博物館」被中國罵爆！張本智和慘遭炎上",
+          "url": "https://www.nownews.com/news/6495579",
+          "date": "2024-08-14",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。①关键事实未证实：NOWnews 称网传参拜照片、视频「真偽並未被證實」，未找到张本或石川本人回应。②日期：网民首次指称在 2024-08（NOWnews），官媒首次点名为《学习时报》2026-01-02，现按官媒日期记录；《学习时报》原报未打开，只读了新浪转载。③出处表述矛盾：《学习时报》称东乡神社「供奉侵略战争战犯」，中国军网称「供奉日本侵略者东乡平八郎」；东乡平八郎 1934 年去世，一般不列为东京审判战犯。④石川佳纯同时被点名，可考虑合并或另立条目。无后果。〔2026-12-30 用户批准〕"
     },
     {
       "id": "2025-11-sanae-takaichi",
@@ -7692,6 +8883,476 @@
       "review_note": "历史回填。date 取参拜当天 8 月 13 日：外交部发言人当天下午答记者问、副部长王毅当天约见日本驻华大使阿南惟茂交涉，均为当日最早且最权威的表态。wording 出自外交部发言人答问原句「伤害了中国人民和亚洲广大受害国人民的感情」，全句 20 字超出 15 字上限，故用省略号节录；王毅交涉辞同句。未在外交部官网找到 2001 年答问的原始实录，指称原文据新浪转载的中国新闻网、中国日报网站、新华网当日稿件；中国日报网站稿称章启月「在一份声明中」作此表述，中新网稿为问答体，两者文字一致。原始言行未找到参拜现场视频，用《日本时报》刊登的小泉谈话译文代替；日本首相官邸与外务省的原始页面未能打开。全国人大外委会谈话用的是「伤害了……亚洲各国人民的感情」，《人民日报》评论员文章称「极大地伤害了中国人民的感情」。没有道歉、下架等后果，故省略 consequences。小泉 2006 年 8 月 15 日的参拜另成一条。"
     },
     {
+      "id": "2001-05-chen-shui-bian-new-york-transit",
+      "date": "2001-05-22",
+      "target": {
+        "zh": "陈水扁（台湾地区领导人）",
+        "en": "Chen Shui-bian (leader of Taiwan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "2001 年 5 月 21 日出访拉美途中「过境」纽约，与约 20 名美国众议员会面共进晚餐，次日会见纽约市长朱利安尼。",
+        "en": "On May 21, 2001, en route to Latin America, he made a 'transit' stop in New York, where he met and dined with about 20 US congressmen, and the next day met New York Mayor Rudolph Giuliani."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人朱邦造",
+            "en": "MFA spokesperson Zhu Bangzao"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国驻美国大使杨洁篪",
+            "en": "Chinese Ambassador to the US Yang Jiechi"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国日报网站",
+            "en": "China Daily website"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "人民网",
+            "en": "People's Daily Online"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "大肆兜售其分裂主张",
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "新浪网（人民网稿）",
+          "title": "“台独”“藏独”同流合污 陈水扁达赖相见恨晚",
+          "url": "https://news.sina.com.cn/c/260058.html",
+          "date": "2001-05-24",
+          "tier": "state_media",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（新华网稿）",
+          "title": "朱邦造：中国坚决反对美国允许陈水扁“过境”",
+          "url": "https://news.sina.com.cn/c/258995.html",
+          "date": "2001-05-22",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国日报网站稿）",
+          "title": "朱邦造：我国强烈反对美政府允许陈水扁“过境”",
+          "url": "https://news.sina.com.cn/c/258853.html",
+          "date": "2001-05-22",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（新华网稿）",
+          "title": "驻美大使就美国干涉我内政向美提出严正交涉",
+          "url": "https://news.sina.com.cn/c/261569.html",
+          "date": "2001-05-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "World Wide Religious News（路透社稿）",
+          "title": "China blasts U.S. for hosting Taiwan's Chen, Dalai",
+          "url": "https://wwrn.org/articles/12954",
+          "date": "2001-05-22",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "China Mad At Meetings",
+          "url": "https://www.cbsnews.com/news/china-mad-at-meetings",
+          "date": "2001-05-21",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "历史回填。外交部发言人朱邦造 5 月 22 日记者会答问点名陈水扁（新华网、中国日报网站两家报道一致，路透社同日报道亦引其表态）：称美方「执意允许陈水扁在美国“过境”」「助长了“台独”势力的嚣张气焰」，中方「强烈不满和坚决反对」；中国日报网站稿另以记者口吻称陈水扁是「十足的“台独”分子」、5 月 3 日接受《今日美国》采访「大放厥词」。驻美大使杨洁篪 5 月 24 日约见美副国务卿格罗斯曼交涉（新华网），称陈水扁「借机进行了一系列公开活动，大肆兜售其分裂主张」，并称「中国政府和人民对此表示强烈愤慨」、美方做法是「对中国人民的挑衅」；wording 取杨洁篪直接指向陈水扁的一句。人民网 5 月 24 日文章称陈水扁若「以洋拒统」将成为「灾难制造者和历史罪人」。注意：官方抗议的主要对象是美国政府，陈水扁作为被点名的行为人收录；如审稿认为应视作对美国政府的一般外交抗议，可改判。date 取朱邦造记者会日期；CBS 5 月 21 日（美东时间）报道已引朱邦造批评过境，说明 5 月 21 日北京时间可能已有表态，未找到中文原文。原始言行（过境细节）用人民网驻美记者报道代替，未找到美方或台方原始记录。无惩罚性后果，consequences 省略。"
+    },
+    {
+      "id": "2001-04-fusosha-history-textbook",
+      "date": "2001-04-03",
+      "target": {
+        "zh": "扶桑社《新历史教科书》（新历史教科书编纂会编写）",
+        "en": "Fusosha's 'New History Textbook' (written by the Japanese Society for History Textbook Reform)"
+      },
+      "target_type": "book",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "2001 年 4 月 3 日，日本文部科学省公布 2002 年版初中历史教科书审定结果，由「新历史教科书编纂会」编写、扶桑社出版的教科书经修改后审定合格。",
+        "en": "On April 3, 2001 Japan's education ministry announced the results of its screening of 2002 junior high history textbooks; the textbook written by the Japanese Society for History Textbook Reform and published by Fusosha passed after revisions."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人朱邦造",
+            "en": "MFA spokesperson Zhu Bangzao"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国驻日本大使陈健",
+            "en": "Chen Jian, Chinese Ambassador to Japan"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "教育部发言人",
+            "en": "Spokesperson of the Ministry of Education"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "对所有亚洲受害国人民感情的侮辱",
+      "consequences": {
+        "zh": "朱邦造对日本政府放行该书表示「强烈的愤慨和不满」，要求日方纠正书中错误；陈健称该书「用心险恶，基础反动」，是「对中国人民反对外来侵略正义事业的侮辱」；教育部发言人称中国教育界「深感愤慨」。",
+        "en": "Zhu expressed 'strong indignation and dissatisfaction' that Japan let the book through and urged Japan to correct its errors; Chen said the book was 'sinister in intent and reactionary in foundation' and 'an insult to the Chinese people's just cause of resisting foreign aggression'; the Ministry of Education spokesperson said China's education community was 'deeply indignant'."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "中央研究院人文社会科学研究中心（黄自进译）",
+          "title": "日本中學新版歷史教科書摘譯",
+          "url": "https://www.rchss.sinica.edu.tw/files_news/1203_08a3da26.pdf",
+          "date": "2005-03-09",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国新闻网稿）",
+          "title": "中国对日本审定通过歪曲历史的教科书强烈不满",
+          "url": "https://news.sina.com.cn/c/222684.html",
+          "date": "2001-04-03",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（人民网稿）",
+          "title": "我驻日大使谴责美化历史的日本右翼新历史教科书通过审定",
+          "url": "https://news.sina.com.cn/c/222472.html",
+          "date": "2001-04-03",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（新华网稿）",
+          "title": "陈健大使强烈谴责日本文部科学省审定通过历史教科书",
+          "url": "https://news.sina.com.cn/w/222686.html",
+          "date": "2001-04-03",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中国青年报稿）",
+          "title": "中国驻日本大使斥责日本右翼教科书用心险恶",
+          "url": "https://news.sina.com.cn/c/222811.html",
+          "date": "2001-04-04",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国政府网（国务院公报 2001 年第 14 号）",
+          "title": "教育部发言人2001年4月3日发表谈话",
+          "url": "https://www.gov.cn/gongbao/content/2001/content_60732.htm",
+          "date": "2001-04-03",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部",
+          "title": "发言人就日本历史教科书问题答记者问",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_676836/fyrygth_676844/200102/t20010222_9301623.shtml",
+          "date": "2001-02-22",
+          "tier": "official",
+          "role": "report",
+          "format": "transcript"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "历史回填。外交部发言人 4 月 3 日谈话只称「日本右翼学者编撰」的教科书，未点名编写团体；同日驻日大使陈健的记者会点名「编撰会」（新华网）/「新历史教科书编纂会」（人民网），故按书籍收录。外交部官网 4 月 3 日谈话原页（t3952）打开时显示系统维护，内容据中新网稿（新浪转载）；陈健表态有新华网、人民网、中国青年报三家报道，内容一致。另附外交部 2001-02-22 答记者问（审定前，提问点名「编写新历史教科书之会」，答问称「日本右翼团体处心积虑地炮制历史教科书」，并称该问题「涉及……亚洲各受害国人民的感情」），作背景。扶桑社出版、「新历史教科书编纂会」编纂及 4 月 3 日审定合格据中研院黄自进译文导言（PDF 无发布日期，date 填 PDF 元数据修改日期 2005-03-09，存疑）；导言另称中国大陆及韩国政府曾逐条列举要求修改内容，具体修改要求未找到原文。英文团体名为通行译名。后续（日方是否修改、采用率）未核实，outcome_tags 记 none。"
+    },
+    {
+      "id": "2001-03-kobayashi-on-taiwan",
+      "date": "2001-03-01",
+      "target": {
+        "zh": "小林善纪漫画《台湾论》",
+        "en": "Yoshinori Kobayashi's manga On Taiwan (Taiwan-ron)"
+      },
+      "target_type": "book",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "日本漫画家小林善纪的《台湾论》中文版于 2001 年 2 月在台湾出版，书中称台湾「慰安妇」是自愿的，并引述许文龙等人肯定日本殖民统治的言论。",
+        "en": "The Chinese edition of Japanese cartoonist Yoshinori Kobayashi's On Taiwan went on sale in Taiwan in February 2001; it presented Taiwanese 'comfort women' as volunteers and quoted figures such as Hsu Wen-lung praising Japanese colonial rule."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国务院台湾事务办公室新闻发言人张铭清",
+            "en": "Zhang Mingqing, spokesperson of the State Council Taiwan Affairs Office"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "美化日本对台湾的殖民主义统治",
+      "consequences": {
+        "zh": "在台湾，妇女救援基金会发起拒买《台湾论》连署，新党「立委」到书店和出版社抗议要求下架；3 月 2 日台湾「内政部」以危害公共安全为由宣布禁止小林善纪 3 月 8 日入境，遭批评侵犯言论自由，3 月 23 日解除禁令。台湾「新闻局」称无法律依据禁书。",
+        "en": "In Taiwan the Taipei Women's Rescue Foundation launched a petition to boycott the book and New Party legislators protested at bookstores and the publisher demanding it be pulled; on March 2 the Ministry of the Interior announced it would bar Kobayashi from visiting on March 8 as a threat to public safety, drew criticism on free-speech grounds, and lifted the ban on March 23. The Government Information Office said there was no legal basis to ban the book."
+      },
+      "topic_tags": [
+        "history",
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "boycott",
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "Taipei Times",
+          "title": "Japan's `On Taiwan' comic attacked",
+          "url": "https://www.taipeitimes.com/News/local/archives/2001/02/22/0000074688",
+          "date": "2001-02-22",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中国政府网（国务院公报 2001 年第 14 号）",
+          "title": "国务院台办新闻发言人2001年3月1日答记者问",
+          "url": "https://www.gov.cn/gongbao/content/2001/content_60733.htm",
+          "date": "2001-03-01",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新浪网（法制日报稿）",
+          "title": "历史不容抹煞 分裂必遭唾弃--《台湾论》出台的前前后后",
+          "url": "http://news.sina.com.cn/c/202732.html",
+          "date": "2001-03-08",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Kobayashi banned from Taiwan",
+          "url": "https://www.taipeitimes.com/News/front/archives/2001/03/03/0000075939",
+          "date": "2001-03-03",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Interior ministry decides to lift ban on controversial Japanese writer",
+          "url": "https://www.taipeitimes.com/News/local/archives/2001/03/24/0000078853",
+          "date": "2001-03-24",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "日本右翼漫画《台湾论》严重扭曲慰安妇史实",
+          "url": "https://www.chinanews.com.cn/2001-02-21/26/72023.html",
+          "date": "2001-02-21",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "历史回填。线索日期 2001-02 是中文版出版月份（法制日报称 2 月 7 日面世，Taipei Times 称 2 月初）；大陆官方最早的点名指称为国台办 3 月 1 日答记者问，故 date 取 2001-03-01，id 用 2001-03。答问原文见国务院公报，发言人姓名据法制日报（新浪转载）。台湾方面的入境禁令和拒买连署出自台湾当局和民间团体，原因是该书的慰安妇及美化殖民统治内容，不是大陆指称方的施压，列为后续。未查到外交部就此书表态。日本时报关于入境禁令的报道需付费，未能打开。"
+    },
+    {
+      "id": "2001-03-hsu-wen-lung",
+      "date": "2001-03-01",
+      "target": {
+        "zh": "许文龙（奇美集团创办人、时任台湾「总统府资政」）",
+        "en": "Hsu Wen-lung (Chi Mei Group founder, then presidential adviser in Taiwan)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "小林善纪《台湾论》引述许文龙称台湾「慰安妇」均为自愿，2 月 25 日他又发表声明称「慰安妇」是因家境贫困被父母卖给中介。",
+        "en": "Kobayashi's On Taiwan quoted Hsu as saying all Taiwanese 'comfort women' were voluntary; on Feb 25 he issued a statement saying they had been sold to brokers by impoverished parents."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国务院台湾事务办公室新闻发言人张铭清",
+            "en": "Zhang Mingqing, spokesperson of the State Council Taiwan Affairs Office"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "完全暴露了他背叛民族的丑恶面目",
+      "consequences": {
+        "zh": "在台湾，在野党「立委」和妇女团体要求他辞去「总统府资政」，「爱国同心会」等团体 2 月 23 日到奇美台北营业处抗议；许文龙未道歉，仍坚持其说法。",
+        "en": "In Taiwan, opposition legislators and women's groups demanded he resign as presidential adviser, and groups including the Patriot Association protested at Chi Mei's Taipei office on Feb 23; Hsu did not apologise and stood by his remarks."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Taipei Times",
+          "title": "Women were `legally sold,' Shi says",
+          "url": "https://www.taipeitimes.com/News/local/archives/2001/02/27/0000075367",
+          "date": "2001-02-27",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中国政府网（国务院公报 2001 年第 14 号）",
+          "title": "国务院台办新闻发言人2001年3月1日答记者问",
+          "url": "https://www.gov.cn/gongbao/content/2001/content_60733.htm",
+          "date": "2001-03-01",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新浪网（法制日报稿）",
+          "title": "历史不容抹煞 分裂必遭唾弃--《台湾论》出台的前前后后",
+          "url": "http://news.sina.com.cn/c/202732.html",
+          "date": "2001-03-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "日本右翼漫画《台湾论》严重扭曲慰安妇史实",
+          "url": "https://www.chinanews.com.cn/2001-02-21/26/72023.html",
+          "date": "2001-02-21",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "历史回填。线索月份 2001-03 与国台办 3 月 1 日答问一致。国台办原文点名许文龙，称其「歪曲历史，颠倒是非，为军国主义张目，对台湾同胞横加诬蔑」，wording 取其后半句；发言人姓名据法制日报。许文龙的言论内容据 Taipei Times（拼作 Shi Wen-lung，称 Presidential advisor）和法制日报，2 月 25 日为声明日期（法制日报称记者会，Taipei Times 称送交研讨会的声明，表述有出入，trigger 写作「声明」）。辞去资政的要求与抗议出自台湾在野党和民间团体；已打开的页面里没有他辞职或道歉的记录，outcome_tags 记 none。未查到大陆对奇美集团采取惩罚措施的可信报道。"
+    },
+    {
+      "id": "2001-01-tiananmen-papers",
+      "date": "2001-01-09",
+      "target": {
+        "zh": "《六四真相》（英文版《天安门文件》，张良编，黎安友、林培瑞编辑）",
+        "en": "The Tiananmen Papers (compiled by 'Zhang Liang', edited by Andrew J. Nathan and Perry Link)"
+      },
+      "target_type": "book",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "2001 年 1 月，由化名「张良」者提供、美国学者黎安友与林培瑞编辑的《天安门文件》由 PublicAffairs 出版，收录据称从中国偷带出的 1989 年中共高层内部文件。",
+        "en": "In January 2001 PublicAffairs published The Tiananmen Papers, edited by US scholars Andrew Nathan and Perry Link from material supplied by the pseudonymous 'Zhang Liang', presented as internal 1989 leadership documents smuggled out of China."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人朱邦造",
+            "en": "MFA spokesperson Zhu Bangzao"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "disrupt China by the despicable means of fabricating materials",
+      "consequences": {
+        "zh": "中国官方媒体起初未作报道，并屏蔽刊载摘录的网站；朱邦造称党对 1989 年事件的「正确结论」不会改变。2001 年 3 月 6 日外长唐家璇在全国人大记者会上称书中文件是「出于非常恶毒的政治动机」故意编造的。",
+        "en": "Chinese state media initially did not report the book and websites carrying excerpts were censored; Zhu said the Party's 'correct conclusion' on 1989 would not change. On March 6, 2001 Foreign Minister Tang Jiaxuan told an NPC press conference the documents were 'sheer fabrications intentionally engineered by some people out of very vicious political motives'."
+      },
+      "topic_tags": [
+        "regime",
+        "history"
+      ],
+      "outcome_tags": [
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "CBS News（美联社稿）",
+          "title": "China: Tiananmen Papers Fake",
+          "url": "https://www.cbsnews.com/news/china-tiananmen-papers-fake",
+          "date": "2001-01-08",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Irish Times",
+          "title": "China says papers `fabricated'",
+          "url": "https://www.irishtimes.com/news/china-says-papers-fabricated-1.268458",
+          "date": "2001-01-10",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "PBS Frontline",
+          "title": "Memory Of Tiananmen - The Tiananmen Papers | The Tank Man | FRONTLINE | PBS",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/tankman/cron/papers.html",
+          "date": "2006-04-11",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Book About China Is Denounced",
+          "url": "https://www.cbsnews.com/news/book-about-china-is-denounced",
+          "date": "2001-03-06",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "历史回填。线索称《六四真相》，即《天安门文件》的中文版书名；被指称的是 2001 年 1 月出版的英文版，中文版出版细节未核实。朱邦造表态经新华社发出，美联社（CBS 转载，美东时间 1 月 8 日）称为北京时间周二（1 月 9 日）凌晨，故 date 取 2001-01-09。未找到新华社中文原稿或外交部实录，指称原话据美联社/爱尔兰时报英文转述，wording 取英文；海外中文转述（人民报网站，非可信媒体，未采用）作「编造材料、歪曲事实」「搞乱中国」。朱邦造点名的是该书，未点名黎安友、林培瑞。outcome_tags 的 removed 指 PBS 所述政府屏蔽刊载摘录的网站；搜索摘要提到该书中英文版在大陆被禁，但未打开可核实的页面，未写入。"
+    },
+    {
       "id": "2000-10-gao-xingjian-nobel",
       "date": "2000-10-13",
       "target": {
@@ -7911,6 +9572,266 @@
       ],
       "added": "2026-12-21",
       "review_note": "历史回填。date 取 5 月 23 日：可口可乐中国公司证实停播、央视发言人称她是「台独支持者」均见于台北时报 5 月 24 日报道（文中「yesterday」）；同文说可口可乐「上周五」就接到通知，而上周五是 5 月 19 日、早于 5 月 20 日的就职典礼，这一时间矛盾未能澄清。wording 出自台北时报 6 月 3 日报道引述的新华社英文说法（「some listeners and viewers demanded that stations stop showing Chang Hui-mei」）；新华社中文原稿未找到，中央社 2018 年回顾稿称新华社当时引述央视、中央人民广播电台负责人说大陆民众「强烈反应」、「顺应民意」暂停播出，两家报道一致。accuser_tier 定为 state_media：没有找到具名官方机构的公开表态，「上面」的指令来源不明。缺口：未找到就职典礼演唱的原始视频或官方记录，原始言行环节没有出处（台北时报、中央社均报道了演唱一事）；央视发言人原话与新浪网民留言只见于台北时报转述（疑为路透稿），未找到新浪原帖；张惠妹本人当时的回应未找到。北京方面的说法前后不一：新华社称因观众要求暂停播出，海协会（经冯沪祥转述，中关村在线转载稿来源报纸不明）称与版权纠纷有关，国台办 2004 年称从未下令封杀（据中央社转述，未找到国台办原文）。本次检索额度用尽，没能继续查找人民网、新华网 2000 年原稿和路透/美联社原文。"
+    },
+    {
+      "id": "2000-05-wu-bai-inauguration",
+      "date": "2000-05",
+      "target": {
+        "zh": "伍佰（歌手）",
+        "en": "Wu Bai (singer)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "据台北时报报道，他在 2000 年 5 月陈水扁就任中华民国总统时演唱。",
+        "en": "According to the Taipei Times, he sang at Chen Shui-bian's presidential inauguration in May 2000."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "未找到指称方",
+            "en": "No accuser found"
+          },
+          "tier": "online"
+        }
+      ],
+      "consequences": {
+        "zh": "台北时报 5 月 24 日报道，他在面向亚洲华语市场的 MTV 颁奖礼「音乐圣典」上的最佳男歌手奖被取消；就职典礼前夕，最受欢迎男歌手奖得主由伍佰改为张宇。报道没有说明原因。台北时报 2001 年 3 月称，他和张惠妹因在去年就职典礼上的演出曾在中国被禁，但禁令未经官方证实，伍佰的禁令此前已解除；他 2001 年 1 月赴北京领 Channel V 奖，3 月 31 日将在上海首次在大陆开演唱会。",
+        "en": "The Taipei Times reported on May 24 that his Best Male Singer award at the MTV Music Fest (音樂聖典), a ceremony for the Chinese-language market in Asia, had been cancelled, and that on the eve of the inauguration the Most Popular Male Singer award was changed from Wu Bai to Chang Yu; no reason was given. In March 2001 the Taipei Times said he and A-mei had once been banned in China because of their performances at the inauguration, although the bans were not officially confirmed, and that his ban had been lifted some time earlier; he received a Channel V award in Beijing in January 2001 and was to hold his first China concert in Shanghai on March 31."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "台北时报",
+          "title": "A-mei not `the real thing' in China after inauguration",
+          "url": "https://www.taipeitimes.com/News/front/archives/2000/05/24/0000037229",
+          "date": "2000-05-24",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "台北时报",
+          "title": "Pop singer Wubai to give first China performance ever",
+          "url": "https://www.taipeitimes.com/News/local/archives/2001/03/17/0000077874",
+          "date": "2001-03-17",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。1）找不到指称方：没有找到官方、官媒或成规模网民针对伍佰的批评原话。台北时报 5 月 24 日提到的网民愤怒针对的是张惠妹。accusers 写「未找到指称方」，accuser_tier 填 online 只是占位，不是核实结果，发布前必须补上或改掉。2）惩罚与涉华言行的因果核不清：台北时报 2000-05-24 只说奖项「cancelled」，又说就职典礼「前夕」最受欢迎男歌手奖已改给张宇，这早于 5 月 20 日的演出，原因没有交代。音乐圣典是 MTV 的颁奖礼，不是大陆官方机构。2001-03-17 的报道才把禁令归因于就职演出，并说禁令「not officially confirmed」，也没有给出处。3）演出本身没核到：台北时报 2000-05-21 的就职报道《Taiwan stands up》没提到伍佰。trigger 只按 2001 年报道的笼统说法写。date 只能写到月。和 2000-05-a-mei-national-anthem 是同一背景下的不同人物，不算重复。如果找不到指称方或可信的因果报道，建议驳回（理由：无指称方，惩罚原因未经证实）。〔2026-12-30 用户批准〕"
+    },
+    {
+      "id": "2000-05-shintaro-ishihara-chinese-hitler",
+      "date": "2000-05",
+      "target": {
+        "zh": "石原慎太郎（东京都知事）",
+        "en": "Shintaro Ishihara (Governor of Tokyo)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "5 月 20 日在台北出席陈水扁就职典礼后对记者称，若江泽民发动战争以武力统一台湾，他就会成为「中国的希特勒」。",
+        "en": "On May 20, after attending Chen Shui-bian's inauguration in Taipei, he told reporters that if Jiang Zemin started a war to take Taiwan by force, he would be a 'Chinese Hitler'."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "人民日报（驻东京记者于青，转述日本外相批评）",
+            "en": "People's Daily (Tokyo correspondent Yu Qing, relaying the Japanese foreign minister's criticism)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "topic_tags": [
+        "taiwan",
+        "leader"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "The Japan Times",
+          "title": "Ishihara calls Jiang a 'Chinese Hitler'",
+          "url": "https://www.japantimes.co.jp/news/2000/05/21/national/ishihara-calls-jiang-a-chinese-hitler/",
+          "date": "2000-05-21",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像，第6版）",
+          "title": "森喜朗承认对华战争是侵略战争　日本外相批评石原言论失礼",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/2000/05/2000-05-24.htm#1247405",
+          "date": "2000-05-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Irish Times",
+          "title": "Jiang compared to Hitler",
+          "url": "https://www.irishtimes.com/news/jiang-compared-to-hitler-1.274492",
+          "date": "2000-05-24",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Nautilus Institute (NAPSNet，转述 Daily Yomiuri)",
+          "title": "NAPSNet Daily Report 26 May, 2000",
+          "url": "https://nautilus.org/napsnet/napsnet-daily-report/napsnet-daily-report-26-may-2000/",
+          "date": "2000-05-26",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。石原 5 月 20 日在台北的「中国的希特勒」言论本身有两处印证：Japan Times 2000-05-21（Mayumi Negishi 报道，照录其原话「If Jiang Zemin starts war to merge with Taiwan, he would be a Chinese Hitler」）和 NAPSNet 转述的 Daily Yomiuri 5 月 22 日报道。核心疑点：未找到中国官方（外交部、驻日使馆）或官媒对这句话的直接批评。逐日查了人民日报镜像 2000-05-16 至 06-14，只有 5 月 24 日第 6 版记者于青的东京电提到此事，内容是转述日本外相河野洋平批评石原「攻击中国领导人的言论」「失礼」，那是日本外相的批评，不是中方表态，故不填 wording。同期各篇外交部发言人答记者问都没有提石原。Irish Times 5 月 24 日报道只写石原「has infuriated China in the past」，没有中方回应。Japan Times 只说他出席就职典礼「has drawn ire from the Chinese government」。外交部 2000 年 5 月记者会实录、新华社电稿均未找到。若始终找不到中方指称原文，建议驳回。date 只写到月。没有惩罚性后果。与已收录的 1999-04-shintaro-ishihara 不是同一事件。〔2026-12-30 用户批准〕"
+    },
+    {
+      "id": "2000-01-higashinakano-osaka-rally",
+      "date": "2000-01-23",
+      "target": {
+        "zh": "东中野修道（亚细亚大学教授）",
+        "en": "Shudo Higashinakano (professor, Asia University)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "1 月 23 日在大阪国际和平中心「二十世纪最大的谎言——南京大屠杀的彻底检证」集会上作主讲，称南京没有发生对平民的屠杀。",
+        "en": "On Jan 23 he was the main speaker at the rally 'The Biggest Lie of the 20th Century: A Thorough Verification of the Nanjing Massacre' at Osaka International Peace Center, saying there had been no massacre of civilians at Nanjing."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "中国新闻社",
+            "en": "China News Service"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "一个右翼文人大放厥词",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Pacific Citizen（转载美联社稿）",
+          "title": "Emotional Protests Around Asia as Conference Denies Nanking",
+          "url": "https://pacificcitizen.org/wp-content/uploads/archives-menu/Vol.130_%2304_Jan_28_2000.pdf",
+          "date": "2000-01-28",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（新华社大阪 1 月 23 日电）",
+          "title": "针对右翼势力集会否定南京大屠杀　日本大阪民众表示强烈抗议　河野外相强调不能否定日军杀戮行为",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/2000/01/2000-01-24.htm",
+          "date": "2000-01-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "正义与邪恶的较量",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/2000/01/2000-01-31.htm",
+          "date": "2000-01-31",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（中新社稿）",
+          "title": "评论：一场否认“南京大屠杀”的闹剧",
+          "url": "https://news.sina.com.cn/comment/2000-1-26/56438.html",
+          "date": "2000-01-26",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（新华社南京 1 月 13 日电）",
+          "title": "日本右翼势力组织召开否认南京大屠杀反动集会　中日两国人民同声谴责强烈抗议",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/2000/01/2000-01-14.htm",
+          "date": "2000-01-14",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（新华社北京 1 月 18 日电）",
+          "title": "外交部发言人发表谈话",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/2000/01/2000-01-19.htm",
+          "date": "2000-01-19",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报",
+          "title": "是谁在制造谎言",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/2000/01/2000-01-24.htm",
+          "date": "2000-01-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "Spokesman Zhu Bangzao's Remarks on the Denial of War-time Atrocities inside Japan",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/gjhdq_665435/2675_665437/2721_663446/2725_663454/202406/t20240607_11409068.html",
+          "date": "2000-11-15",
+          "tier": "official",
+          "role": "response",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（新华社北京 1 月 26 日电）",
+          "title": "唐家璇约见日本驻华大使再次表明我严正立场",
+          "url": "https://rmrb.zhouenlai.info/人民日报（1946-2003）/2000/01/2000-01-27.htm",
+          "date": "2000-01-27",
+          "tier": "official",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。范围存疑：官方表态都只针对集会或「日本右翼势力」，没有点东中野的名。外交部发言人朱邦造 1 月 18 日称其企图是「伤害中国人民感情」，见人民日报 1-19；据美联社，他 1 月 23 日在电视上称该活动「harmed the feelings of the Chinese people」；唐家璇 1 月 26 日约见日本大使，见人民日报 1-27。点名东中野的只有官媒和官方转述：新华社 1-13 电引南京大屠杀纪念馆馆长朱成山，称他是集会「主要发言人之一」；新华社 1-23 电称他「重弹其……滥调」；人民日报 1-31 赵文的署名文章称「一个右翼文人大放厥词，……那个右翼文人叫东中野」；中新社评论称他是集会「主角」。因此 accuser_tier 取 state_media，外交部的两条出处只作背景。如果改为按集会或主办团体「纠正战争资料偏向展示会」收录，级别应为 official，但这个团体不是公众人物或作品，按第二节不收录。动员确实发生了：南京史学界、司法界、教育界、新闻出版界集会，大中学生签名声讨，幸存者集会（人民日报 1-17、1-21）。但东中野本人没有受到下架、道歉、制裁等后果，outcome 记 none。date 取 1 月 23 日：集会当天、新华社大阪电和外交部电视表态都是这一天。外交部英文页面只标「Updated: November 15, 2000」，原始发布日期核不了，source.date 暂按页面所示填写。缺口：东中野的原话只见美联社转述（Pacific Citizen 转载，「There was no massacre of civilians at Nanjing」），没找到集会录像或日文原始报道。Japan Times 1-18 和 1-25 两篇（后者报道中国副总领事称集会损害大阪申奥）付费打不开，没有列入。外交部 1 月 23 日中文原稿没找到。按第二节「指称方点名了某位公众人物的，按该人物收录」，官媒点名批评可视为满足触发要件 1，倾向建议批准；但他本人无后果、官方未点名，请审核决定。〔2026-12-30 用户批准〕"
     },
     {
       "id": "1999-07-lee-teng-hui-two-states",
@@ -8165,6 +10086,52 @@
       "review_note": "历史回填。首选《天浴》因出处太薄、且属规避审查而非涉华冒犯，改用备选（见报告）。date 取 11 月 11 日外交部发言人朱邦造发表谈话之日（据《人民日报》11 月 12 日刊新华社北京 11 月 11 日电）；wording 照录该谈话原句「美方的所作所为……严重伤害了中国人民的感情」，驻美大使李肇星 11 日与《华盛顿时报》座谈时重复同句。该谈话同时抗议美国能源部长理查森访台并会见李登辉，以及美方「安排克林顿总统、副总统戈尔和国务卿奥尔布赖特会见达赖」；本条按克林顿收录，戈尔、奥尔布赖特、理查森未单列。白宫声明所列在座者为克林顿、戈尔与第一夫人，与新华社所称奥尔布赖特不完全一致，照各自原文记述。11 月 16 日江泽民在吉隆坡会见戈尔时重申对达赖的立场，列为后续。没有道歉、取消等后果，省略 consequences。《人民日报》原文据 rmrb.zhouenlai.info 数据库镜像，未找到人民网或外交部官网公开页；未找到路透、美联社、纽约时报对此次抗议的当时报道（搜索额度用尽，未能继续检索）。"
     },
     {
+      "id": "1998-06-nobukatsu-fujioka-nanjing",
+      "date": "1998-06-15",
+      "target": {
+        "zh": "藤冈信胜（东京大学教育学教授）等日本学者",
+        "en": "Nobukatsu Fujioka (professor of education, University of Tokyo) and other Japanese academics"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "6 月 12 日，藤冈信胜、独协大学教授中村（Akira Nakamura）等保守派学者在东京批评张纯如《南京大屠杀》一书，称未发现 1937 年 12 月日军屠杀南京平民的证据；藤冈称对用「屠杀」描述当时南京的事会非常谨慎。",
+        "en": "On June 12, conservative academics including Nobukatsu Fujioka and Dokkyo University professor Akira Nakamura criticised Iris Chang's The Rape of Nanking in Tokyo, saying they had found no evidence of a massacre of Chinese civilians in Nanjing in December 1937; Fujioka said he would be very cautious in using the term \"massacre\" for what happened."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人（报道未具名）",
+            "en": "MFA spokesperson (unnamed in report)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "Any denial or distortion of the war crimes",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "香港中文大学 Nanjing Massacre 网站「News Watch」转载法新社（AFP，北京 6 月 15 日电）及美联社（AP，东京 6 月 12 日电）",
+          "title": "News Watch",
+          "url": "https://humanum.arts.cuhk.edu.hk/NanjingMassacre/nmnwe98.html",
+          "date": "1998-06-15",
+          "role": "accusation",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。唯一已打开出处是香港中文大学网站转载的两则通讯社稿：AFP《China warns Japanese academics over massacre denial》（北京 6 月 15 日电，称中方「周一」驳斥否认南京大屠杀的一批日本学者，外交部发言人称「There are mountains of irrefutable proof of the war crimes」「Any denial or distortion of the war crimes ... is without foundation」）与 AP《Japan Revisionist Historians Attacked Iris Chang's Book》（东京 6 月 12 日电）。疑点：1) 发言人姓名未见，也未找到外交部记者会实录或中文原话，wording 为 AFP 英译；2) 不能确认发言人是否点名藤冈，AFP 只说「a group of Japanese academics」，藤冈、中村之名出自记者转述学者原话；3) 已逐日检索《人民日报》1998 年 6 月 1–30 日镜像，未见此表态或点名藤冈的报道（只见 6 月 12 日东史郎书讯、6 月 13 日《南京1937》被破坏报道）；4) AP 稿称中村表示并不否认有平民被杀，只质疑能否称「屠杀」，与「否认南京大屠杀」的线索表述有出入；5) 中村全名汉字未核；6) 无惩罚性后果，是否超出「一般性外交抗议」属范围存疑。需补：中文原话（新华社/外交部）、第二家独立报道。〔2026-12-30 用户批准〕"
+    },
+    {
       "id": "1998-05-pride-the-fateful-moment",
       "date": "1998-05-09",
       "target": {
@@ -8390,6 +10357,72 @@
       ],
       "added": "2026-12-25",
       "review_note": "历史回填。外交部发言人朱邦造的表态未找到中文原文（《人民日报》5 月 6 日外交部答问稿未收此段）；其内容据两处独立出处：Outlook（1998-05-09）称朱邦造指责费尔南德斯「seriously sabotaging」两国改善关系的气氛，并称其言论「absolutely ridiculous and unworthy of refutation」；Garver（《中国季刊》2001，引《北京周报》1998 年 5 月 25–31 日外交部吹风记录）引该发言人称其言论「ridiculous and not worth refuting」、是「a groundless fabrication」，中方「has to express extreme regret and indignation」。英文均为译文，未写入 wording；wording 取《人民日报》自身标题用语「印国防部长反华言论」（5 月 6 日、7 日）。表态具体日期未核实（《人民日报》5 月 7 日称印度各报 5 月 6 日头版报道该表态，应在 5 月 4–5 日），date 写到月。5 月 15 日《人民日报》本报评论员文章称费尔南德斯「胡说中国是印度『潜在的头号威胁』」，并称「印度方面最近的言行极大地伤害了中国人民的感情」（指印度方面整体，含核试验）；5 月 18 日新华社述评称其「公开宣称『中国是印度的头号威胁』」。原话出处：Outlook 称其在 Karan Thapar 电视访谈和 5 月 3 日 Krishna Menon 纪念讲座中表达，原片段未找到，trigger 以 IPCS 1998-05-11 文章代替；各报道对原话是「潜在头号威胁」还是「头号敌人」说法不一。topic_tags 无合适选项，留空；提议新增议题「security/military（安全与军事威胁论）」。未道歉，印度政府澄清列为 consequences。"
+    },
+    {
+      "id": "1998-02-xiu-xiu-the-sent-down-girl",
+      "date": "1998-02",
+      "target": {
+        "zh": "电影《天浴》（陈冲导演）",
+        "en": "Xiu Xiu: The Sent Down Girl (dir. Joan Chen)"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "讲述文革期间一名下乡知青为求返城被迫以性换取批准的电影，未经中国政府许可在西藏秘密拍摄，1998 年在柏林电影节首映。",
+        "en": "A film about a sent-down youth during the Cultural Revolution forced to trade sex for permission to return home, shot secretly in Tibet without Chinese government permission and premiered at the 1998 Berlin Film Festival."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国政府（电影主管部门，据报道，未具名）",
+            "en": "Chinese government (film authorities, per reports; unnamed)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "",
+      "consequences": {
+        "zh": "据《旧金山纪事报》，中国政府在影片 1998 年柏林电影节首映时对陈冲处以罚款并短暂禁止其（在华工作）；影片未获在华公映。据《Filmmaker》杂志，该片 1999 年 5 月在美上映时的宣传以「因性与政治内容在中国被禁」为卖点。",
+        "en": "According to the San Francisco Chronicle, the Chinese government fined Chen and briefly banned her when the film premiered at the 1998 Berlin Film Festival; the film was not released in China. According to Filmmaker magazine, its US release in May 1999 was marketed around its being banned in China for sexual and political content."
+      },
+      "topic_tags": [
+        "history",
+        "regime"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "San Francisco Chronicle（SFGATE，G. Allen Johnson）",
+          "title": "Joan Chen’s ‘Xiu Xiu’ highlights film festival retrospectives",
+          "url": "https://www.sfgate.com/movies/article/Joan-Chen-s-Xiu-Xiu-highlights-film-11052842.php",
+          "date": "2017-04-05",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Filmmaker Magazine（Erik Luers）",
+          "title": "“You Don’t Find Yaks in America”: Joan Chen on Xiu Xiu: The Sent Down Girl",
+          "url": "https://filmmakermagazine.com/117569-interview-joan-chen-xiu-xiu-the-sent-down-girl/",
+          "date": "2022-11-25",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Xiu Xiu: The Sent Down Girl",
+          "url": "https://en.wikipedia.org/wiki/Xiu_Xiu:_The_Sent_Down_Girl",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。①没有指称方原话：未找到国家广电总局（电影局）处罚陈冲的公告或官媒报道，也没打开当时的可信媒体报道。维基百科引用的《纽约时报》1999-04-29〈China Bans A Filmmaker For Eluding Censorship〉（Seth Faison）因 nytimes.com 无法访问未能打开；据维基百科转述，陈冲曾向电影局道歉，并称申请拍摄许可时被要求删去「性与悲观的场景」。②处罚的理由说法不一：据搜索摘要，维基百科「中国禁片列表」称她因「非法拍片、参加境外影展」被禁拍三年，SFGate 写作罚款并「briefly banned」，另有说法是禁一年、罚预算 10%（均未核实）；看起来更像是对违规拍摄、未经审查参展的行政处罚，报道没有把它归于涉港台藏疆等「伤害感情」类原因，影片的文革题材（history/regime）只是推测原因。③日期：SFGate 称处罚发生在 1998 年柏林首映时，《纽约时报》标题日期为 1999-04，date 暂写 1998-02（柏林电影节月份，具体日期未核实）。④陈冲为美籍（上海出生），region 暂写美国。是否属收录范围（行政处罚违规拍片 vs 因内容惩罚），请人工判断。〔2026-12-30 用户批准〕"
     },
     {
       "id": "1997-10-seven-years-in-tibet",
@@ -9130,6 +11163,108 @@
       "review_note": "历史回填。date 取美联社 1996 年 11 月 26 日报道：电影局外事处官员孔敏对该片表示「Of course we oppose this」，这是能找到确切日期的最早官方表态；id 月份同此，因开拍的具体月份未能核实。wording 照录美联社 1996 年 11 月 26 日报道所引孔敏原话。《南华早报》2023 年回顾文章另引一名未具名电影局官员称该片「intended to glorify the Dalai Lama, so it is an interference in China's internal affairs」，未注明日期和姓名，未用作 wording。外交部发言人沈国放 12 月 12 日否认施压，但称「We only hope the Disney group will be able to better cooperate with China in relevant areas」（据 CNN 报道，路透供稿），列为指称方。缺口：未找到任何中文官方原文（已逐日检索《人民日报》1996 年 11–12 月、1997 年 10–12 月、1998 年 10 月版面，均无相关报道）；1997 年 11 月广电部致美国电影协会函仅据《南华早报》回顾转述，该函同时涉及《西藏七年》（另在审核中）；艾斯纳 1998 年向朱镕基道歉据《南华早报》与 World of Reel 转述（后者转引《朱镕基讲话实录》英文版），原书页面未能打开；斯科塞斯等人被禁入境只见于 The National、Phayul 等报道，未见官方确认。纽约时报、彭博 1996 年原报道打不开。"
     },
     {
+      "id": "1996-09-john-howard-dalai-lama",
+      "date": "1996-09-24",
+      "target": {
+        "zh": "约翰·霍华德（澳大利亚总理）",
+        "en": "John Howard (Prime Minister of Australia)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "澳大利亚",
+        "en": "Australia"
+      },
+      "trigger": {
+        "zh": "霍华德不顾中方警告，于 1996 年 9 月 26 日在悉尼会见达赖喇嘛；此前他多次公开表示，达赖喇嘛是重要的宗教领袖，他若不见「会很奇怪」，并称「我不向威胁低头」。",
+        "en": "Despite Chinese warnings, Howard met the Dalai Lama in Sydney on Sept 26, 1996; beforehand he said publicly that the Dalai Lama was a significant religious leader, that it would be strange if he did not meet him, and that \"I don't bow to threats.\""
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新华社（评论《不可思议之举》，《人民日报》转载）",
+            "en": "Xinhua (commentary 'An Inconceivable Act', carried by People's Daily)"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人沈国放（针对澳方，未点名霍华德）",
+            "en": "Foreign Ministry spokesman Shen Guofang (addressing Australia, not naming Howard)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "居心叵测的政客",
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "澳大利亚总理府 PM Transcripts（霍华德接受 ABC《AM》采访）",
+          "title": "Transcript 10108 | PM Transcripts",
+          "url": "https://pmtranscripts.pmc.gov.au/node/20822",
+          "date": "1996-09-18",
+          "role": "trigger",
+          "format": "transcript"
+        },
+        {
+          "publisher": "澳大利亚总理府 PM Transcripts（霍华德接受《A Current Affair》采访）",
+          "title": "Transcript 10117 | PM Transcripts",
+          "url": "https://pmtranscripts.pmc.gov.au/node/20831",
+          "date": "1996-09-25",
+          "role": "trigger",
+          "format": "transcript"
+        },
+        {
+          "publisher": "UPI Archives",
+          "title": "China warns Australia on dalai lama",
+          "url": "https://www.upi.com/Archives/1996/09/12/China-warns-Australia-on-dalai-lama/9089842500800/",
+          "date": "1996-09-12",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（第4版，黎戎），新华社北京 9 月 24 日电",
+          "title": "不可思议之举",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1996/09/1996-09-25.htm#1078673",
+          "date": "1996-09-25",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Irish Times",
+          "title": "Lama meeting irks Beijing",
+          "url": "https://www.irishtimes.com/news/lama-meeting-irks-beijing-1.90076",
+          "date": "1996-09-27",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Australian Institute of International Affairs（Australian Outlook，Stjepan Bosnjak）",
+          "title": "The Dragon has Claws: 1996 and The Howard Government's Hurdles with China",
+          "url": "https://www.internationalaffairs.org.au/australianoutlook/dragon-claws-1996-the-howard-governments-hurdles-china/",
+          "date": "2019-01-23",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Business Standard",
+          "title": "Howard Meets Dalai Lama Despite China Warning",
+          "url": "https://www.business-standard.com/amp/article/specials/howard-meets-dalai-lama-despite-china-warning-196092701110_1.html",
+          "date": "1996-09-27",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。是否属收录范围存疑：打开的出处中没有中方点名霍华德。外交部发言人沈国放 9 月 12 日的警告（UPI）针对澳方会见安排；会见后北京敦促「堪培拉」纠正错误（爱尔兰时报），均指向澳政府。新华社 9 月 24 日评论《不可思议之举》措辞激烈（「居心叵测的政客」「贼心不死」），但只称「一位澳大利亚政客」「一些澳大利亚政客」，所引「避而不见，那将是不可思议的」与霍华德 9 月 18 日所说「it would be strange if I didn't」相近，但未核实所指就是霍华德（外长唐纳也会见了达赖）。date 暂取该评论电头日期。AIIA 2019 年文章称中方警告「there is a price to pay」并称其后北京阻止澳部长访华、暂停与澳企业谈判，但未给出中方原始出处，且将其归于 1996 年整体关系下滑而非单因会见；未找到当时外交部中文实录或会见后中方点名霍华德的表态。会见日期 9 月 26 日据爱尔兰时报 9 月 27 日报道「yesterday」推得。需人工核实是否有点名霍华德的官方或官媒表态。\n〔2026-12-27 复查〕找到 Business Standard 1996-09-27 报道（已补入 sources）：外交部发言人沈国放会见后称「We hope the Australian government can rectify its erroneous stand and actions」「The Dalai Lama is not a purely religious leader」，并称访问「will undoubtedly affect Sino-Australian ties」「We hope Australian leaders could fully realise the gravity of this issue」——对象仍是澳政府/澳领导人，没有点名霍华德，也无伤害感情措辞。复核《不可思议之举》：文中「避而不见，那将是不可思议的」的说话人无法确认；UPI 9 月 12 日稿显示当时只有外长唐纳确认会见，所指可能是唐纳。人民日报镜像 1996-09-26 至 10-15 各期检索「霍华德」「达赖」，没有会见后点名霍华德的报道（10-14 有一篇正面报道霍华德谈对华接触）。仍缺任何点名霍华德的中方表态。维持待审；若补不上点名证据，建议驳回。〔2026-12-30 用户批准〕"
+    },
+    {
       "id": "1996-08-yukihiko-ikeda",
       "date": "1996-08-29",
       "target": {
@@ -9331,6 +11466,64 @@
       "review_note": "历史回填。date 取新华社纽约 8 月 21 日电（《人民日报》8 月 23 日刊）之日，这是打开的出处中首次点名科斯塔斯的官媒报道；8 月 19 日新华社报道只称「ＮＢＣ电视台体育节目解说员」。Buffalo News 与 Spokesman-Review（均为通讯社稿，可能同源）称中国官媒和外交部官员此前已批评科斯塔斯，但未找到外交部当时表态原文或更早的官媒原文，故级别按 state_media 记。道歉信日期：新华社称 8 月 20 日，Spokesman-Review 称「周二」（即 8 月 20 日），Buffalo News 称 NBC 8 月 22 日致歉，可能是公开日，照各自原文记述。开幕式原始视频未找到，trigger 用 Buffalo News 所引 NBC 文字记录代替。旅美华人团体按 online 级别列为指称方之一（非严格意义的网民，但属民间）。"
     },
     {
+      "id": "1996-08-lien-chan-ukraine-visit",
+      "date": "1996-08-21",
+      "target": {
+        "zh": "连战（台湾「副总统」兼「行政院长」）",
+        "en": "Lien Chan (Vice President and Premier of Taiwan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "连战 1996 年 8 月以私人名义访问乌克兰基辅；台湾媒体称他会见了乌克兰总统库奇马，乌方否认，称访问纯属私人性质。",
+        "en": "In August 1996 Lien Chan made a visit to Kyiv, Ukraine, described as private; Taiwanese media said he met Ukrainian President Leonid Kuchma, which Ukraine denied, saying the visit was strictly private."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部（发言人表态、召见乌克兰大使）",
+            "en": "Ministry of Foreign Affairs (spokesman's remarks; summoning of the Ukrainian ambassador)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "",
+      "consequences": {
+        "zh": "据詹姆斯敦基金会《Monitor》，外交部召见乌克兰大使抗议，并推迟（暗示可能取消）政治局委员、国务委员李铁映访乌；据自由欧洲电台，中国驻基辅使馆推迟一个高级经济代表团访乌。乌克兰外长乌多文科称访问系私人邀请，不应影响乌中关系。",
+        "en": "According to the Jamestown Foundation's Monitor, China's Foreign Ministry summoned the Ukrainian ambassador to protest and postponed, implying possible cancellation, a visit to Ukraine by Politburo and State Council member Li Tieying; according to RFE/RL, the Chinese embassy in Kyiv postponed a high-level economic delegation's visit. Ukrainian Foreign Minister Gennady Udovenko said the visit was on a private invitation and should not harm Ukrainian-Chinese relations."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "自由欧洲电台（RFE/RL）",
+          "title": "Ukraine: Taiwan Official's Visit Stirs Tension With China",
+          "url": "https://www.rferl.org/a/1081395.html",
+          "date": "1996-08-21",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "詹姆斯敦基金会（Jamestown Foundation Monitor）",
+          "title": "UKRAINIAN VISIT OF TAIWANESE LEADER OUTRAGES BEIJING.",
+          "url": "https://jamestown.org/?p=49271",
+          "date": "1996-08-22",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。是否属收录范围存疑：中方反应属一般外交抗议（召见乌大使、推迟李铁映访乌及经济代表团），惩罚指向乌克兰而非连战本人；找到的指称仅为自由欧洲电台以间接引语转述外交部发言人对访问表示关切、称其「显然出于政治动机」（非原话，wording 留空），未找到外交部中文原话，《人民日报》1996 年 8 月 20 日至 31 日版面未见相关报道，也未见民族情绪动员措辞。两家出处对连战职务表述不一（RFE/RL 称 Premier，Jamestown 称副总统兼行政院长）。RFE/RL 页面页眉日期为 1996-08-09，而电头为 1996-08-21，取电头日期。与待审中的「1995-06-lien-chan-czech-visit 连战访捷克」性质相同，建议一并决定是否收录。\n〔2026-12-27 复查〕人民日报镜像 1996-08-10 至 08-19、09-01 至 09-09 各期（curl 下载、GB18030 解码）检索「连战」「乌克兰」「李铁映」，均无连战访乌报道或外交部表态（连同此前查过的 08-20 至 08-31，8 月 10 日至 9 月 9 日整段都没有）；9 月 3 日、6 日报道李铁映 8 月 27 日起访俄、哈，未提乌克兰；同期外交部答问针对印尼、南非，与连战无关。UPI 站内无相关条目。访问日期仍只有维基百科（引政大论文，未能下载核对）所称 8 月 18 日受邀、22 日返台。仍缺外交部中文原话、新华社稿与当时通讯社报道。建议驳回：惩罚对象是乌克兰，唯一的中方表态是 RFE/RL 的英文间接转述「political motives」，无伤害感情或民族情绪措辞，官媒同期没有报道。〔2026-12-30 用户批准〕"
+    },
+    {
       "id": "1996-07-ryutaro-hashimoto-yasukuni",
       "date": "1996-07",
       "target": {
@@ -9519,6 +11712,115 @@
       "review_note": "历史回填。date 取中方首次正式表态之日 1995-09-14：据新华社北京 9 月 14 日电（刊 9 月 15 日人民日报第 4 版），外交部副部长李肇星当天召见美国驻华使馆临时代办（中文报道作「郝扶东」，英文名未核实，故英文未写人名）提出强烈抗议，发言人陈健当天下午在记者会上通报。wording 照录自该抗议原文「不要再制造伤害中国人民感情、损害两国关系的事件」。会见日期：Gore 副总统档案查档目录的文件夹清单写 1995 年 9 月 13 日 13:30–13:50 西翼办公室，同一文件概述处则写 9 月 14 日，人民日报 9 月 21 日评论写 9 月 13 日，取 13 日。CSM 9 月 13 日报道为会前预告（称克林顿预计只会「顺道」出席戈尔的非正式会见），CSM 页面 WebFetch 返回 403，系用 curl 打开核对；查档目录 PDF 经 WebFetch 下载后用 pdftotext 读取。美联社稿（堪萨斯大学校报 1995-09-22 第 7A 版 OCR）称人民日报指责克林顿「制造严重政治事件」，与人民日报 9 月 21 日评论一致。指称方点名的是戈尔与克林顿二人，故合为一案；被抗议的同时也包括达赖本人「分裂」活动，达赖不作为本案对象。无道歉、下架等后果，outcome_tags 填 none。纽约时报、洛杉矶时报、UPI 当时报道未检索到。"
     },
     {
+      "id": "1995-09-the-gate-of-heavenly-peace",
+      "date": "1995-09",
+      "target": {
+        "zh": "《天安门》（纪录片，卡玛·韩德、高富贵导演）",
+        "en": "The Gate of Heavenly Peace (documentary, directed by Carma Hinton and Richard Gordon)"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "讲述 1989 年天安门广场抗议及镇压的三小时纪录片入选 1995 年纽约电影节，与开幕片、张艺谋的《摇啊摇，摇到外婆桥》同届放映。",
+        "en": "The three-hour documentary on the 1989 Tiananmen Square protests and crackdown was selected for the 1995 New York Film Festival, the same edition that opened with Zhang Yimou's Shanghai Triad."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国驻纽约总领事馆",
+            "en": "Chinese Consulate General in New York"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国驻美国大使馆",
+            "en": "Chinese Embassy in the United States"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "an insult to China",
+      "consequences": {
+        "zh": "据《新闻周刊》，开幕前约一周中国驻纽约总领事馆致电电影节选片委员会主席理查德·培尼亚，称该片侮辱中国，要求撤下，否则撤回《摇啊摇，摇到外婆桥》；电影节拒绝。张艺谋被「劝告」不要赴美出席开幕（CSM 称中国当局撤销了其出席许可），未能到场。1996 年 4 月中国驻美大使馆又书面要求华盛顿国际电影节取消放映，遭拒。",
+        "en": "According to Newsweek, about a week before the opening the Chinese Consulate in New York called selection committee chairman Richard Pena, said the film was an insult to China and threatened to withdraw Shanghai Triad unless it was dropped; the festival refused. Zhang Yimou was 'advised' not to attend the opening (the CSM says Chinese authorities revoked his permission to attend) and did not appear. In spring 1996 the Chinese Embassy sent a written request to the Washington International Film Festival to cancel the screenings, which was rejected."
+      },
+      "topic_tags": [
+        "human_rights",
+        "regime"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "New York State Writers Institute（纽约州立大学奥尔巴尼分校）",
+          "title": "New York State Writers Institute - The Gate of Heavenly Peace",
+          "url": "https://www.albany.edu/writers-inst/webpages4/archives/gateofhp.html",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "Newsweek",
+          "title": "Raise A Red Flag",
+          "url": "https://www.newsweek.com/raise-red-flag-184154",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Long Bow Group 影片网站（转载 Newsweek）",
+          "title": "The Gate of Heavenly Peace - The Film",
+          "url": "https://www.crawfordsworld.com/rob/apcg/China/HeavenlyPeace/raise_redflag.html",
+          "date": "1995-10-09",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Independent Film & Video Monthly（AIVF/FIVF，片方网站转载）",
+          "title": "The Independent",
+          "url": "http://tsquare.tv/film/indep.html",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Human Rights Watch（World Report 1996）",
+          "title": "HUMAN RIGHTS WATCH INTERNATIONAL FILM FESTIVAL",
+          "url": "https://www.hrw.org/reports/1996/WR96/Back-07.htm",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Christian Science Monitor",
+          "title": "The Personal Is Political for a Chinese Director",
+          "url": "https://www.csmonitor.com/1996/0124/24121.html",
+          "date": "1996-01-24",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Partisan Review",
+          "title": "Vol. 63 No. 2 1996 - page 328",
+          "url": "https://www.bu.edu/partisanreview/books/PR1996V63N2/HTML/files/assets/basic-html/page155.html",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Christian Science Monitor（美联社稿）",
+          "title": "TIANANMEN SQUARE FILM CRITICIZED BY BOTH SIDES, PRODUCER SAYS",
+          "url": "https://www.csmonitor.com/1996/0501/01152.html",
+          "date": "1996-05-01",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。中方施压本身有多家出处：《新闻周刊》（David Ansen）记载驻纽约总领事馆来电称该片「an insult to China」并以撤回《摇啊摇，摇到外婆桥》相要挟；CSM（David Sterritt，1996-01-24）独立报道中国当局因该片入选而撤销张艺谋出席许可；Partisan Review 称电影节拒绝撤片后张艺谋被中国政府劝告不要出席；美联社/CSM（1996-05-01）报道中国驻美大使馆书面要求华盛顿国际电影节取消放映。疑点：1) 领事馆「侮辱中国」的表态只有《新闻周刊》一家报道，且为间接引语，未找到中国外交部、使领馆或官媒原文，也未找到纽约时报等第二家报道同一表态，不满足「两家可信媒体独立报道同一表态」；2) 日期只能写到月：来电在电影节开幕前约一周，开幕日期未在打开的页面中核实，《新闻周刊》原刊日期 1995-10-09 只见于转载页（newsweek.com 页面无日期），线索写的 1995-10 是影片首映月份而非施压月份；3) 惩罚落在张艺谋身上，纪录片本身未被撤映，outcome_tags 填 none。CSM 页面 WebFetch 返回 403，系用 curl 打开核对。纽约时报 Janet Maslin 影评（据称提及张艺谋缺席）的镜像页现已失效，未收。可考虑另立 1996-04 华盛顿国际电影节一事或与本案合并，需人工判断。〔2026-12-26 复查〕找到两家独立于《新闻周刊》的出处印证领事馆施压本身：1) Jerry White〈SQUARING OFF OVER TIANANMEN: CRITICS CLAMOR AT THE GATE OF HEAVENLY PEACE〉（The Independent, 1996 年 1/2 月号，片方网站 tsquare.tv 转载；WebFetch 返回 503，经 curl 打开核对）称「an official from the Chinese Consulate in New York went to program director Richard Peña and demanded that the film be removed」，培尼亚拒绝后政府「urged director Zhang Yimou to stay home」，并称此前中国政府已谴责该片；2) 人权观察《1996 年世界报告》电影节一节称其 Film Watch 公开了中国政府要求第 33 届纽约电影节不要放映该片的「blatant attempt at censorship」，电影节未屈从、影片照常放映。至此「驻纽约总领事馆要求撤片」这一表态已有《新闻周刊》、The Independent、人权观察三方独立记载，CSM 与 Partisan Review 另证张艺谋被阻出席；但「an insult to China」的措辞仍只见《新闻周刊》（间接引语），仍无中方原文。日期：维基百科《摇啊摇》条目引用纽约时报 Janet Maslin 影评日期为 1995-09-29，电影节开幕日未在打开的页面直接核实，维持 1995-09。纽约时报站点不可检索、BAMPFA cinefiles 条目 403、filmlinc 开幕片名单只证实 1995 年开幕片为《摇啊摇》。建议批准：指称方（驻纽约总领事馆，official）与施压行为已有至少两家独立出处一致报道，后果（张艺谋被劝阻出席）有 CSM、Partisan Review、The Independent 印证；wording 宜在发布时注明出自《新闻周刊》转述。〔2026-12-30 用户批准〕"
+    },
+    {
       "id": "1995-08-yoshinobu-shimamura",
       "date": "1995-08-10",
       "target": {
@@ -9690,6 +11992,120 @@
       ],
       "added": "2026-12-23",
       "review_note": "历史回填。date 取新华社武汉 7 月 8 日电宣布正式逮捕之日（人民日报 7 月 9 日第 2 版），这是在人民日报中找到的最早点名表态；该稿只称其「多次化名潜入」「刺探、收买情报」，未提 BBC。点名 BBC 纪录片的指控：一是 7 月下旬新华社发布的「认罪」录像，据美联社 7 月 27 日稿转述（称吴弘达与 BBC 制片人「冒充学者、夫妻或病人亲属」偷拍），未找到新华社原文，人民日报 7 月下旬未见相关报道；二是人民日报 8 月 25 日第 4 版新华社记者刘思扬、彭树杰长文《吴弘达的现在、过去和自白》，称「英国一家广播公司多次播出吴弘达等人编造的两部电视片」，摘录其「认罪书」中「参与制作所谓‘死囚器官’反华电视片」等语。wording 出自该文「对中国人民犯下了不可饶恕的罪行」，恰 15 字。同日第 1 版另有一审判决和驱逐出境两条新华社稿。镜像页 WebFetch 打开时乱码，正文经 curl 下载、GB18030 解码核对。outcome_tags 填 apology，指被迫写「认罪书」并在录像中「认罪」（吴弘达返美后称是对看守撒谎）；判刑、驱逐在现有标签中没有对应项，写在 consequences。原始言行（BBC 纪录片本身）未找到可打开的页面。基督教科学箴言报 1995-08-09 BBC 外事编辑 John Simpson 评论（谈新华社录像）WebFetch 返回 403，仅经 curl 读到，按规则未列入。topic_tags 只打 human_rights（劳改、死刑犯器官）。"
+    },
+    {
+      "id": "1995-06-lien-chan-czech-visit",
+      "date": "1995-06-20",
+      "target": {
+        "zh": "连战（台湾行政院长）",
+        "en": "Lien Chan (Premier of Taiwan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "1995 年 6 月以私人访问名义访问捷克，6 月 19 日（周一）与捷克总理克劳斯会晤，之后在查理大学演讲并在布拉格城堡会见总统哈维尔。",
+        "en": "In June 1995 he made a 'private' visit to the Czech Republic, meeting Prime Minister Vaclav Klaus on Monday, June 19, then lecturing at Charles University and meeting President Vaclav Havel at Prague Castle."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国务院台湾事务办公室发言人",
+            "en": "Spokesperson of the State Council Taiwan Affairs Office"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人陈健",
+            "en": "MFA spokesperson Chen Jian"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国驻捷克大使馆",
+            "en": "Chinese Embassy in the Czech Republic"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报（郭观实署名评论）",
+            "en": "People's Daily (commentary by Guo Guanshi)"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "制造“两个中国”、“一中一台”",
+      "consequences": {
+        "zh": "陈健称捷克邀请连战访捷、克劳斯与其会晤是「严重违反中捷建交原则、损害中捷友好关系的行为」，中国教育代表团中断访捷，推迟签署两国教育交流协议，中方保留继续作出反应的权利；驻捷克大使向捷克外交部提出口头抗议。",
+        "en": "Chen Jian said the Czech invitation to Lien and Klaus's meeting with him seriously violated the principles of China–Czech diplomatic relations and harmed bilateral friendship; a Chinese education delegation cut short its Czech visit, the signing of an education exchange agreement was postponed, and China reserved the right to respond further. The Chinese ambassador lodged a verbal protest with the Czech Foreign Ministry."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（1946–2003 数据库镜像）",
+          "title": "就捷克邀请连战访捷外交部发言人发表谈话",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/06/1995-06-21.htm",
+          "date": "1995-06-21",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（1946–2003 数据库镜像）",
+          "title": "就连战访问捷克等国一事国务院台办发言人发表谈话",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/06/1995-06-24.htm",
+          "date": "1995-06-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "人民日报（1946–2003 数据库镜像）",
+          "title": "勿患历史健忘症",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1995/06/1995-06-24.htm",
+          "date": "1995-06-24",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "新中国外交历史回顾_中华人民共和国外交部",
+          "url": "https://www.fmprc.gov.cn/web/ziliao_674904/wjs_674919/2159_674923/200011/t20001107_10251057.shtml",
+          "tier": "official",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Spokesman-Review（综合通讯社）",
+          "title": "Chinese Upset By Czech-Taiwan Talks",
+          "url": "https://www.spokesman.com/stories/1995/jun/20/chinese-upset-by-czech-taiwan-talks/",
+          "date": "1995-06-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "查理大学 CAROLINA 新闻简报",
+          "title": "Carolina E No 165",
+          "url": "https://carolina.cuni.cz/archive-en/Carolina-E-No-165.txt",
+          "date": "1995-06-23",
+          "role": "trigger",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】范围存疑：人民日报 6 月 21 日第 4 版所载外交部发言人陈健 6 月 20 日谈话（新华社北京 6 月 20 日电）点名了连战，但批评的是「捷克方面不顾中方的坚决反对……邀请连战访捷」及总理克劳斯与其会晤，属对捷克政府的外交抗议，并未把连战本人作为被批评的一方；「感情」一语为「台湾问题……牵动着１２亿中国人民的感情」，泛指台湾问题。审核需决定：不收录、按连战收录，或改按被点名的克劳斯收录。线索称「会见哈维尔」：陈健谈话与 Spokesman-Review 报道都只提克劳斯，未提哈维尔；会见哈维尔一事只见于查理大学 6 月 23 日简报（周三于布拉格城堡），未在中方表态中看到。中方后果（教育代表团中断访问、推迟签协议）针对捷克，不是针对连战本人；cancelled 一标签对应的是这一点。查理大学简报还称中国使馆以拒签学生交流协议表示抗议，与人民日报所说「推迟」略有出入。镜像页 WebFetch 打开时乱码，正文经 curl 下载、GB18030 解码核对。路透资料库条目（Lien 返台、北京抗议）检索到但跳转无法打开，未收。〔2026-12-26 复查〕找到直接针对连战本人的官方表态：人民日报 1995-06-24 第 1 版载新华社北京 6 月 23 日电，国务院台办发言人称「连战又步其后尘（李登辉），到捷克等国进行所谓『私人访问』活动……仍难以掩盖其制造『两个中国』、『一中一台』的政治意图」，并称台湾当局领导人「和外国反华势力相互利用」；同日第 3 版郭观实评论《勿患历史健忘症》称捷克政府「支持连战等人大搞『两个中国』……分裂中国的活动」「极大地伤害了中国人民的民族感情」（伤害感情一语指向捷克政府）、「支持李登辉、连战等人分裂中国，注定也不会有好结果」。已据此增补国台办（official）与人民日报评论（state_media）为指称方，wording 改为国台办原话「制造“两个中国”、“一中一台”」；date 仍取首个点名连战的官方表态（外交部发言人 6 月 20 日谈话），国台办谈话为 6 月 23 日，审核可改用 1995-06-23。另见人民日报 7 月 1 日人大常委彭清源发言、7 月 7 日港台胞访谈亦点名「连战访捷」「分裂祖国」，未单列出处。外交部官网《新中国外交历史回顾》（中国同剧变后的中东欧国家发展双边关系）证实「捷克方面不顾中方反对和多次交涉，允许台湾『行政院长』连战访捷，捷总统、总理分别会见」，哈维尔会见一事已由中方官方资料印证。人民日报 6 月 24 日镜像页仍经 curl 下载、GB18030 解码核对。仍缺：外交部当日记者会实录原件；华盛顿邮报 1995-06-22《BEIJING FUMES OVER TAIWAN LEADER'S PRAGUE MEETING》检索到但未能打开，未收；后果仍只针对捷克方面（cancelled 对应教育代表团中断访问）。建议批准（按连战收录）：国台办以官方名义点名连战本人，称其借访捷制造「两个中国」「一中一台」、与「外国反华势力相互利用」，官媒评论同步把其定性为分裂中国并配以「伤害了中国人民的民族感情」话语，满足触发要件 1；但该指称属对台政治批判，是否契合本档案「民族主义动员」实质，请审核最终判断。〔2026-12-30 用户批准〕"
     },
     {
       "id": "1995-06-lee-teng-hui-cornell",
@@ -10599,6 +13015,182 @@
       "review_note": "历史回填。指定事件「1994-10 李志绥《毛泽东私人医生回忆录》出版」核实后出处太薄：只找到基督教科学箴言报 1994-11-23 转述中国领导层称该书「no value whatsoever」，未点名指称方，也没有外交部或官媒原文；书在大陆被禁只见于维基百科类来源。故换成备选、同样以李志绥讲述为核心的 BBC 纪录片。date 取外交部发言人吴建民 12 月 23 日（周四）例行记者会表态，这是最权威的一次；更早的施压（播出前一周要求 BBC 撤片、派员赴 BBC 交涉）见 UPI 与《首尔新闻》12 月 18 日报道，具体日期不详。wording 出自 UPI 对吴建民原话的英文引述，未找到外交部中文实录或人民日报原文；UPI 同篇另引吴建民称节目「viciously slandered and attacked Chairman Mao」「despicable」。原始言行只找到 TheTVDB 节目资料页（播出日期、内容简介），BBC Genome 页面未能打开；片名标点各处略有出入。英国外交电报档案（hkintexts.histsyn.com）检索到但打不开，未收；该电报据检索摘要记载中国驻英使馆 11 月 23 日、25 日分别联系英国外交部和 BBC，待人工核实。博客称中国驻英使馆指 BBC「别有政治用心」，来源不够可信，未收。Green Left 为 1996 年澳大利亚 ABC 重播时的影评，仅佐证节目内容。"
     },
     {
+      "id": "1993-09-rupert-murdoch",
+      "date": "1993-09",
+      "target": {
+        "zh": "鲁珀特·默多克（新闻集团董事长，星空卫视控股方）",
+        "en": "Rupert Murdoch (Chairman of News Corp., controlling owner of Star TV)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "美国 / 澳大利亚",
+        "en": "United States / Australia"
+      },
+      "trigger": {
+        "zh": "1993 年 9 月在伦敦讲话（据《伦敦书评》，地点为国宴厅 Banqueting House），称电信技术的进步已证明是对各地极权政权的明确威胁（「an unambiguous threat to totalitarian regimes everywhere」），时值新闻集团刚入主星空卫视。",
+        "en": "In a September 1993 speech in London (at Banqueting House, according to the London Review of Books), shortly after News Corp. bought into Star TV, he said advances in telecommunications had proved \"an unambiguous threat to totalitarian regimes everywhere.\""
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国领导层（据媒体报道，未具名）",
+            "en": "Chinese leaders (per media reports; unnamed)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "",
+      "consequences": {
+        "zh": "据 Time、Salon、NYRB 报道，中方领导人随后要求把 BBC 从星空卫视频道中撤下。据 UPI 1994 年 3 月 22 日报道，星空卫视将于 4 月中旬前把 BBC 世界电视新闻台撤出覆盖中国大陆、香港、台湾等地的北部波束，改播 24 小时中文电影台；报道称默多克曾指责 BBC 对华报道有偏见，公司方面则称决定「纯属经济考虑，与政治无关」。据 FT（中国数字时代转引）及新闻集团前高管 Bruce Dover 的书，默多克 1997 年致信李鹏、江泽民，称其言论从未针对中国，并「为可能造成的误解道歉」。",
+        "en": "According to Time, Salon and the NYRB, Chinese leaders then demanded that the BBC be removed from Star TV. UPI reported on March 22, 1994 that Star TV would drop BBC World Service Television from its northern beam (covering mainland China, Hong Kong, Taiwan and elsewhere) by mid-April, replacing it with a 24-hour Chinese-language movie channel; UPI said Murdoch had accused the BBC of bias against China, while company officials said the decision was \"based purely on economics, not politics.\" According to the FT (via China Digital Times) and former News Corp. executive Bruce Dover's book, Murdoch wrote to Li Peng and Jiang Zemin in 1997 saying his remarks had never referred to China and \"I apologise for any misunderstanding this may have caused.\""
+      },
+      "topic_tags": [
+        "regime"
+      ],
+      "outcome_tags": [
+        "removed",
+        "apology"
+      ],
+      "sources": [
+        {
+          "publisher": "Time",
+          "title": "Testing Beijing's Limits",
+          "url": "https://time.com/archive/6674483/testing-beijings-limits/",
+          "date": "2005-08-29",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Salon",
+          "title": "Chairman Rubert's little red bucks",
+          "url": "https://www.salon.com/1997/02/20/murdoch_3/",
+          "date": "1997-02-20",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The New York Review of Books（Jonathan Mirsky）",
+          "title": "Murdoch's Chinese Adventure",
+          "url": "https://www.nybooks.com/online/2011/07/26/truth-about-murdoch-china/",
+          "date": "2011-07-26",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代 China Digital Times（转引 Financial Times）",
+          "title": "Murdoch Apologized to China, New Book Claims",
+          "url": "https://chinadigitaltimes.net/2008/01/murdoch-aplogized-to-china-new-book-claims/",
+          "date": "2008-01-30",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），新华社电",
+          "title": "中华人民共和国国务院令第一百二十九号／卫星电视广播地面接收设施管理规定",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1993/10/1993-10-08.htm",
+          "date": "1993-10-08",
+          "role": "report",
+          "format": "statement"
+        },
+        {
+          "publisher": "UPI Archives",
+          "title": "Murdoch's STAR TV to drop BBC",
+          "url": "https://www.upi.com/Archives/1994/03/22/Murdochs-STAR-TV-to-drop-BBC/9394764312400/",
+          "date": "1994-03-22",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "London Review of Books（John Lanchester）",
+          "title": "Bravo l'artiste",
+          "url": "https://www.lrb.co.uk/the-paper/v26/n03/john-lanchester/bravo-l-artiste",
+          "date": "2004-02-05",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "The Guardian（George Monbiot，经 Taipei Times 转载）",
+          "title": "Rupert Murdoch, Beijing and a study of power",
+          "url": "https://www.taipeitimes.com/News/editorials/archives/2008/04/25/2003410192",
+          "date": "2008-04-25",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。① 没有指称方原话：所有出处都只说「激怒了中国领导人」（Salon、FT 经 CDT 转引）、「Beijing expressed irritation」（NYRB）、「China's leaders insisted that he remove the BBC」（Time），没有点名的官员、外交部表态或官媒原文；人民日报镜像中没有检索到「默多克」。所以 wording 留空，accusers 写「未具名」。② 讲话原文没有找到：讲话原件或当时报道都没打开，引语据 Time、Salon、NYRB 转述。日期只能定到 1993 年 9 月；维基百科说是「Star TV 在华开播时」发表，与多数「伦敦讲话」的说法不一致，不采用。常见的「9 月 1 日」也没能用打开的出处核实。③ 因果链存疑：常被说成是对默多克报复的《卫星电视广播地面接收设施管理规定》（国务院令第 129 号，禁止个人安装卫星接收设施），据人民日报 1993-10-08 刊文，「已经一九九三年八月二十日国务院第七次常务会议通过」，10 月 5 日由李鹏签发。也就是说它在讲话之前就已通过，不能算作讲话的后果，因此没有写进 consequences。④ 撤 BBC 的原因各家说法不一：Time 和 NYRB 归因于 BBC 播出批评毛泽东的节目（即已收录的 1993-12-bbc-chairman-mao-the-last-emperor），Salon 说是「中国官员投诉」之后，只有 Time 明确说是在讲话「soon after」由中方领导人要求。撤台的具体时间（1994 年 3 月达成协议、4 月或 5 月执行）也没有打开当时的原始报道（UPI 1994-03-22 等）加以核实。⑤ 1997 年道歉信只见于 Dover 一书，经 FT、CDT 转述，没有看到原件。⑥ region：默多克 1985 年入美籍，原为澳大利亚籍，写作「美国 / 澳大利亚」，待人工确认。是否收录、作为独立条目还是并入 BBC 纪录片条目，请人工判断。\n〔2026-12-24 复查〕找到：① UPI 1994-03-22「Murdoch's STAR TV to drop BBC」（香港电）当时报道：星空卫视 4 月中旬前把 BBC 世界电视撤出北部波束（覆盖中国大陆、香港、台湾、韩国、蒙古），改播中文电影台；称默多克曾指责 BBC 对华有偏见，公司称「based purely on economics, not politics」，但没有提到默多克 1993 年讲话，也没有引述任何中方官员；已补入 consequences 与 sources（response）。② 《伦敦书评》2004-02-05 Lanchester 文称讲话在伦敦国宴厅（Banqueting House），「was reported all over the world」；卫报 Monbiot 2008 年文（经 Taipei Times 转载）定为 1993 年 9 月，称「The Chinese leaders were furious」；已补入 report 并在 trigger 写入地点。③ 另打开 UPI 1993-10-08「China bans individual satellite receivers」：引人民日报称禁令旨在「promote the construction of a socialist spiritual civilization」，没有提到默多克或星空卫视；Lanchester、Monbiot 都把禁令写成讲话的后果，与人民日报所载 8 月 20 日已通过相矛盾，仍不写入 consequences；此文未补入 sources。仍缺：中方官员或官媒原话（wording 仍留空，accusers 仍为未具名）；讲话原文与「9 月 1 日」的确切日期（有中文书籍节选写作 1993 年 8 月，未采用；维基百科引文仅写「September 1993」）；当时对讲话的报道；1997 年道歉信原件。建议：证据仍不足以直接发布，指称方至今无具名表态；撤 BBC 在当时报道中与讲话无直接关联。请人工判断维持待审还是并入 1993-12-bbc-chairman-mao-the-last-emperor 条目。〔2026-12-30 用户批准〕"
+    },
+    {
+      "id": "1993-04-clinton-dalai-lama",
+      "date": "1993-04",
+      "target": {
+        "zh": "比尔·克林顿（美国总统）",
+        "en": "Bill Clinton (President of the United States)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "1993 年 4 月 27 日在白宫与副总统戈尔一同会见达赖喇嘛，讨论西藏问题；白宫声明称美国政府敦促北京与达赖喇嘛恢复对话，并要求中国处理西藏的人权侵犯问题。",
+        "en": "On April 27, 1993, he and Vice President Al Gore met the Dalai Lama at the White House to discuss Tibet; the White House said the administration urged Beijing and the Dalai Lama to revive their dialogue and pressed China to address human rights abuses in Tibet."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国政府（据《Tibet und Buddhismus》转述，未具名）",
+            "en": "Chinese government (as relayed by Tibet und Buddhismus; no named official)"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "",
+      "topic_tags": [
+        "tibet"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "White House, Office of the Press Secretary（克林顿白宫存档）",
+          "title": "President Meets with His Holiness the Dalai Lama",
+          "url": "https://clintonwhitehouse6.archives.gov/1993/04/1993-04-27-president-meets-with-his-holiness-the-dalai-lama.html",
+          "date": "1993-04-27",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "White House, Office of the Press Secretary（克林顿白宫存档）",
+          "title": "Statement by the Press Secretary",
+          "url": "https://clintonwhitehouse6.archives.gov/1993/04/1993-04-28-comment-on-the-visit-of-the-dalai-lama.html",
+          "date": "1993-04-28",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "Tibet und Buddhismus（Tibetisches Zentrum Hamburg），Heft 26",
+          "title": "Heft 26 Tibet & Buddhismus",
+          "url": "https://www.tibet.de/fileadmin/pdf/tibu/1993/tibu026-1993-38-nachrichten.pdf",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Christian Science Monitor",
+          "title": "Clinton Faces China Trade Issue",
+          "url": "https://www.csmonitor.com/1993/0430/30031.html",
+          "date": "1993-04-30",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。① 指称方原话缺失：唯一说中方点名批评的是藏人支持团体刊物《Tibet und Buddhismus》第 26 期（1993 年，德文）的新闻栏「Dalai Lama bei Clinton – ganz privat im Weißen Haus」，原文为「Prompt kritisierte Peking den Präsidenten für das Treffen mit dem Dalai Lama, da dieser ein Gegner der chinesischen Regierung sei und Versuche unternehme, China zu spalten」。它不是规则所列可信媒体，也没写表态人和日期，因此 wording 留空，accusers 只能写「中国政府（未具名）」。② 人民日报（rmrb.zhouenlai.info 镜像）1993-04-20 至 05-08 各期都没有「达赖」字样；4 月 30 日第 4 版刊登的 4 月 29 日外交部发言人吴建民答记者问，只涉及厄立特里亚、中英会谈、西藏核武器传闻，没有提到会见。没有找到 UPI、美联社、纽约时报、洛杉矶时报对中方反应的当时报道；华盛顿邮报 1993-04-28「Clinton Meets Dalai Lama, Pledges Help」返回 403，未能打开。③ 能否收录待定：白宫方面淡化会见，称是戈尔接待、克林顿「顺道」见面。中方即便有批评，也可能只是一般性外交抗议，看不到「伤害中国人民感情」一类的动员措辞，也没有惩罚性后果。④ 戈尔同场会见，没有单列。日期只能写到月份。CSM 一文仅佐证会见在 4 月 27 日（周二）及其贸易/最惠国背景。\n〔2026-12-24 复查〕未找到新证据〔2026-12-30 用户批准〕"
+    },
+    {
       "id": "1992-10-chris-patten",
       "date": "1992-10-08",
       "target": {
@@ -10882,6 +13474,60 @@
       ],
       "added": "2026-12-26",
       "review_note": "【有疑点】外交部的指称只找到 BBC 2022 年一家可信媒体的英文转述（另有《国际财经时报》IBTimes 同样说法，不在可信媒体名单内，未列入），没有打开外交部原始表态，也没有第二家可信媒体独立报道，按规则达不到直接发布标准；事件本身（横幅、警察驱离）有 UPI 当时报道和多家媒体印证。历史回填。date 只写到月：横幅事件发生在 1991 年 9 月 4 日，但外交部表态的具体日期没有找到（BBC 2022 年报道只说外交部「later」称之为闹剧），故写 1991-09，id 月份按言行发生的 9 月。wording 出自 BBC 2022 年 7 月 29 日报道对外交部措辞的英文转述「premeditated farce」，未找到外交部 1991 年的中文原文（推测为「预谋的闹剧」一类表述，但未核实，故不采用中文）、发言人姓名，也未找到当时《人民日报》或新华社的报道；指称原文环节只有这一处二手转述，是本条最大缺口。当时的报道用合众国际社 1991 年 9 月 5 日稿（三人被便衣警察驱离、西方电视记者被扣），该稿未引中方官方表态；警方称在广场献花违反卫生规定、拍摄需事先许可、录像带没收后归还等细节据风传媒转述《华盛顿邮报》当年报道及随行 CNN 记者齐迈克（Mike Chinoy）的回忆。BBC 中文 2014 年稿和维基百科引法广称佩洛西「为此曾被驱逐出境」，UPI 当时稿件未提及，其他打开的报道只说被驱离、问话后放行，故 consequences 不写驱逐出境。对话基金会创始人康原（John Kamm）回忆称横幅事件后中方很快下令释放香港人罗海星，属当事人回忆，列为后续，未写入 consequences。2022 年佩洛西访台前后，微博上出现「佩洛西曾因流氓罪被北京警方拘留」话题（Vice 报道），属事后网民翻旧账，与 1991 年的官方表态分开，只作后续出处。原始言行用佩洛西 2019 年 6 月 4 日在 X 发布的当年现场视频（来源为本人官方账号）及 2023 年本人声明；横幅中文字样各报道略有出入（「献给为中国民主事业牺牲之烈士」/「献给中国民主事业牺牲的烈士」），trigger 采用美国之音的写法。topic_tags 用 history（六四）。\n〔2026-12-23 复查〕查人民日报镜像 1991-09-05 至 09-13 及 09-15 各页（09-14 页多次请求失败），未见对横幅事件的任何报道或外交部表态；09-05 页吴建民记者招待会、09-12/13 外交部发言人谈话均未涉及。仅在镜像标为 1991-09-06 的页面「外事简讯」中见新华社消息「国务委员兼外交部长钱其琛九月四日上午在京会见了美国国会众议员南希·佩洛西、本·琼斯、约翰·米勒一行」，可佐证访华属正式接待、日期为 9 月 4 日，已列为 report（该页同时载有新华社 9 月 6 日电，镜像所标日期可能比实际见报早一天，date 照录页面）。另打开 Deseret News 1991 年 9 月 4 日稿（警方阻止三人献花举横幅、与三组美国电视摄制组推搡、扣留约 90 分钟），未引中方官方表态，列为 report。UPI 存档页被拦截，NYT 1991-09-04 至 09-07 站点索引未见相关报道，LA Times/CSM 未找到；ABC News、路透（RTÉ 转载）、FT（爱尔兰时报转载）2022 年稿均无「farce」或外交部 1991 年表态。仍缺：外交部 1991 年原始表态及中文原文、表态日期、发言人姓名、BBC 以外第二家可信媒体对该表态的报道。维持待审，暂不建议批准。〔2026-12-26 用户批准〕"
+    },
+    {
+      "id": "1990-12-nyt-two-chinas-editorial",
+      "date": "1990-12-02",
+      "target": {
+        "zh": "《纽约时报》1990 年 11 月 10 日社论（主张台湾重新加入关贸总协定）",
+        "en": "The New York Times editorial of 10 November 1990 (backing Taiwan's re-entry into GATT)"
+      },
+      "target_type": "other",
+      "region": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "trigger": {
+        "zh": "《纽约时报》1990 年 11 月 10 日发表社论，主张美国赞同关贸总协定重新接纳台湾，被中方指称鼓吹「两个中国」",
+        "en": "A New York Times editorial of 10 November 1990 urged that the US support Taiwan's re-admission to GATT; the Chinese side said it advocated \"two Chinas\""
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国驻美国大使馆临时代办赵锡欣公使",
+            "en": "Minister Zhao Xixin, chargé d'affaires of the Chinese Embassy in the US"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "人民日报",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "伤害了中国人民的感情",
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "人民日报（人民日报 1946–2003 数据库镜像），记者仓立德",
+          "title": "美国《纽约时报》竟鼓吹“两个中国”　我驻美公使严正批驳",
+          "url": "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1990/12/1990-12-05.htm#0857492",
+          "date": "1990-12-05",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-30",
+      "review_note": "【有疑点】历史回填。线索写「1990-12 社论」，但据《人民日报》1990 年 12 月 5 日第 6 版（本报华盛顿 12 月 3 日电，记者仓立德），被批驳的社论刊于 1990 年 11 月 10 日；中国驻美使馆临时代办赵锡欣公使「最近」致函《纽约时报》，该报 12 月 2 日刊登此信。date 取信件见报的 12 月 2 日，致函的确切日期不详。wording 照录《人民日报》转述的信中原句「社论有关“两个中国”的说法违反了国际关系准则，背离了美国的对华政策，伤害了中国人民的感情」；该报引题为「美国《纽约时报》竟鼓吹“两个中国”」，故将人民日报一并列为指称方。缺口：①社论原文（nytimes.com 无法访问，未能打开，标题与作者未经核实；纽约时报社论按惯例不署名，故按「作品」收录、未点名个人）；②赵锡欣致《纽约时报》信的英文原文（同上无法访问）；③除《人民日报》数据库镜像外，没有找到第二个独立出处，人民网或外交部官网也未见原文。没有道歉、撤稿等后果，省略 consequences。另需编辑判断：报纸社论（机构署名、非具体个人）是否符合「作品」收录口径；档案已收录 BBC 世界新闻台等媒体类条目，可作参照。《人民日报》页面以 GB18030 解码核读全文。\n〔2026-12-23 复查〕纽约时报原文仍未打开：nytimes.com 文章页对 WebFetch/curl 均拦截，web.archive.org 也无法访问；但打开了 NYT 按日期的站点索引页 https://www.nytimes.com/sitemap/1990/11/10/ 与 https://www.nytimes.com/sitemap/1990/12/02/，前者 opinion 栏列有「Taiwan: Too Big to Ignore」，后者列有读者来信「Taiwan Can't Act Alone in International Affairs」，日期与《人民日报》所述社论（11 月 10 日）、来信见报（12 月 2 日）相符，但正文、署名均未能核读，故不列入 sources、不据此改字段。另查人民日报镜像 1990-11-11 至 11-20、12-01 至 12-03 各页，未见该报对此事的其他报道（11-12 版仅有赵锡欣在全美华协宴会讲话，与本事无关；11-15 外交部发言人评约旦王储访台、反对「两个中国」，未涉纽约时报）；12-04、12-06 至 12-08 页面多次请求失败未能查。没有找到 UPI/AP 报道或外交部表态。仍缺：社论与来信正文、第二个独立出处。证据方面，《人民日报》原文已打开、指称方与级别清楚；能否收录取决于编辑对「报纸无署名社论是否属作品」的范围判断，暂不建议批准或驳回。〔2026-12-30 用户批准〕"
     },
     {
       "id": "1990-10-richard-von-weizsacker-dalai-lama",
