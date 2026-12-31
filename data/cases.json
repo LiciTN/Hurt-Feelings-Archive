@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "schema_version": 1
   },
   "cases": [
@@ -373,14 +373,22 @@
           "date": "2026-12-30",
           "role": "response",
           "format": "article"
+        },
+        {
+          "publisher": "香港自由新闻（法新社稿）",
+          "title": "'Dune' opens in China despite Dalai Lama controversy",
+          "url": "https://hongkongfp.com/2026/12/31/dune-to-show-in-china-after-dalai-lama-spat-spoils-premiere/",
+          "date": "2026-12-31",
+          "role": "response",
+          "format": "article"
         }
       ],
       "added": "2026-12-21",
       "review_note": "是否属收录范围存疑：后果（点映、首映取消）明确，但截至目前未找到任何官方、官媒或网民使用「辱华」「伤害中国人民感情」等说法的可核查出处，报道只称「触及红线」；监管部门下令取消仅为《好莱坞报道》匿名消息，BBC 未能证实。网传发行商传奇东方致歉信真实性未证实（BBC 已撤回相关内容）。建议观察后续是否有官媒表态或 12 月 31 日能否上映，再决定是否收录。〔2026-12-21 补全出处〕找到《W》杂志原始采访（12 月 10 日刊出，非 11 日）和《环球时报》报道与社评：社评称其「stepped directly onto China's political red line」，并呼吁好莱坞「respect the feelings of the Chinese people」，故级别由官方（匿名）改为官媒，date 改为《环球时报》首篇报道日。仍未找到「辱华」「伤害中国人民感情」原话，也未找到外交部表态；监管部门下令一说仍只有匿名消息；未找到相关视频。〔2026-12-21 用户批准〕",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "update_note": {
-        "zh": "据香港 01 报道，中宣部旗下的中国电影数据信息网 12 月 29 日发布的新片上映预告将《沙丘3》列为 12 月 31 日上映；据第一财经报道（同花顺转载），多位影院经理与发行业内人士称该片将于 12 月 31 日如期上映，影院已拿到放映密钥。此前央视电影频道撤换《沙丘》前两部的重播（中央社 12 月 23 日报道）。",
-        "en": "According to HK01, a Dec 29 release notice from the China Film Data Information Network, run under the Central Propaganda Department, listed Dune: Part Three for release on Dec 31; Yicai (via Tonghuashun) reported that several cinema managers and distribution sources said the film would open on Dec 31 as scheduled and that cinemas had received the screening keys. Earlier, CCTV's movie channel had replaced planned reruns of the first two Dune films (CNA, Dec 23)."
+        "zh": "据香港 01 报道，中宣部旗下的中国电影数据信息网 12 月 29 日发布的新片上映预告将《沙丘3》列为 12 月 31 日上映；据第一财经报道（同花顺转载），多位影院经理与发行业内人士称该片将于 12 月 31 日如期上映，影院已拿到放映密钥。此前央视电影频道撤换《沙丘》前两部的重播（中央社 12 月 23 日报道）。据法新社 12 月 31 日报道（香港自由新闻转载），该片当天在中国内地影院上映，未遭禁映；首映礼和提前点映的取消原因，官方和院线均未说明。",
+        "en": "According to HK01, a Dec 29 release notice from the China Film Data Information Network, run under the Central Propaganda Department, listed Dune: Part Three for release on Dec 31; Yicai (via Tonghuashun) reported that several cinema managers and distribution sources said the film would open on Dec 31 as scheduled and that cinemas had received the screening keys. Earlier, CCTV's movie channel had replaced planned reruns of the first two Dune films (CNA, Dec 23). According to AFP on Dec 31 (via Hong Kong Free Press), the film opened in mainland Chinese cinemas that day, avoiding a ban; neither the authorities nor cinema operators gave a reason for the earlier cancellation of the premiere and advance screenings."
       }
     },
     {
@@ -14934,6 +14942,358 @@
       ],
       "added": "2026-12-29",
       "review_note": "历史回填。指称原文：《人民日报》1999 年 11 月 16 日第 4 版载新华社北京 11 月 15 日电，外交部发言人孙玉玺称石原「在台湾却大放厥词，甚至称台湾为‘国家’，再次暴露了其反华的政治本质和破坏中国统一大业的险恶用心，我们对此表示强烈愤慨」，要求日本政府消除恶劣影响；11 月 17 日第 6 版张祝基评论《石原的丑恶表演》称其「典型的右翼政客」「一贯持反华立场」。「称台湾为国家」的触发言论另见 NAPSNet 摘要的共同社稿（Ishihara: \"The Republic of China is Japan's neighboring country\"）；台湾总统府 11 月 14 日英文新闻稿亦载其把台湾称作邻国（该稿经 WebFetch 摘要读取，未逐字照录）。回应：小渊惠三会见人民日报社长邵华泽时称石原讲话「只是他个人的见解，不是政府的立场」（《人民日报》11 月 18 日）。后果缺口：外交部副部长召见谷野大使、北京退出友好城市 20 周年活动两点只见 NAPSNet 对《读卖新闻》英文版的二手摘要（副部长名在摘要中拼作「Wang Wi」，未核）；《日本时报》1999-11-18《Beijing boycotts sister-city celebrations》仅读到标题、正文未能打开，故未列为出处。日期细节：台北时报与总统府稿显示 13 日抵台、14 日李登辉家宴，NAPSNet 所摘共同社稿称 15 日会见，存在一日出入。与已收录 1999-04-shintaro-ishihara（当选后 4 月 12 日采访言论、外交部 4 月 18 日表态）不是同一事件；与 2000-05 出席陈水扁就职访台亦非同一事件。人民日报镜像页经 curl 下载、GB18030 解码核读。"
+    },
+    {
+      "id": "2025-12-battle-of-galwan",
+      "date": "2025-12-30",
+      "target": {
+        "zh": "电影《加勒万之战》（萨尔曼·汗主演）",
+        "en": "Battle of Galwan (film starring Salman Khan)"
+      },
+      "target_type": "film",
+      "region": {
+        "zh": "印度",
+        "en": "India"
+      },
+      "trigger": {
+        "zh": "萨尔曼·汗 12 月 27 日发布以 2020 年加勒万河谷冲突为题材的电影预告片。",
+        "en": "Salman Khan released on Dec 27 the teaser of a film about the 2020 Galwan Valley clash."
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》（英文版）",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "distorting facts",
+      "topic_tags": [
+        "map"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "环球时报（英文版）",
+          "title": "Bollywood film 'Battle of Galwan' sparks controversy for distorting facts; expert says no 'over-the-top' drama can affect a nation's sacred territory",
+          "url": "https://www.globaltimes.cn/page/202512/1351857.shtml",
+          "date": "2025-12-30",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Tribune（PTI 稿）",
+          "title": "Salman Khan's 'Battle of Galwan' gets flak from Chinese media, Indian govt says cinema artistic expression",
+          "url": "https://www.tribuneindia.com/news/entertainment/chinese-state-backed-global-times-alleges-salman-khan-film-battle-of-galwan-distorting-facts/",
+          "date": "2025-12-30",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "2002-04-koizumi-yasukuni",
+      "date": "2002-04-21",
+      "target": {
+        "zh": "小泉纯一郎（日本首相）",
+        "en": "Junichiro Koizumi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "4 月 21 日靖国神社春季例大祭期间参拜靖国神社，为其任内第二次参拜。",
+        "en": "Visited Yasukuni Shrine on Apr 21 during its spring festival, his second visit in office."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部副部长李肇星",
+            "en": "Vice Foreign Minister Li Zhaoxing"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "伤害中国人民感情",
+      "consequences": {
+        "zh": "据《中国青年报》报道，中方随后推迟了日本防卫厅长官中谷元访华及原定 5 月中旬中国军舰首次访日。",
+        "en": "According to China Youth Daily, China subsequently postponed Japan Defense Agency chief Gen Nakatani's visit to China and the first Chinese warship visit to Japan planned for mid-May."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "外交部",
+          "title": "外交部副部长李肇星就日本首相参拜靖国神社向日方提出严正交涉",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_676836/xgxw_676842/200204/t20020421_9301312.shtml",
+          "date": "2002-04-21",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "中国新闻网（新浪转载）",
+          "title": "李肇星就日本首相参拜靖国神社向日方严正交涉",
+          "url": "https://news.sina.com.cn/c/2002-04-21/2008553505.html",
+          "date": "2002-04-21",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中国青年报（新浪转载）",
+          "title": "小泉参拜抽的什么风",
+          "url": "https://news.sina.com.cn/w/2002-04-25/0318557612.html",
+          "date": "2002-04-25",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "美国之音",
+          "title": "Japanese Prime Minister's War Shrine Visit Angers Many - 2002-04-24",
+          "url": "https://www.voanews.com/a/a-13-a-2002-04-24-44-japanese/392171.html",
+          "date": "2002-04-24",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "2003-01-koizumi-yasukuni",
+      "date": "2003-01-14",
+      "target": {
+        "zh": "小泉纯一郎（日本首相）",
+        "en": "Junichiro Koizumi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "1 月 14 日再次参拜靖国神社，为其任内第三次参拜。",
+        "en": "Visited Yasukuni Shrine again on Jan 14, his third visit in office."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人章启月",
+            "en": "MFA spokesperson Zhang Qiyue"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "《人民日报》",
+            "en": "People's Daily"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "伤害了……亚洲受害国人民的感情",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "中国新闻网（据外交部网站）",
+          "title": "外交部发言人就朝核、小泉参拜等问题答记者问",
+          "url": "https://www.chinanews.com/n/2003-01-14/26/263552.html",
+          "date": "2003-01-14",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "人民日报（新浪转载）",
+          "title": "《人民日报》：直面历史 赢得尊重",
+          "url": "https://news.sina.com.cn/w/2003-01-16/0547876147.shtml",
+          "date": "2003-01-16",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "2004-01-koizumi-yasukuni",
+      "date": "2004-01-01",
+      "target": {
+        "zh": "小泉纯一郎（日本首相）",
+        "en": "Junichiro Koizumi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "2004 年元旦参拜靖国神社，为其任内第四次参拜。",
+        "en": "Visited Yasukuni Shrine on New Year's Day 2004, his fourth visit in office."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部副部长王毅",
+            "en": "Vice Foreign Minister Wang Yi"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "中国驻日本大使馆发言人黄星原",
+            "en": "Chinese Embassy in Japan spokesperson Huang Xingyuan"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "无视……中国和亚洲人民的感情",
+      "consequences": {
+        "zh": "王毅当天紧急召见日本驻华使馆临时代办提出严正交涉。",
+        "en": "Wang Yi urgently summoned Japan's chargé d'affaires in Beijing that day to lodge stern representations."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "青岛新闻网",
+          "title": "新年第一天小泉第四次参拜靖国神社 中国表示强烈愤慨",
+          "url": "https://www.qingdaonews.com/content/2004-01/02/content_2517298.htm",
+          "date": "2004-01-02",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（转载千龙新闻网）",
+          "title": "日本右翼势力甚嚣尘上 小泉拜鬼暴露丑陋嘴脸",
+          "url": "http://news.sina.com.cn/w/2004-01-05/16272551759.shtml",
+          "date": "2004-01-05",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台",
+          "title": "中国对小泉再次参拜靖国神社表示强烈愤慨",
+          "url": "https://www.rfa.org/mandarin/yataibaodao/124634-20040101.html",
+          "date": "2004-01-01",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Dawn（路透社稿）",
+          "title": "China condemns Japanese PM's shrine visit",
+          "url": "https://www.dawn.com/news/amp/346582",
+          "date": "2004-01-02",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "2004-03-project-igi-2-covert-strike",
+      "date": "2004-03-17",
+      "target": {
+        "zh": "游戏《秘密潜入2：隐秘行动》（IGI-2）",
+        "en": "Project IGI 2: Covert Strike (video game)"
+      },
+      "target_type": "game",
+      "region": {
+        "zh": "英国（发行商 Codemasters）",
+        "en": "United Kingdom (publisher Codemasters)"
+      },
+      "trigger": {
+        "zh": "游戏中玩家潜入中国从事窃取情报、破坏活动并射杀解放军士兵，画面中多次出现五星红旗等中国标识。",
+        "en": "Players infiltrate China to steal intelligence, carry out sabotage and shoot PLA soldiers, with the Chinese national flag and other Chinese symbols appearing repeatedly."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "新闻出版总署音像电子和网络出版管理司",
+            "en": "Audio-Video, Electronic and Internet Publishing Department, General Administration of Press and Publication"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "恶意损害我国、我军形象",
+      "consequences": {
+        "zh": "新闻出版总署 3 月 17 日下发追缴令，各地收缴该游戏光盘，并追查非法出版、制作、经营者。",
+        "en": "GAPP issued a recall order on Mar 17; authorities nationwide confiscated copies and pursued those who illegally published, made and sold them."
+      },
+      "topic_tags": [
+        "symbols"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "中国新闻网（转载北京娱乐信报）",
+          "title": "《秘密潜入2》恶意损害中国形象 新闻署下令追缴",
+          "url": "http://www.chinanews.com.cn/n/2004-03-18/26/414797.html",
+          "date": "2004-03-18",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "大众网（转载北京娱乐信报）",
+          "title": "大众网--新闻出版总署紧急追缴游戏《秘密潜入2》",
+          "url": "https://www.dzwww.com/xinwen/gdxw/200403180466.htm",
+          "date": "2004-03-18",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国新闻网（据央视国际）",
+          "title": "新闻总署下令 各地查缴反华游戏《秘密潜入2》",
+          "url": "http://www.chinanews.com.cn/n/2004-03-21/26/415919.html",
+          "date": "2004-03-21",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（转载长沙晚报）",
+          "title": "《秘密潜入2》有反华内容",
+          "url": "http://news.sina.com.cn/c/2004-03-19/06222084697s.shtml",
+          "date": "2004-03-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Shacknews",
+          "title": "Project IGI2 Banned (In China)",
+          "url": "https://shacknews.com/article/31082/project-igi2-banned-in-china",
+          "date": "2004-03-19",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2026-12-31"
     }
   ]
 }
