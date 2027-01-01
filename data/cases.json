@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "schema_version": 1
   },
   "cases": [
@@ -15294,6 +15294,710 @@
         }
       ],
       "added": "2026-12-31"
+    },
+    {
+      "id": "2026-06-gilberto-teodoro-sanctions",
+      "date": "2026-06-11",
+      "target": {
+        "zh": "吉尔伯托·特奥多罗（菲律宾国防部长）",
+        "en": "Gilberto Teodoro Jr. (Secretary of National Defense of the Philippines)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "菲律宾",
+        "en": "Philippines"
+      },
+      "trigger": {
+        "zh": "2026 年 5 月底在新加坡香格里拉对话会等场合批评中方在南海的活动，称中方提供化肥、燃料是「包装和欺骗」、菲律宾面临中方「严重威胁」。",
+        "en": "In late May 2026, including at the Shangri-La Dialogue in Singapore, he criticised China's activities in the South China Sea, called Chinese fertiliser and fuel aid a facade and deception, and said the Philippines faced a serious threat from China."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人（制裁决定）",
+            "en": "MFA spokesperson (sanctions announcement)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人毛宁",
+            "en": "MFA spokesperson Mao Ning"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人林剑",
+            "en": "MFA spokesperson Lin Jian"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "多次发表涉华谬论",
+      "consequences": {
+        "zh": "6 月 11 日外交部宣布制裁：禁止特奥多罗及其配偶、子女入境中国内地和香港、澳门，禁止中国境内组织和个人与其进行任何交易、合作等活动。6 月 12 日林剑称其是菲律宾国内「一小撮上蹿下跳反华分子的代表性人物」。菲律宾外交部称制裁是「不友好行为」；特奥多罗称将继续履职。",
+        "en": "On June 11 the MFA announced sanctions barring Teodoro, his spouse and children from entering the mainland, Hong Kong and Macao, and barring organisations and individuals in China from any transactions or cooperation with them. On June 12 Lin Jian called him a representative figure of a small group of anti-China elements in the Philippines. The Philippine foreign ministry called the sanctions an unfriendly act; Teodoro said he would keep doing his duty."
+      },
+      "topic_tags": [
+        "map"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "中华人民共和国驻美利坚合众国大使馆（转载外交部）",
+          "title": "外交部发言人宣布中方对菲律宾国防部长特奥多罗及其亲属实施制裁",
+          "url": "https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202606/t20260611_11942746.htm",
+          "date": "2026-06-11",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "Ministry of Foreign Affairs of the PRC",
+          "title": "Foreign Ministry Spokesperson Announces Sanctions Against Philippine Defense Secretary Gilberto Teodoro Jr. and His Relatives",
+          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/fyrbt/202606/t20260611_11942742.html",
+          "date": "2026-06-11",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2026年6月2日外交部发言人毛宁主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202606/t20260602_11923344.shtml",
+          "date": "2026-06-02",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "外交部",
+          "title": "2026年6月12日外交部发言人林剑主持例行记者会",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/202606/t20260612_11943460.shtml",
+          "date": "2026-06-12",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "新华网",
+          "title": "外交部谈中方制裁菲律宾国防部长及其亲属",
+          "url": "https://www.news.cn/20260612/bfc479e6c24148c89eac4102267cc0f6/c.html",
+          "date": "2026-06-12",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Philippine Daily Inquirer",
+          "title": "Teodoro shrugs off China sanctions, vows to keep doing his duty",
+          "url": "https://www.inquirer.net/477578/teodoro-shrugs-off-china-sanctions-vows-to-keep-doing-his-duty/",
+          "date": "2026-06-12",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "China bars Philippines defence chief as South China Sea spat sails onwards",
+          "url": "https://www.aljazeera.com/news/2026/6/11/china-bars-philippines-defence-chief-as-south-china-sea-spat-sails-onwards",
+          "date": "2026-06-11",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "香港01",
+          "title": "中国宣布制裁菲律宾防长特奥多罗及亲属　斥多次发表涉华谬论",
+          "url": "https://global.hk01.com/即时国际/60359379/中国宣布制裁菲律宾防长特奥多罗及亲属-斥多次发表涉华谬论",
+          "date": "2026-06-11",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "制裁声明原文（驻美使馆转载外交部）确认措辞「多次发表涉华谬论」；外交部英文版同日。制裁声明没有写明是哪些言论，6 月 12 日记者会上林剑被问及也没有具体说明；trigger 根据 6 月 2 日毛宁记者会问答（香格里拉对话会上关于援助「包装和欺骗」的言论）和半岛电视台、香港01 的报道写成。香格里拉对话会演讲原件没有打开，trigger 环节缺原始出处。香港01 还提到他 2025 年 9 月批评九三阅兵，因为只有这一家报道，没有打 history 标签。"
+    },
+    {
+      "id": "2026-01-liu-shih-fang-cheng-ying-yao",
+      "date": "2026-01-07",
+      "target": {
+        "zh": "刘世芳（台湾「内政部长」）、郑英耀（台湾「教育部长」）",
+        "en": "Liu Shyh-fang (Taiwan's Minister of the Interior) and Cheng Ying-yao (Taiwan's Minister of Education)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "国台办指刘世芳宣扬「台独」、打压参与两岸交流的台湾人士、迫害在台大陆配偶；指郑英耀鼓吹「谋独」言论、组织编纂「台独」教材、阻挠两岸教育交流。",
+        "en": "The Taiwan Affairs Office accused Liu of promoting Taiwan independence, suppressing Taiwanese involved in cross-strait exchanges and persecuting mainland spouses in Taiwan, and accused Cheng of pro-independence rhetoric, compiling pro-independence teaching materials and obstructing cross-strait educational exchanges."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "国务院台办发言人陈斌华",
+            "en": "Taiwan Affairs Office spokesperson Chen Binhua"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "赤裸裸宣扬「台独」分裂谬论",
+      "consequences": {
+        "zh": "二人被列入「台独」顽固分子清单：禁止本人及家属进入大陆及香港、澳门，限制其关联机构与大陆有关组织、个人合作，不允许关联企业和「金主」在大陆谋利，并称依法终身追责。台湾陆委会谴责此举，刘世芳、郑英耀表示不受影响。",
+        "en": "Both were added to the list of 'diehard Taiwan independence separatists': they and their families are barred from the mainland, Hong Kong and Macao, their affiliated organisations are restricted from cooperating with mainland bodies and individuals, linked businesses and backers may not profit on the mainland, and the TAO vowed lifelong accountability. Taiwan's Mainland Affairs Council condemned the move; Liu and Cheng said they would not be deterred."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "国台办：将刘世芳、郑英耀列为“台独”顽固分子",
+          "url": "https://www.chinanews.com.cn/gn/2026/01-07/10547517.shtml",
+          "date": "2026-01-07",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "People's Daily Online (Xinhua)",
+          "title": "Chinese mainland names two die-hard \"Taiwan independence\" secessionists",
+          "url": "https://en.people.cn/n3/2026/0107/c90000-20411299.html",
+          "date": "2026-01-07",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Taiwan rejects China's sanctions on two ministers and prosecutor",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/01/08/2003850238",
+          "date": "2026-01-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Focus Taiwan (CNA)",
+          "title": "MAC slams China's labeling of ministers as 'independence advocates'",
+          "url": "https://focustaiwan.tw/politics/202601070020",
+          "date": "2026-01-07",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "China sanctions education, interior ministers over 'separatism'",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/01/07/2003850210",
+          "date": "2026-01-07",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "国台办官网辑录和中国台湾网全文实录的页面抓取出来是乱码，没能确认原文，所以没有列为出处；指称原话以中新网报道为准（新华社英文稿内容一致）。同日被列为「台独」打手帮凶的检察官陈舒怡不是公众人物性质的政要，没有并入本条。trigger 是国台办对二人施政的概括，不是某一次具体言行，没有原始言行出处。"
+    },
+    {
+      "id": "2004-05-hearts-of-iron",
+      "date": "2004-05-28",
+      "target": {
+        "zh": "游戏《钢铁雄心》（Hearts of Iron，官方通知译名《虎胆雄心》，瑞典 Paradox 开发）",
+        "en": "Hearts of Iron (video game, developed by Sweden's Paradox)"
+      },
+      "target_type": "game",
+      "region": {
+        "zh": "瑞典",
+        "en": "Sweden"
+      },
+      "trigger": {
+        "zh": "二战策略游戏的地图把「满洲」「西新疆」「西藏」显示为独立国家，开局把台湾划为日本领土，并被指对日德意法西斯政权的介绍违背史实。",
+        "en": "The WWII strategy game's map showed 'Manchuria', 'West Xinjiang' and 'Tibet' as independent countries and placed Taiwan under Japan at the start, and it was accused of misrepresenting the fascist regimes of Japan, Germany and Italy."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "文化部（游戏产品内容审查委员会）",
+            "en": "Ministry of Culture (Game Products Censorship Committee)"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社",
+            "en": "Xinhua"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "危害中国主权领土完整",
+      "consequences": {
+        "zh": "文化部下发紧急通知，要求各地文化部门会同公安、工商、电信等部门检查传播该游戏的网站、场所，「一经发现，立即查禁、收缴、依法予以处罚」；网站不得发布该游戏，提供下载或不制止玩家下载、安装、使用的网吧将被罚款直至停业。",
+        "en": "The Ministry of Culture issued an urgent notice ordering culture departments, with police, commerce and telecom authorities, to inspect websites and venues distributing the game and to ban, confiscate and penalise on discovery; websites were barred from offering it, and internet cafés providing or failing to stop downloads, installation or play faced fines or closure."
+      },
+      "topic_tags": [
+        "taiwan",
+        "tibet",
+        "xinjiang",
+        "history"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "新浪网（转载南京日报，据新华社电）",
+          "title": "文化部查处游戏《虎胆雄心》",
+          "url": "https://news.sina.com.cn/o/2004-05-29/08512661310s.shtml",
+          "date": "2004-05-29",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "China Digital Times（转载新华社）",
+          "title": "Computer Game banned for 'harming China's sovereignty' (Xinhua)",
+          "url": "https://chinadigitaltimes.net/?p=438",
+          "date": "2004-05-29",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Slashdot",
+          "title": "Strategy Videogame Upsets Chinese, Gets Banned",
+          "url": "https://games.slashdot.org/story/04/05/29/170217/strategy-videogame-upsets-chinese-gets-banned",
+          "date": "2004-05-29",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "GameIndustry.com",
+          "title": "China Bans Hearts of Iron",
+          "url": "https://www.gameindustry.com/?p=13854",
+          "date": "2004-06-01",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "date 取新华社北京 5 月 28 日电（文中称文化部「近日」下发紧急通知，通知的确切日期和文号没有找到）。wording 照录新华社中文稿「含有危害中国主权领土完整的内容」的节录。中国日报英文原稿（2004-05-29、05-31）现在都是 404，所以用 China Digital Times 的转载。Paradox 的回应只在维基百科和一篇打不开的 GameSpot 文章里见到，缺 response 环节出处。「满洲」没有对应的标签。"
+    },
+    {
+      "id": "2004-06-a-mei-hangzhou-boycott",
+      "date": "2004-06-12",
+      "target": {
+        "zh": "张惠妹（阿妹，台湾歌手）",
+        "en": "A-Mei (Chang Hui-mei, Taiwanese singer)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "网上传言她曾对大陆歌迷说「你是中国人，我是台湾人」（本人否认），加上 2000 年在陈水扁就职典礼上演唱「国歌」，被部分网民归为支持「台独」的「绿色艺人」。",
+        "en": "Online rumours claimed she had told mainland fans 'you are Chinese, I am Taiwanese' (she denied it); together with her singing the ROC anthem at Chen Shui-bian's 2000 inauguration, some netizens labelled her a pro-independence 'green performer'."
+      },
+      "accuser_tier": "online",
+      "accusers": [
+        {
+          "name": {
+            "zh": "杭州大学生及网民（浙江小熊论坛等）",
+            "en": "Hangzhou university students and netizens (Zhejiang Xiaoxiong forum, etc.)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "支持台独是要付出代价的",
+      "consequences": {
+        "zh": "6 月 12 日她在杭州为康师傅冰红茶宣传登台，数百名学生举「捍卫祖国统一」横幅抗议，此前有上千人在网上联署抵制；主办方以安全为由没有让她上台，活动演出取消。她次日返台时说理解网友情绪、希望事情不要扩大。广电总局 14 日称没有「绿名单」。",
+        "en": "At a June 12 promotional event for Master Kong iced tea in Hangzhou, several hundred students protested with banners reading 'Safeguard the motherland's unification' after more than a thousand had signed an online boycott; organisers kept her off stage, citing safety, and the performance was cancelled. Returning to Taiwan the next day she said she understood netizens' feelings and hoped the matter would not escalate. On June 14 SARFT said there was no 'green list' of performers."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "boycott",
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "央视国际（转载环球时报）",
+          "title": "“张惠妹风波”的前前后后",
+          "url": "http://news.cctv.com/news/china/20040617/100368.shtml",
+          "date": "2004-06-17",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "新浪网（转载环球时报）",
+          "title": "【环球时报】“张惠妹风波”的前前后后",
+          "url": "https://news.sina.com.cn/c/2004-06-17/09102830088s.shtml",
+          "date": "2004-06-17",
+          "tier": "state_media",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "自由亚洲电台",
+          "title": "台湾歌手遭抗议取消大陆演唱会",
+          "url": "https://www.rfa.org/mandarin/yataibaodao/138441-20040613.html",
+          "date": "2004-06-13",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "'Radical' A-mei cancels show in China",
+          "url": "https://www.taipeitimes.com/News/front/archives/2004/06/14/2003174980",
+          "date": "2004-06-14",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "这次不是个人演唱会，是饮料品牌的宣传演出活动。wording 照录《环球时报》转述的网民留言，不是官方表态；《环球时报》只报道网民抵制，没有附和。赞助方各家说法不同：《环球时报》写康师傅冰红茶，Taipei Times 写味全的 Master Kong 品牌（康师傅实际属于顶新，Taipei Times 可能写错了），后果里按《环球时报》写。抗议学生是哪所学校也不一致：Taipei Times 写浙江大学，RFA 和《环球时报》只说杭州大学生，所以没写校名。浙江小熊论坛原帖没有找到。YaleGlobal 的页面转载的就是 Taipei Times 同一篇，不算独立出处，没有收录。"
+    },
+    {
+      "id": "2004-07-lee-hsien-loong-taiwan-visit",
+      "date": "2004-07-11",
+      "target": {
+        "zh": "李显龙（新加坡副总理，候任总理）",
+        "en": "Lee Hsien Loong (Deputy Prime Minister and Prime Minister-designate of Singapore)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "新加坡",
+        "en": "Singapore"
+      },
+      "trigger": {
+        "zh": "2004 年 7 月 10 日至 12 日以「私人、非正式」名义访问台湾，中方事先曾要求其取消行程。",
+        "en": "From July 10 to 12, 2004 he made what Singapore called a private, unofficial visit to Taiwan, after Beijing had asked him to cancel the trip."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人章启月",
+            "en": "MFA spokesperson Zhang Qiyue"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人孔泉",
+            "en": "MFA spokesperson Kong Quan"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "伤害13亿中国人民的感情",
+      "consequences": {
+        "zh": "外交部称两国关系当前面临的困难「完全是新方一手造成的」，要求新方「以实际行动取信于中国人民」；据路透社引中国媒体报道，中方可能推迟原定当年 11 月启动的中新自由贸易协定谈判。",
+        "en": "The MFA said the current difficulties in bilateral ties were 'entirely caused by the Singaporean side' and urged Singapore to regain the Chinese people's trust 'through concrete actions'; Reuters, citing Chinese media, reported that China might delay China–Singapore FTA talks planned for November."
+      },
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Taipei Times",
+          "title": "Singaporean minister on low-key visit",
+          "url": "https://www.taipeitimes.com/News/front/archives/2004/07/12/2003178639",
+          "date": "2004-07-12",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "外交部",
+          "title": "外交部发言人章启月就新加坡副总理李显龙访台发表谈话",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_677076/fyrygth_677084/200407/t20040711_8005119.shtml",
+          "date": "2004-07-11",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "外交部",
+          "title": "外交部发言人孔泉就新加坡副总理李显龙近日就其访台一事接受新加坡媒体书面采访答记者问",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_677076/fyrygth_677084/200407/t20040720_9305814.shtml",
+          "date": "2004-07-20",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "Ministry of Foreign Affairs, Singapore",
+          "title": "Transcript of Questions and Answers with DPM Lee Hsien Loong on His Visit to Taiwan",
+          "url": "https://www.mfa.gov.sg/Newsroom/Press-Statements-Transcripts-and-Photos/2004/07/Transcript-of-Questions-and-Answers-with-DPM-Lee-Hsien-Loong-on-His-Visit-to-Taiwan",
+          "date": "2004-07-19",
+          "role": "response",
+          "format": "transcript"
+        },
+        {
+          "publisher": "YaleGlobal Online（转载 The Straits Times）",
+          "title": "A Little Red Dot and Tension Across the Taiwan Strait",
+          "url": "https://archive-yaleglobal.yale.edu/node/50441",
+          "date": "2004-08-23",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times（路透社稿）",
+          "title": "China threatens Singapore after ministerial visit",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2004/08/04/2003181653",
+          "date": "2004-08-04",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "历史回填。外交部官网新加坡栏目两份原文均已打开：7 月 11 日章启月谈话称李显龙「不顾中方多次严正交涉，执意前往台湾」，新加坡领导人以何种借口访台都「损害中国的核心利益和中新关系的政治基础，伤害13亿中国人民的感情」；7 月 20 日孔泉答问逐条驳斥李显龙的辩解，称其访问「已经成为对“台独”势力的纵容和支持」。李显龙 7 月 19 日答新加坡媒体问、8 月在《海峡时报》撰文回应（YaleGlobal 转载，文中称对引发中方「严重反应」表示遗憾）。原始言行用《台北时报》报道代替：该报称国防部长张志贤随行，但李显龙在 7 月 19 日答问中否认，trigger 未采用此细节。自贸谈判可能推迟系路透社转述中国媒体及商务部匿名官员，是否确实推迟未核实；网传中国人民银行行长取消访新、中方官员缺席李显龙宴请等说法未找到可打开的出处，未写入。"
+    },
+    {
+      "id": "2004-12-football-manager-2005",
+      "date": "2004-12",
+      "target": {
+        "zh": "游戏《足球经理2005》（Sports Interactive 开发，世嘉发行）",
+        "en": "Football Manager 2005 (video game developed by Sports Interactive, published by Sega)"
+      },
+      "target_type": "game",
+      "region": {
+        "zh": "英国",
+        "en": "United Kingdom"
+      },
+      "trigger": {
+        "zh": "游戏中把台湾、香港、澳门和西藏列为与中国并列的独立国家或地区。",
+        "en": "The game listed Taiwan, Hong Kong, Macau and Tibet as countries separate from China."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "文化部",
+            "en": "Ministry of Culture"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "harmed China's sovereignty and territorial integrity and violated Chinese law",
+      "consequences": {
+        "zh": "文化部下令查禁，要求各地在网上、软件市场和网吧查找并没收该游戏；提供下载的网站最高罚款 1 万元，未阻止顾客下载安装的网吧最高罚款 1.5 万元。世嘉回应称正在制作简体中文版，将走中国的送审程序并按当局意见修改。",
+        "en": "The Ministry of Culture banned the game and ordered it searched for and confiscated online, in software markets and internet cafes; websites offering downloads faced fines of up to 10,000 yuan and internet cafes up to 15,000 yuan. Sega said a simplified Chinese version was being localised and would go through China's submission and approval process."
+      },
+      "topic_tags": [
+        "taiwan",
+        "tibet",
+        "hong_kong"
+      ],
+      "outcome_tags": [
+        "ban"
+      ],
+      "sources": [
+        {
+          "publisher": "NBC News（路透社稿）",
+          "title": "China bans game that recognizes Taiwan",
+          "url": "https://www.nbcnews.com/news/amp/wbna6667257",
+          "date": "2004-12-07",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Game Developer",
+          "title": "China Bans Soccer Game Over Regional Naming",
+          "url": "https://gamedeveloper.com/game-platforms/china-bans-soccer-game-over-regional-naming",
+          "date": "2004-12-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Kikizo",
+          "title": "Football Manager Gets Chinese Red Card",
+          "url": "https://games.kikizo.com/news/200412/025.asp",
+          "date": "2004-12-08",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "VideoGamer",
+          "title": "Chinese take issue with Football Manager 2005",
+          "url": "https://www.videogamer.com/news/chinese-take-issue-with-football-manager-2005",
+          "date": "2004-12-09",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "历史回填。文化部通知中文原文、新华社中英文原稿均未找到可打开的页面（中国日报网转载新华社英文稿 2004-12-08 的链接已失效），wording 取路透社转述新华社所引文化部通知的英文措辞。路透社稿称游戏名为「Soccer Manager 2005」，VideoGamer、Kikizo 均称《Football Manager 2005》，并指开发商为 Sports Interactive；Game Developer 转述路透社，非独立来源。列为独立国家的地区：路透社称台湾、香港、澳门，VideoGamer 称西藏、台北、港澳，一致。date 取路透社报道日，文化部通知的确切发文日期未核实。该游戏未在中国正式发行，查禁针对的是网上流传和盗版拷贝。世嘉回应据 Kikizo 与 VideoGamer；中文版后来是否送审发行未核实。 因文化部通知发文日期未核实，date 写到月（路透社报道日为 12 月 7 日）。"
+    },
+    {
+      "id": "2004-12-lee-teng-hui-japan-visit",
+      "date": "2004-12-21",
+      "target": {
+        "zh": "李登辉（台湾地区前领导人）",
+        "en": "Lee Teng-hui (former leader of Taiwan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "2004 年 12 月 21 日获日本政府签发观光签证，日方称其将以私人身份赴日旅游。",
+        "en": "On December 21, 2004 he was granted a Japanese sightseeing visa for what Tokyo called a private trip."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人刘建超",
+            "en": "MFA spokesperson Liu Jianchao"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部副部长武大伟",
+            "en": "Vice Foreign Minister Wu Dawei"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "为分裂国家的活动寻找靠山",
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "外交部",
+          "title": "2004年12月21日外交部发言人刘建超在例行记者会上答记者问",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/bmz_679954/1206_680252/fyrygth_680260/200412/t20041221_9357870.shtml",
+          "date": "2004-12-21",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "Dawn（法新社稿）",
+          "title": "China protests to Japan over visa",
+          "url": "https://www.dawn.com/news/377832/china-protests-to-japan-over-visa",
+          "date": "2004-12-23",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Dawn（法新社稿）",
+          "title": "Japan angers China by issuing visa to Taiwan leader",
+          "url": "https://www.dawn.com/news/amp/377711",
+          "date": "2004-12-22",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "历史回填。外交部 12 月 21 日记者会实录已打开：刘建超称日本政府「执意允许李登辉访日从事分裂活动」，其访日「政治意图非常明显，就是为分裂国家的活动寻找靠山，制造外部条件」，要求日方纠正。法新社报道副外长武大伟 12 月 22 日召见日本驻华大使阿南惟茂，称李登辉是「台独势力的总代表」（英文转述，中文原文未找到）；另报道北京日本使馆外有 23 人抗议，法新社称示威「看来经过精心控制」。官方抗议主要对象是日本政府，李登辉作为被点名的行为人收录（与 2001 年陈水扁过境纽约条目同一处理）；如审稿认为属对日一般外交抗议，可改判。外交部网站其他栏目（该页位于某国别栏目下）和 12 月 16 日刘建超要求撤销签证的表态原文均未找到。原始言行（签证申请、访日行程日期）缺原始出处，日本外务省 12 月 21 日记者会页面打不开（403）；李登辉实际访日日期未核实，trigger 只写签证发放。"
+    },
+    {
+      "id": "2005-04-chen-shui-bian-pope-funeral",
+      "date": "2005-04",
+      "target": {
+        "zh": "陈水扁（台湾地区领导人）",
+        "en": "Chen Shui-bian (leader of Taiwan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "台湾",
+        "en": "Taiwan"
+      },
+      "trigger": {
+        "zh": "2005 年 4 月 7 日启程经罗马前往梵蒂冈，8 日出席教宗若望保禄二世葬礼弥撒。",
+        "en": "On April 7, 2005 he left for the Vatican via Rome and on April 8 attended the funeral mass of Pope John Paul II."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人秦刚",
+            "en": "MFA spokesperson Qin Gang"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "take this opportunity to engage in secessionist activity",
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "中华民国总统府（英文）",
+          "title": "President Chen Leaves for Vatican to Attend Late Pope's Funeral",
+          "url": "https://english.president.gov.tw/NEWS/1908",
+          "date": "2005-04-07",
+          "tier": "official",
+          "role": "trigger",
+          "format": "statement"
+        },
+        {
+          "publisher": "New Zealand Herald（路透社稿）",
+          "title": "Taiwan's Chen heads for Pope's funeral as China fumes",
+          "url": "https://nzherald.co.nz/world/taiwans-chen-heads-for-popes-funeral-as-china-fumes/JZU7VYBNHNS4BWVALHYLY4GHOY",
+          "date": "2005-04-07",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "World Wide Religious News（PA News 稿）",
+          "title": "China won't Send Envoy to Pope's Funeral",
+          "url": "https://wwrn.org/articles/16323",
+          "date": "2005-04-07",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "中国数字时代（转述彭博社）",
+          "title": "Bloomberg: China Won't Send Representative to Pope's Funeral",
+          "url": "https://chinadigitaltimes.net/?p=2555",
+          "date": "2005-04-07",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "Chen and world leaders mourn Pope",
+          "url": "https://www.taipeitimes.com/News/front/archives/2005/04/09/2003249710",
+          "date": "2005-04-09",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "中华民国总统府（英文）",
+          "title": "President Chen Returns Home after Attending Pope's Furneral in Vatican",
+          "url": "https://english.president.gov.tw/NEWS/1909",
+          "date": "2005-04-09",
+          "tier": "official",
+          "role": "response",
+          "format": "statement"
+        }
+      ],
+      "added": "2027-01-01",
+      "review_note": "历史回填。外交部发言人秦刚在北京记者会上点名陈水扁：PA News 引其称陈水扁「真实意图是借机从事分裂活动」（His real intention is to take this opportunity to engage in secessionist activity），对意大利发给陈签证表示「强烈不满」；路透社引其称陈有「分裂行径」、真实目的是政治而非悼念，中方已向梵蒂冈和意大利表达不满；彭博社报道中方称此行是「分裂举动」，并表示「在目前情况下」不派代表出席葬礼。三家通讯社报道一致，但外交部官网 4 月 7 日记者会中文实录未找到（已查到 4 月 5 日实录，其中答问只称不掌握是否派人吊唁，未提陈水扁），wording 取 PA News 英文转述。date 取各报道日期 2005-04-07；新西兰先驱报页面时间为 4 月 7 日上午（新西兰时间），可能早于北京当天下午的例行记者会，确切表态日期（4 月 6 日或 7 日）待核。《台北时报》社论称新华社后续稿把陈出席葬礼定性为「分裂活动」，该新华社原稿未找到，未列入。官方抗议主要对象是意大利和梵蒂冈，陈水扁作为被点名的行为人收录；如审稿认为属一般外交抗议，可改判。无惩罚性后果。 因表态确切日期（4 月 6 日或 7 日）未能核实，date 写到月。"
     }
   ]
 }
