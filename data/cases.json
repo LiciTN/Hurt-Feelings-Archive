@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "schema_version": 1
   },
   "cases": [
@@ -15998,6 +15998,453 @@
       ],
       "added": "2027-01-01",
       "review_note": "历史回填。外交部发言人秦刚在北京记者会上点名陈水扁：PA News 引其称陈水扁「真实意图是借机从事分裂活动」（His real intention is to take this opportunity to engage in secessionist activity），对意大利发给陈签证表示「强烈不满」；路透社引其称陈有「分裂行径」、真实目的是政治而非悼念，中方已向梵蒂冈和意大利表达不满；彭博社报道中方称此行是「分裂举动」，并表示「在目前情况下」不派代表出席葬礼。三家通讯社报道一致，但外交部官网 4 月 7 日记者会中文实录未找到（已查到 4 月 5 日实录，其中答问只称不掌握是否派人吊唁，未提陈水扁），wording 取 PA News 英文转述。date 取各报道日期 2005-04-07；新西兰先驱报页面时间为 4 月 7 日上午（新西兰时间），可能早于北京当天下午的例行记者会，确切表态日期（4 月 6 日或 7 日）待核。《台北时报》社论称新华社后续稿把陈出席葬礼定性为「分裂活动」，该新华社原稿未找到，未列入。官方抗议主要对象是意大利和梵蒂冈，陈水扁作为被点名的行为人收录；如审稿认为属一般外交抗议，可改判。无惩罚性后果。 因表态确切日期（4 月 6 日或 7 日）未能核实，date 写到月。"
+    },
+    {
+      "id": "2026-01-jang-won-young-hong-kong-country",
+      "date": "2026-01",
+      "target": {
+        "zh": "张元英（韩国女团 IVE 成员）",
+        "en": "Jang Won-young (member of K-pop group IVE)"
+      },
+      "target_type": "person",
+      "region": {
+        "zh": "韩国",
+        "en": "South Korea"
+      },
+      "trigger": {
+        "zh": "在 IVE 官方 YouTube 频道发布的「MAMA 2025 Behind」幕后视频中说「香港是我喜欢的国家之一」。",
+        "en": "In a \"MAMA 2025 Behind\" video posted on IVE's official YouTube channel, she said \"Hong Kong is one of my favorite countries.\""
+      },
+      "accuser_tier": "state_media",
+      "accusers": [
+        {
+          "name": {
+            "zh": "《环球时报》",
+            "en": "Global Times"
+          },
+          "tier": "state_media"
+        },
+        {
+          "name": {
+            "zh": "新浪娱乐",
+            "en": "Sina Entertainment"
+          },
+          "tier": "online"
+        },
+        {
+          "name": {
+            "zh": "中国网民（微博）",
+            "en": "Chinese netizens (Weibo)"
+          },
+          "tier": "online"
+        }
+      ],
+      "wording": "failing to respect China's sovereignty",
+      "consequences": {
+        "zh": "微博上流传「#IVE滚出中国」等话题，部分网民呼吁抵制 IVE 相关内容；该视频已从 IVE 官方 YouTube 频道删除（《韩国时报》称设为不公开）。未见道歉。",
+        "en": "Hashtags such as \"#IVEGetOutofChina\" circulated on Weibo and some users called for a boycott of IVE-related content; the video was removed from IVE's official YouTube channel (The Korea Times said it was set to private). No apology was reported."
+      },
+      "topic_tags": [
+        "hong_kong"
+      ],
+      "outcome_tags": [
+        "boycott",
+        "removed"
+      ],
+      "sources": [
+        {
+          "publisher": "Korea JoongAng Daily",
+          "title": "IVE singer Jang Won-young receives backlash from Chinese netizens after calling Hong Kong a 'country'",
+          "url": "https://www.koreajoongangdaily.com/entertainment/ive-singer-jang-won-young-receives-backlash-from-chinese-netizens-after-calling-hong-kong-a-country/12412846",
+          "date": "2026-01-02",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "The Korea Times（韩国日报稿）",
+          "title": "K-pop star Jang Won-young faces backlash in China over Hong Kong remark, boycott calls grow",
+          "url": "https://www.koreatimes.co.kr/entertainment/others/20260103/k-pop-star-jang-won-young-faces-backlash-in-china-over-hong-kong-remark-boycott-calls-grow",
+          "date": "2026-01-03",
+          "role": "response",
+          "format": "article"
+        }
+      ],
+      "review_note": "近期检索补漏（事件在 12 个月内，不在回填清单）。两家韩国媒体（中央日报英文版、韩国日报/韩国时报）独立报道：原话出自 IVE 官方频道幕后视频，中国网民与新浪娱乐批评（新浪娱乐称其「明显挑战中国领土主权与完整」），《环球时报》称韩国偶像从中国粉丝消费中获利却不尊重中国主权、缺乏政治敏感性。《环球时报》原文未找到，wording 据中央日报英文转述；原视频已删除，无原始言行出处。报道日期为 2026-01-02/03，指称确切日期未核实，date 写到月。",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2005-05-morioka-masahiro-class-a-war-criminals",
+      "date": "2005-05-27",
+      "target": {
+        "zh": "森冈正宏（日本厚生劳动省政务官）",
+        "en": "Masahiro Morioka (Japanese Parliamentary Secretary for Health, Labour and Welfare)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "日本厚生劳动省政务官森冈正宏5月26日在自民党代议士会上称甲级战犯不是罪人。",
+        "en": "On May 26, Japanese parliamentary secretary for health Masahiro Morioka told an LDP lawmakers' meeting that Class-A war criminals were not criminals."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人孔泉",
+            "en": "MFA spokesperson Kong Quan"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "对……受害国人民感情的严重伤害",
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "しんぶん赤旗",
+          "title": "「Ａ級戦犯　罪人ではない」/森岡・政務官　侵略戦争を正当化",
+          "url": "https://www.jcp.or.jp/akahata/aik4/2005-05-27/02_03_1.html",
+          "date": "2005-05-27",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "外交部发言人孔泉就日本政要为日二战战犯开脱罪责答记者问",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/200505/t20050527_396418.shtml",
+          "date": "2005-05-27",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2005年5月31日外交部发言人孔泉在例行记者会上答记者问",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gjhdqzz_681964/1206_679930/fyrygth_679938/200505/t20050531_9389278.shtml",
+          "date": "2005-05-31",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        }
+      ],
+      "review_note": "历史回填。外交部原始答记者问已打开：提问点名森冈正宏和久间章生，答语称「日本政要」的言论「是对……受害国人民感情的严重伤害」，并表示「强烈愤慨」「严厉谴责」；5月31日记者会再次就森冈本人的网页文章作答。触发言论依据《赤旗》原文（26日代议士会）。同一表态也指向久间章生（页面写作自民党总务会长，英文报道称其为政调会长，职务待查）。日本民主党要求其辞职的报道未打开核实，未写入；没有找到针对森冈本人的惩罚性后果。",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2005-10-koizumi-junichiro-yasukuni-visit",
+      "date": "2005-10-17",
+      "target": {
+        "zh": "小泉纯一郎（日本首相）",
+        "en": "Junichiro Koizumi (Prime Minister of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "日本首相小泉纯一郎10月17日在秋季例大祭期间第五次参拜靖国神社。",
+        "en": "Japanese Prime Minister Junichiro Koizumi visited Yasukuni Shrine for the fifth time on October 17, during its autumn festival."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "中国外交部",
+            "en": "Chinese Ministry of Foreign Affairs"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "外交部发言人孔泉",
+            "en": "MFA spokesperson Kong Quan"
+          },
+          "tier": "official"
+        },
+        {
+          "name": {
+            "zh": "新华社评论员",
+            "en": "Xinhua commentator"
+          },
+          "tier": "state_media"
+        }
+      ],
+      "wording": "严重伤害了中国人民的感情",
+      "consequences": {
+        "zh": "据报道，中方以时机不合适为由拒绝了日本外相町村信孝原定10月23、24日的访华。",
+        "en": "China reportedly rejected Japanese Foreign Minister Nobutaka Machimura's planned Oct 23-24 visit, saying the timing was not right."
+      },
+      "topic_tags": [
+        "history"
+      ],
+      "outcome_tags": [
+        "cancelled"
+      ],
+      "sources": [
+        {
+          "publisher": "しんぶん赤旗",
+          "title": "小泉首相が靖国参拝/５回目強行、内外から批判",
+          "url": "https://www.jcp.or.jp/akahata/aik4/2005-10-18/2005101801_01_1.html",
+          "date": "2005-10-18",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "新华社（新浪转载）",
+          "title": "再次公然参拜靖国神社 小泉纯一郎难逃历史罪责",
+          "url": "https://news.sina.cn/sa/2005-10-18/detail-ikknscsi8030433.d.html?vt=4",
+          "date": "2005-10-17",
+          "tier": "state_media",
+          "role": "accusation",
+          "format": "article"
+        },
+        {
+          "publisher": "Dawn (AFP)",
+          "title": "China cancels Japanese FM's visit: Koizumi's shrine trip",
+          "url": "https://www.dawn.com/news/161790/china-cancels-japanese-fm-s-visit-koizumi-s-shrine-trip",
+          "date": "2005-10-19",
+          "role": "response",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times (AFP)",
+          "title": "Beijing cancels visit by Japanese foreign minister",
+          "url": "https://www.taipeitimes.com/News/front/archives/2005/10/19/2003276392",
+          "date": "2005-10-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "しんぶん赤旗",
+          "title": "小泉首相靖国参拝/世界の目きびしく",
+          "url": "https://www.jcp.or.jp/akahata/aik4/2005-10-19/2005101901_01_3.html",
+          "date": "2005-10-19",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Koizumi shrine visit sparks outrage",
+          "url": "https://www.aljazeera.com/news/2005/10/17/koizumi-shrine-visit-sparks-outrage",
+          "date": "2005-10-17",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "历史回填。新华社评论员原文（新浪转载）点名小泉，称其参拜「严重伤害了中国人民的感情」。据法新社（Taipei Times、Dawn 所载为同一条 AFP 稿），外交部声明称「Prime Minister Koizumi must shoulder all the responsibility」；《赤旗》北京电报道孔泉 18 日的批评和拒绝町村访华；Al Jazeera 报道王毅大使的表态（据新华社）。外交部声明原文和 10 月 18 日记者会实录未在官网找到，官方措辞据外媒转述。outcome_tags 记 cancelled 指外相访华被拒，不是针对小泉本人。",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2005-12-aso-taro-china-threat",
+      "date": "2005-12-22",
+      "target": {
+        "zh": "麻生太郎（日本外务大臣）",
+        "en": "Taro Aso (Minister for Foreign Affairs of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "日本外相麻生太郎12月22日在记者会上称中国正在成为「相当大的威胁」。",
+        "en": "Japanese Foreign Minister Taro Aso said at a Dec 22 press conference that China was becoming \"a considerable threat\"."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人秦刚",
+            "en": "MFA spokesperson Qin Gang"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "煽动毫无根据的中国威胁论调",
+      "topic_tags": [],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Japan calls China a 'threat'",
+          "url": "https://www.aljazeera.com/archive/2005/12/20084915646150389.html",
+          "date": "2005-12-22",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "外交部发言人秦刚就日本外相有关中国威胁论调答记者问",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/200512/t20051222_396993.shtml",
+          "date": "2005-12-22",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "2005年12月22日外交部发言人秦刚在例行记者会上答记者问",
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/200512/t20051222_396995.shtml",
+          "date": "2005-12-22",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "Dawn (AFP)",
+          "title": "China turning into a threat, says Japan",
+          "url": "https://www.dawn.com/news/171120/china-turning-into-a-threat-says-japan",
+          "date": "2005-12-23",
+          "role": "report",
+          "format": "article"
+        },
+        {
+          "publisher": "Taipei Times (AFP)",
+          "title": "Japanese foreign minister tags Chinese as a `threat'",
+          "url": "https://www.taipeitimes.com/News/front/archives/2005/12/23/2003285597",
+          "date": "2005-12-23",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "历史回填。外交部官网原始答记者问已打开：提问点名麻生太郎并引用其原话，答语称「作为日本的外相，发表这样的言论是极不负责任的」「日本外相此时煽动毫无根据的中国威胁论调，到底意欲何为」。法新社（Dawn、Taipei Times）报道的原话与之一致；触发言论据 Al Jazeera（引共同社）。麻生原话中军费连续增长的年数 Al Jazeera 写作 12 年，外交部和法新社写作 17 年，不影响核心事实。无惩罚性后果；topic_tags 无合适取值，留空。",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2006-02-taro-aso-taiwan-colonial-education",
+      "date": "2006-02-05",
+      "target": {
+        "zh": "麻生太郎（日本外务大臣）",
+        "en": "Taro Aso (Minister for Foreign Affairs of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "时任日本外相麻生太郎2月4日在福冈演讲中称台湾今日教育水平高得益于日本殖民统治时期推行的教育。",
+        "en": "Then Japanese Foreign Minister Taro Aso said in a Feb 4 speech in Fukuoka that Taiwan's high education level resulted from education introduced under Japanese colonial rule."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部发言人孔泉",
+            "en": "MFA spokesperson Kong Quan"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "对中国人民感情的严重伤害",
+      "topic_tags": [
+        "taiwan",
+        "history"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "Taipei Times",
+          "title": "Good schools due to Japan: Aso",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2006/02/06/2003291777",
+          "date": "2006-02-06",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "外交部发言人孔泉就日本外相美化侵略历史言论答记者问",
+          "url": "https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_676836/fyrygth_676844/200602/t20060205_7992799.shtml",
+          "date": "2006-02-05",
+          "tier": "official",
+          "role": "accusation",
+          "format": "transcript"
+        },
+        {
+          "publisher": "The New York Times（History News Network 转载）",
+          "title": "Japanese Remarks About Taiwan Anger Beijing",
+          "url": "https://www.hnn.us/article/21412",
+          "date": "2006-02-06",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "历史回填。已打开外交部答记者问原文：问句点名「日本外务大臣麻生」，答复称「日本外务大臣」「作为加害国外交当局的最高负责人」公然发表「美化侵略历史的言论」，「是对中国人民感情的严重伤害」，按点名该人物处理。《纽约时报》独立报道孔泉表态，Taipei Times（引共同社）报道原话。演讲日期 2 月 4 日、地点福冈，各出处一致。未找到演讲视频或全文；未见道歉或其他后续。",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2006-03-taro-aso-taiwan-country-diet",
+      "date": "2006-03-09",
+      "target": {
+        "zh": "麻生太郎（日本外务大臣）",
+        "en": "Taro Aso (Minister for Foreign Affairs of Japan)"
+      },
+      "target_type": "politician",
+      "region": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "trigger": {
+        "zh": "时任日本外相麻生太郎在国会答辩中称台湾是「法制国家」「与日本拥有共同价值观的国家」。",
+        "en": "Then Japanese Foreign Minister Taro Aso told the Diet that Taiwan is a 'law-governed country' that 'shares values with Japan'."
+      },
+      "accuser_tier": "official",
+      "accusers": [
+        {
+          "name": {
+            "zh": "外交部亚洲司负责人",
+            "en": "Head of the MFA Department of Asian Affairs"
+          },
+          "tier": "official"
+        }
+      ],
+      "wording": "对中国内政和领土主权的粗暴干涉",
+      "topic_tags": [
+        "taiwan"
+      ],
+      "outcome_tags": [
+        "none"
+      ],
+      "sources": [
+        {
+          "publisher": "China Digital Times（摘录朝日新闻）",
+          "title": "Japan-China ties – Asahi Shimbun",
+          "url": "https://chinadigitaltimes.net/2006/03/japan-china-ties-asahi-shimbun/",
+          "date": "2006-03-14",
+          "role": "trigger",
+          "format": "article"
+        },
+        {
+          "publisher": "中华人民共和国外交部",
+          "title": "我就日本外相涉台错误言论向日方提出严正交涉",
+          "url": "https://www.mfa.gov.cn/web/zyxw/200603/t20060311_288493.shtml",
+          "date": "2006-03-11",
+          "tier": "official",
+          "role": "accusation",
+          "format": "statement"
+        },
+        {
+          "publisher": "Dawn（Washington Post News Service）",
+          "title": "Japan-Taiwan ties blossom as regional rivalry grows",
+          "url": "https://www.dawn.com/news/amp/184665",
+          "date": "2006-03-25",
+          "role": "report",
+          "format": "article"
+        }
+      ],
+      "review_note": "历史回填。已打开外交部原文：3 月 9 日亚洲司负责人奉命约见日本驻华使馆官员，点名麻生外相涉台「错误言论」，提出强烈抗议，外交部网站 3 月 11 日发布。朝日新闻（经中国数字时代摘录）和华盛顿邮报（经 Dawn）独立报道原话及中方不满。title 照录文章标题。未找到国会会议记录或视频作原始言行出处；未见道歉或其他后续。",
+      "added": "2027-01-02"
     }
   ]
 }
